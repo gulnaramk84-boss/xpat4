@@ -18,7 +18,11 @@
     "phone": "+996 700 522 667",
     "email": "xpat4kg@gmail.com",
     "W/A|telegram": "+996 700 522 667",
-    "categories": ["residence", "visa", "business"]
+    "categories": [
+      "residence",
+      "visa",
+      "business"
+    ]
   },
   {
     "id": 2,
@@ -39,28 +43,9 @@
     "phone": "+996 702 271 827",
     "email": "prof4dev@gmail.com",
     "telegram": "@azat_19",
-    "categories": ["business"]
-  },
-  {
-    "id": 3,
-    "initials": "MA",
-    "name_ru": "Частный нотариус",
-    "name_en": "Private Notary Services",
-    "name_zh": "私人公证服务",
-    "role_ru": "Нотариальные услуги для иностранных граждан",
-    "role_en": "Notary services for foreign citizens",
-    "role_zh": "为外国公民提供的公证服务",
-    "desc_ru": "Удостоверение доверенностей, сделок с недвижимостью, свидетельствование подлинности подписи и верности копий документов и др.",
-    "desc_en": "Certification of powers of attorney, real estate transactions, certification of signature authenticity and accuracy of document copies, etc.",
-    "desc_zh": "授权委托书认证、房地产交易认证、签名真实性认证、文件副本准确性认证等。",
-    "city_ru": "Бишкек",
-    "city_en": "Bishkek",
-    "city_zh": "比什凯克",
-    "online": false,
-    "phone": "",
-    "email": "",
-    "telegram": "",
-    "categories": ["legal", "business"]
+    "categories": [
+      "business"
+    ]
   },
   {
     "id": 4,
@@ -81,7 +66,9 @@
     "phone": "",
     "email": "",
     "telegram": "",
-    "categories": ["living"]
+    "categories": [
+      "living"
+    ]
   },
   {
     "id": 5,
@@ -102,7 +89,9 @@
     "phone": "",
     "email": "",
     "telegram": "",
-    "categories": ["work"]
+    "categories": [
+      "work"
+    ]
   },
   {
     "id": 6,
@@ -123,6 +112,8 @@
     "phone": "",
     "email": "",
     "telegram": "",
-    "categories": ["work"]
+    "categories": [
+      "work"
+    ]
   }
 ]
