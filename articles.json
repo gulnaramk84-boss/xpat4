@@ -1,5 +1,14 @@
 [
   {
+    "slug": "learn-russian-kyrgyz-online-magnit-academy",
+    "date": "2026-12-01",
+    "category": "life",
+    "title_ru": "Русский и кыргызский онлайн: курс Magnit Academy для иностранцев",
+    "title_en": "Learn Russian and Kyrgyz online: the Magnit Academy course for expats",
+    "summary_ru": "Живые занятия в группе, короткие уроки с телефона и ИИ-репетитор. Что есть в курсе, как начать и где пройти бесплатный тест уровня.",
+    "summary_en": "Live group classes, short lessons on your phone and an AI tutor. What the course includes, how to start and where to take the free level test."
+  },
+  {
     "slug": "evisa-kyrgyzstan",
     "date": "2026-11-24",
     "category": "visa",
@@ -101,48 +110,6 @@
     "sources": 11
   },
   {
-    "slug": "digital-nomad-status-kyrgyzstan-2026",
-    "date": "2026-11-19",
-    "category": "work",
-    "title_ru": "Работаю удалённо: как получить статус «цифровой кочевник» в Кыргызстане",
-    "title_en": "I work remotely: how to get the Digital Nomad status in Kyrgyzstan",
-    "summary_ru": "Что известно о статусе по постановлению № 241: два этапа, документы, продление. И что мы не смогли подтвердить.",
-    "summary_en": "What is known about the status under resolution No. 241: two stages, documents, renewal. And what we could not confirm.",
-    "guide": {
-      "num": 6,
-      "group": "work",
-      "status": "in_force",
-      "situation": {
-        "ru": "Я работаю удалённо на иностранного работодателя",
-        "en": "I work remotely for a foreign employer"
-      },
-      "who": {
-        "ru": "Фрилансерам и сотрудникам иностранных компаний, которые хотят жить в Кыргызстане легально.",
-        "en": "For freelancers and employees of foreign companies who want to live in Kyrgyzstan legally."
-      },
-      "short": [
-        {
-          "ru": "Статус ввело постановление № 241 от 30 апреля 2025 года, ответственное ведомство — Минтруда, соцобеспечения и миграции.",
-          "en": "The status was introduced by resolution No. 241 of 30 April 2025; the responsible body is the Ministry of Labour, Social Welfare and Migration."
-        },
-        {
-          "ru": "Заявку подают онлайн на dnomad.e-gov.kg в два шага: личный кабинет, затем заявление.",
-          "en": "You apply online at dnomad.e-gov.kg in two steps: a personal account, then the application."
-        },
-        {
-          "ru": "Сначала статус дают на 60 дней, потом продлевают на год и далее ежегодно, до 10 лет.",
-          "en": "The status is first given for 60 days, then extended for a year and renewed yearly, up to 10 years."
-        },
-        {
-          "ru": "Размер пошлины и налоговые последствия мы в открытых источниках не нашли.",
-          "en": "We found neither the fee nor the tax consequences in open sources."
-        }
-      ]
-    },
-    "checked": "2026-11-19",
-    "sources": 3
-  },
-  {
     "slug": "open-osoo-foreigner-kyrgyzstan-2026",
     "date": "2026-11-19",
     "category": "business",
@@ -193,48 +160,6 @@
     "sources": 4
   },
   {
-    "slug": "stay-longer-than-30-days-kyrgyzstan",
-    "date": "2026-11-19",
-    "category": "visa",
-    "title_ru": "Приехал по безвизу и хочу остаться дольше: что делать с регистрацией",
-    "title_en": "Arrived visa-free and want to stay longer: what to do about registration",
-    "summary_ru": "Сколько дней можно жить без регистрации, когда она перестаёт действовать и что грозит за нарушение. По порядку, который действует с 23 сентября 2026 года.",
-    "summary_en": "How many days you can live without registration, when it stops being valid and what a violation costs. Under the procedure in force since 23 September 2026.",
-    "guide": {
-      "num": 1,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "Я приехал по безвизу и хочу остаться дольше 30 дней",
-        "en": "I came visa-free and want to stay longer than 30 days"
-      },
-      "who": {
-        "ru": "Тем, кто въехал без визы и планирует остаться надолго.",
-        "en": "For anyone who entered visa-free and plans a longer stay."
-      },
-      "short": [
-        {
-          "ru": "С 23 сентября 2026 года для граждан США, ЕС, Великобритании, Японии, Кореи и ряда других стран срок без регистрации — 30 дней вместо 60.",
-          "en": "Since 23 September 2026 the registration-free period for citizens of the USA, EU, UK, Japan, Korea and several others is 30 days instead of 60."
-        },
-        {
-          "ru": "Регистрацию подают после въезда и не позже последнего дня этого срока.",
-          "en": "Register after entering and no later than the last day of that period."
-        },
-        {
-          "ru": "Выезд на 30 дней и больше аннулирует регистрацию, после возвращения нужна новая.",
-          "en": "Leaving for 30 days or more cancels the registration; you need a new one on return."
-        },
-        {
-          "ru": "Без документов на пребывание штраф по статье 431: от 55 до 200 расчётных показателей.",
-          "en": "Without documents for your stay the fine under Article 431 is 55 to 200 calculation indices."
-        }
-      ]
-    },
-    "checked": "2026-11-22",
-    "sources": 5
-  },
-  {
     "slug": "work-permit-foreigners-kyrgyzstan-2026",
     "date": "2026-11-19",
     "category": "work",
@@ -283,6 +208,90 @@
     },
     "checked": "2026-11-25",
     "sources": 7
+  },
+  {
+    "slug": "stay-longer-than-30-days-kyrgyzstan",
+    "date": "2026-11-19",
+    "category": "visa",
+    "title_ru": "Приехал по безвизу и хочу остаться дольше: что делать с регистрацией",
+    "title_en": "Arrived visa-free and want to stay longer: what to do about registration",
+    "summary_ru": "Сколько дней можно жить без регистрации, когда она перестаёт действовать и что грозит за нарушение. По порядку, который действует с 23 сентября 2026 года.",
+    "summary_en": "How many days you can live without registration, when it stops being valid and what a violation costs. Under the procedure in force since 23 September 2026.",
+    "guide": {
+      "num": 1,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я приехал по безвизу и хочу остаться дольше 30 дней",
+        "en": "I came visa-free and want to stay longer than 30 days"
+      },
+      "who": {
+        "ru": "Тем, кто въехал без визы и планирует остаться надолго.",
+        "en": "For anyone who entered visa-free and plans a longer stay."
+      },
+      "short": [
+        {
+          "ru": "С 23 сентября 2026 года для граждан США, ЕС, Великобритании, Японии, Кореи и ряда других стран срок без регистрации — 30 дней вместо 60.",
+          "en": "Since 23 September 2026 the registration-free period for citizens of the USA, EU, UK, Japan, Korea and several others is 30 days instead of 60."
+        },
+        {
+          "ru": "Регистрацию подают после въезда и не позже последнего дня этого срока.",
+          "en": "Register after entering and no later than the last day of that period."
+        },
+        {
+          "ru": "Выезд на 30 дней и больше аннулирует регистрацию, после возвращения нужна новая.",
+          "en": "Leaving for 30 days or more cancels the registration; you need a new one on return."
+        },
+        {
+          "ru": "Без документов на пребывание штраф по статье 431: от 55 до 200 расчётных показателей.",
+          "en": "Without documents for your stay the fine under Article 431 is 55 to 200 calculation indices."
+        }
+      ]
+    },
+    "checked": "2026-11-22",
+    "sources": 5
+  },
+  {
+    "slug": "digital-nomad-status-kyrgyzstan-2026",
+    "date": "2026-11-19",
+    "category": "work",
+    "title_ru": "Работаю удалённо: как получить статус «цифровой кочевник» в Кыргызстане",
+    "title_en": "I work remotely: how to get the Digital Nomad status in Kyrgyzstan",
+    "summary_ru": "Что известно о статусе по постановлению № 241: два этапа, документы, продление. И что мы не смогли подтвердить.",
+    "summary_en": "What is known about the status under resolution No. 241: two stages, documents, renewal. And what we could not confirm.",
+    "guide": {
+      "num": 6,
+      "group": "work",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я работаю удалённо на иностранного работодателя",
+        "en": "I work remotely for a foreign employer"
+      },
+      "who": {
+        "ru": "Фрилансерам и сотрудникам иностранных компаний, которые хотят жить в Кыргызстане легально.",
+        "en": "For freelancers and employees of foreign companies who want to live in Kyrgyzstan legally."
+      },
+      "short": [
+        {
+          "ru": "Статус ввело постановление № 241 от 30 апреля 2025 года, ответственное ведомство — Минтруда, соцобеспечения и миграции.",
+          "en": "The status was introduced by resolution No. 241 of 30 April 2025; the responsible body is the Ministry of Labour, Social Welfare and Migration."
+        },
+        {
+          "ru": "Заявку подают онлайн на dnomad.e-gov.kg в два шага: личный кабинет, затем заявление.",
+          "en": "You apply online at dnomad.e-gov.kg in two steps: a personal account, then the application."
+        },
+        {
+          "ru": "Сначала статус дают на 60 дней, потом продлевают на год и далее ежегодно, до 10 лет.",
+          "en": "The status is first given for 60 days, then extended for a year and renewed yearly, up to 10 years."
+        },
+        {
+          "ru": "Размер пошлины и налоговые последствия мы в открытых источниках не нашли.",
+          "en": "We found neither the fee nor the tax consequences in open sources."
+        }
+      ]
+    },
+    "checked": "2026-11-19",
+    "sources": 3
   },
   {
     "slug": "land-under-foreigner-property-2026",

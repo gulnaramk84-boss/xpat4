@@ -50,6 +50,8 @@ const body = art.blocks.map((b) => {
   if (b.h2) { hN++; heads.push({ id: 'h-' + hN, t: b.h2 }); return '    ' + el('h2', b.h2).replace('<h2 ', '<h2 id="h-' + hN + '" '); }
   if (b.p) return '    ' + el('p', b.p);
   if (b.note) return '    ' + el('div', b.note, 'note');
+  // {project: "magnit"} — карточка «Полезный сервис» из XPAT4.PROJECTS в xpat4.js
+  if (b.project) return '    <aside class="xp-proj" data-xp-project="' + escAttr(b.project) + '"></aside>';
   if (b.table) {
     // {table: {head: [{ru,en,zh}], rows: [[{ru,en,zh}, ...]]}}; the first cell of a row is its header
     const head = b.table.head.map((h) => `<th scope="col" ${attrs(h)}>${toHtml(h.ru)}</th>`).join("");
