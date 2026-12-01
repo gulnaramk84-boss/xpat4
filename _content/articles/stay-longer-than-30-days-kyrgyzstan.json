@@ -136,6 +136,9 @@
         "ru": "Текст статьи 431 мы сверили в базе Минюста 19 ноября 2026 года. Постановление о регистрации № 600 мы читали только в пересказе изданий, поэтому перечень стран и сроки сверьте в «Кызмат».",
         "en": "We checked the text of Article 431 in the Ministry of Justice database on 19 November 2026. We read the registration resolution No. 600 only as retold by news outlets, so check the country list and periods with Kyzmat."
       }
+    },
+    {
+      "project": "magnit"
     }
   ],
   "sources": [

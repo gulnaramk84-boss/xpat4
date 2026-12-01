@@ -757,6 +757,12 @@ XPAT4.initWidget = function() {
 
 /* ── PROJECT CARDS (our other projects, shown where they fit) ── */
 XPAT4.PROJECTS = {
+  magnit: {
+    url: 'https://learn.xpat4.org/',
+    ru: { title: 'Magnit Academy — русский и кыргызский онлайн', desc: 'Живые занятия в группе с преподавателем, короткие уроки с телефона и ИИ-репетитор. Бесплатный тест уровня за 5 минут.' },
+    en: { title: 'Magnit Academy — Russian and Kyrgyz online', desc: 'Live group classes with a teacher, short lessons on your phone and an AI tutor. Free 5-minute level test.' },
+    zh: { title: 'Magnit Academy — 在线学俄语和吉尔吉斯语', desc: '与老师一起上小组直播课，用手机学短课，还有AI辅导。免费5分钟水平测试。' }
+  },
   resumelink: {
     url: 'https://resumelink.cc/',
     ru: { title: 'ResumeLink — резюме в виде ссылки и QR-кода', desc: 'Загрузите резюме в PDF или DOCX и получите личную ссылку, QR-код и оценку ATS. Бесплатно, без регистрации.' },
@@ -808,7 +814,7 @@ XPAT4.renderProjects = function() {
     '.xp-title{font:400 19px/1.3 "Cormorant Garamond",serif;color:#1a1814}',
     '.xp-desc{grid-column:1;font:300 13px/1.6 "DM Sans",sans-serif;color:rgba(26,24,20,.6)}',
     '.xp-go{grid-column:2;grid-row:2/4;align-self:center;font:500 12px "DM Sans",sans-serif;color:#2d5a3d;white-space:nowrap}',
-    '.xp-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:0 auto;padding:0 48px 72px}',
+    '.xp-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:1100px;margin:0 auto;padding:0 48px 72px}',
     '.xp-row .xp-proj{margin:0}.xp-row .xp-card{height:100%;grid-template-columns:1fr}',
     '.xp-row .xp-go{grid-column:1;grid-row:auto;margin-top:8px}',
     '@media(max-width:700px){.xp-wrap{padding:0 20px 40px}}',
