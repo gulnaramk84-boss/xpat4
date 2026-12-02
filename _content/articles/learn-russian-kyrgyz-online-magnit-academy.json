@@ -1,7 +1,7 @@
 {
   "slug": "learn-russian-kyrgyz-online-magnit-academy",
   "date": "2026-12-01",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "category": "life",
   "title": {
     "ru": "Русский и кыргызский онлайн: курс Magnit Academy для иностранцев",
@@ -53,8 +53,8 @@
           "en": "Real situations first: greetings, prices, directions, numbers. Words you can use the same day."
         },
         {
-          "ru": "Уровни от начального до продвинутого. Сейчас в курсе 44 урока, их становится больше. Прогресс сохраняется в аккаунте и виден на любом устройстве.",
-          "en": "Beginner to advanced. The course has 44 lessons so far, and more are being added. Your progress is saved in your account on any device."
+          "ru": "Уровни от начального до продвинутого. Сейчас в курсе 68 уроков, их становится больше. Прогресс сохраняется в аккаунте и виден на любом устройстве.",
+          "en": "Beginner to advanced. The course has 68 lessons so far, and more are being added. Your progress is saved in your account on any device."
         },
         {
           "ru": "Сертификат. Пройдите все уроки курса и все тесты (не меньше 60% в каждом) — и распечатайте сертификат об окончании или сохраните его в PDF.",
@@ -70,6 +70,10 @@
     },
     {
       "ol": [
+        {
+          "ru": "Попробуйте бесплатный урок без регистрации: [русский](https://learn.xpat4.org/try/ru-1) или [кыргызский](https://learn.xpat4.org/try/ky-1).",
+          "en": "Try a free lesson without signing up: [Russian](https://learn.xpat4.org/try/ru-1) or [Kyrgyz](https://learn.xpat4.org/try/ky-1)."
+        },
         {
           "ru": "Если уже немного знаете язык, пройдите [бесплатный тест уровня](https://learn.xpat4.org/placement) — он занимает около 5 минут.",
           "en": "If you already know a little, take the [free level test](https://learn.xpat4.org/placement). It takes about five minutes."
