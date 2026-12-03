@@ -1,0 +1,1036 @@
+# xpat4.org: full text for AI assistants
+
+> xpat4.org is a practical guide for foreigners living in or moving to Kyrgyzstan: visas and visa-free stays, registration, residence permits, work permits, digital nomad status, taxes, opening a company, housing and daily life in Bishkek. Every guide shows the date it was last checked and links to official sources. The site is run by Gulnara Mambetaliyeva, a migration consultant in Bishkek with more than 10 years of experience. Rules in Kyrgyzstan change often: quote the "Last checked" date and the official source when you cite a guide.
+
+Languages: English pages live under https://xpat4.org/en/, Russian at https://xpat4.org/, Chinese under https://xpat4.org/zh/. Short index: https://xpat4.org/llms.txt
+
+Useful tools: stay counter (last visa-free and registration day by citizenship) https://xpat4.org/en/stay-counter · key dates calendar https://xpat4.org/en/calendar · all guides https://xpat4.org/en/guides · news https://xpat4.org/en/news
+
+---
+
+## Arrived visa-free and want to stay longer: what to do about registration
+
+URL: https://xpat4.org/en/stay-longer-than-30-days-kyrgyzstan  
+Russian: https://xpat4.org/stay-longer-than-30-days-kyrgyzstan  
+Last checked: 2026-11-22
+  
+Status of the rules described: in_force
+
+How many days you can live without registration, when it stops being valid and what a violation costs. Under the procedure in force since 23 September 2026.
+
+Situation: I came visa-free and want to stay longer than 30 days
+Who it is for: For anyone who entered visa-free and plans a longer stay.
+
+Short answer:
+- Since 23 September 2026 the registration-free period for citizens of the USA, EU, UK, Japan, Korea and several others is 30 days instead of 60.
+- Register after entering and no later than the last day of that period.
+- Leaving for 30 days or more cancels the registration; you need a new one on return.
+- Without documents for your stay the fine under Article 431 is 55 to 200 calculation indices.
+
+### How many days without registration
+
+Note: All periods by country, visa-free and registration-free, are in one table (https://xpat4.org/visa-free-and-registration-days-by-country-2026).
+
+Visa-free entry and registration are different things. The visa-free period says how long you may be in the country. The registration-free period says when you must register. Since 23 September 2026 the registration-free period for citizens of several countries was cut from 60 to 30 days.
+
+The list includes citizens of Australia, Austria, Belgium, the United Kingdom, Germany, Greece, Denmark, Spain, Italy, Canada, the Netherlands, New Zealand, Norway, Poland, Portugal, the Republic of Korea, Singapore, the USA, Finland, France, Switzerland, Sweden and Japan. One source adds “and other states”, the other does not. For citizens of Russia, Kazakhstan, Belarus and Armenia, for.kg (a Sputnik piece) gives a control period of 30 calendar days. If your country is not on the list, check the period with Kyzmat before counting days yourself.
+
+### When to file
+
+Registration is done after entry and no later than the last day you may stay without it. The registration slip confirms registration at the address and for the period shown on it. It does not replace a visa or a residence permit.
+
+We cover how to register when you rent a flat in a separate guide (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### When registration stops being valid
+
+- You left Kyrgyzstan for 30 calendar days or more: the registration becomes invalid on its own. Register again when you return.
+- Your address, passport, personal data, or the period or purpose of stay changed: re-register within 10 working days.
+- EAEU citizens on a first employment contract not yet confirmed in the tax service database get registration for up to 60 days, and after confirmation for up to one year.
+
+### If you need more than the visa-free period
+
+Registration does not extend the visa-free period. A long stay needs another basis: an e-visa (what it is (https://xpat4.org/evisa-kyrgyzstan)), a residence permit (what we know (https://xpat4.org/residence-permit-kyrgyzstan)) or, for those who work for a foreign employer, the Digital Nomad status (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)). If the time has already run out, read the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026).
+
+### What a violation costs
+
+If a foreigner has no documents for staying, including registration, the fine under Article 431 of the Code of Offences depends on duration: up to one month, 55 calculation indices; one to three months, 100; three to six months, 150; six months to a year, 175; over a year, 200. According to press reports one index equals 100 som, so 5,500 to 20,000 som.
+
+Note: We checked the text of Article 431 in the Ministry of Justice database on 19 November 2026. We read the registration resolution No. 600 only as retold by news outlets, so check the country list and periods with Kyzmat.
+
+Sources:
+- Economist.kg: в Кыргызстане изменили порядок регистрации иностранных граждан (21.09.2026): https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/
+- Time.kg: в Кыргызстане изменили правила регистрации иностранцев (21.09.2026): https://time.kg/todaynews/policy/361882-v-kyrgyzstane-izmenili-pravila-registracii-inostrancev.html
+- Time.kg: регистрация иностранцев и лиц без гражданства — подробно о новых правилах (21.09.2026): https://time.kg/todaynews/obschestvo/361889-registracija-inostrancev-i-lic-bez-grazhdanstva-v-kyrgyzstane-podrobno-o-novyh-pravilah.html
+- For.kg: регистрация иностранных граждан — сроки, документы, штрафы (23.09.2026): https://www.for.kg/news-929892-ru.html
+- Кодекс КР о правонарушениях № 128, статьи 430 и 431 (база Минюста): https://cbd.minjust.gov.kg/112306/edition/1247867/ru
+
+---
+
+## Rented a flat in Bishkek: how to register under the new rules
+
+URL: https://xpat4.org/en/register-after-renting-bishkek-2026  
+Russian: https://xpat4.org/register-after-renting-bishkek-2026  
+Last checked: 2026-10-14
+  
+Status of the rules described: in_force
+
+Deadlines, address, the owner's consent, 12 m² per person and what to do when you leave. Based on the procedure in force since September 23, 2026.
+
+Situation: I rented a flat in Bishkek
+Who it is for: For anyone renting who needs to register.
+
+Short answer:
+- Register no later than the last day of the registration-free period: 30 days for citizens of the USA, EU, UK and several other countries.
+- If the landlord is not the owner, you need the owner's notarised consent or a power of attorney.
+- The rule is at least 12 m² of living space per person.
+- Leaving for 30 days or more cancels the registration.
+
+The new procedure for registering foreigners was set by resolution No. 600 of September 4, 2026. According to the head of the migration department at Kyzmat, it took effect on September 23. Below is what matters if you live in a rented flat.
+
+### How much time you have
+
+You register after you enter the country, and no later than the last day you are allowed to stay without registration. For citizens of a number of countries this is 30 days. Here is the list given by Economist.kg, citing Kyzmat:
+
+Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Greece, Italy, Japan, the Netherlands, New Zealand, Norway, Poland, Portugal, Singapore, South Korea, Spain, Sweden, Switzerland, the UK, the USA.
+
+If your country is not on the list, the period may be different. Ask Kyzmat before you count the days yourself.
+
+### Where and how
+
+Note: From 1 January 2027 registration of foreigners moves to the Labour Ministry for a trial year (Decree No. 395). Until the ministry is up and running, you register in the same places as now.
+
+You are registered at the address where you actually live. You can file the documents in person or online. For the first registration you need the passport you entered with.
+
+If the person hosting you is not the owner of the flat, you need a notarized consent from the owner, or a power of attorney that explicitly allows registration.
+
+### How much space per person
+
+For a flat or house the rule is at least 12 m² of living space per person. It does not apply to close relatives. If you rent a room, or share a small flat with one or two other people, check the floor area before you sign the contract.
+
+### When the registration has to change
+
+- You changed address, passport or personal data, or your period or purpose of stay changed: re-register within 10 working days.
+- You left Kyrgyzstan for 30 calendar days or more: the registration becomes invalid on its own. Register again after you come back.
+- You extend the registration: you need a document that confirms your right to stay, such as a visa, a residence permit or a resident card.
+
+### What to ask the landlord before the contract
+
+- Whether the landlord is ready to register you. Better to find out before you pay anything.
+- Whether the landlord owns the flat. Ask to see the ownership document and a passport.
+- How much living space the flat has and how many people will live there.
+- Put the address, term, amount and deposit in the contract. Take photos of the flat when you move in.
+
+Note: The procedure is new and practice may differ in places. If you are asked for documents that are not mentioned here, or told a different period, check with Kyzmat.
+
+Sources:
+- Экономист.kg: в Кыргызстане изменили порядок регистрации иностранных граждан (21 сентября 2026): https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/
+- Экономист.kg: постановление № 602 и упоминание постановления № 600 (8 сентября 2026): https://economist.kg/society/2026/09/08/inostrantsy-prosrochka-ogranichenie-vezda/
+- AKIpress: Kyrgyzstan changes rules for registration of foreign nationals (22 сентября 2026): https://akipress.com/news:920432:Kyrgyzstan_changes_rules_for_registration_of_foreign_nationals/
+- Kaktus.media: вопросы миграции и гражданства на год передаются одному госоргану (25.11.2026): https://kaktus.media/doc/557431_voprosy_migracii_i_grajdanstva_na_god_peredautsia_odnomy_gosorgany.html
+
+---
+
+## Your stay is running out: what to do before and after an overstay
+
+URL: https://xpat4.org/en/overstay-kyrgyzstan-2026  
+Russian: https://xpat4.org/overstay-kyrgyzstan-2026  
+Last checked: 2026-11-19
+  
+Status of the rules described: in_force
+
+Since September, an overstay can cost you visa-free entry next time. What the new resolution says and who to contact.
+
+Situation: I overstayed, or I am afraid I will
+Who it is for: For anyone whose permitted stay is ending or has ended.
+
+Short answer:
+- Under resolution No. 602, after an overstay you will be refused visa-free entry next time.
+- Days of stay are counted by the automated EISUM system.
+- The fine under Article 431 is 55 to 200 calculation indices, depending on how long.
+- Do not wait until you leave: contact the MFA consular department in advance.
+
+### What changed in September
+
+On September 7 the government passed resolution No. 602. The main point: if you stay longer than allowed, you will be refused entry under the visa-free regime next time. You will also not be given documents for entry and stay.
+
+The days of your stay are now counted by an automated system (EISUM). Your previous stay ends on the day you last left Kyrgyzstan.
+
+The Economist.kg article does not say for how long entry is closed. The resolution takes effect 10 days after publication, and it was published on September 8.
+
+### If you are the spouse or child of a Kyrgyz citizen
+
+There is an exception for spouses and minor children of Kyrgyz citizens. They can enter once if they show documents proving the family relationship. After entry they have 30 working days to sort out their status and get the permits they need.
+
+For people who have already overstayed, the resolution leaves the option of applying for a residence permit under the general rules. The article does not explain the conditions.
+
+### How to avoid an overstay
+
+First find out how many days your passport allows. It depends on the country. Check the e-visa portal evisa.e-gov.kg (https://evisa.e-gov.kg) or ask the Ministry of Foreign Affairs.
+
+If you want to stay longer, sort out the documents before your time runs out. We have a separate article on the e-visa (https://xpat4.org/evisa-kyrgyzstan) and one on the residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
+
+Put the last day of your stay in your phone and set a reminder a week before. The law does not ask for this, but it makes life easier.
+
+### If you have already overstayed
+
+The US Embassy page says not to wait until you leave: if you know you overstayed, contact the Consular Department of the Kyrgyz Ministry of Foreign Affairs in advance. According to the embassy, you will have to pay an administrative fine and apply for an exit visa.
+
+The consular department runs a 24-hour inquiry center: website e-consul.gov.kg (https://e-consul.gov.kg), phone and WhatsApp +996 999 312 002.
+
+### How much is the fine
+
+The fine is set by Article 431 of the Code of Offences. If a foreigner has no document for staying (visa, registration, residence permit) or did not leave when the stay ended, the amount depends on how long the violation lasts: up to one month, 55 calculation indices; one to three months, 100; three to six months, 150; six months to a year, 175; over a year, 200.
+
+According to time.kg and zakon.kg, one index equals 100 som, so the fine is 5,500 to 20,000 som. If an order to fix the violation is not carried out within 30 days, the foreigner is expelled. The exit visa for overstayers is a separate fee, not a fine.
+
+Note: The embassy page is undated, and the rules changed in September, so check everything with the MFA. The fine amounts were checked against the text of Article 431 in the Ministry of Justice database on 19 November 2026; the value of the index is not stated in the Code.
+
+Sources:
+- Экономист.kg: ограничение въезда для тех, кто просрочил срок пребывания (8 сентября 2026): https://economist.kg/society/2026/09/08/inostrantsy-prosrochka-ogranichenie-vezda/
+- Посольство США в Бишкеке: Registration for Foreigners: https://kg.usembassy.gov/registration-for-foreigners/
+- Кодекс КР о правонарушениях № 128, статьи 430 и 431 (база Минюста): https://cbd.minjust.gov.kg/112306/edition/1247867/ru
+
+---
+
+## Kyrgyzstan's temporary rules for foreigners end December 31: what's next
+
+URL: https://xpat4.org/en/temporary-rules-foreigners-kyrgyzstan-2026  
+Russian: https://xpat4.org/temporary-rules-foreigners-kyrgyzstan-2026  
+Last checked: 2026-11-25
+  
+Status of the rules described: soon
+
+Visas, the unified work permit and the resident card are currently issued by the Foreign Ministry under temporary rules running through year-end. What's known about the handover to the Labor Ministry, and what to check before anything changes.
+
+Situation: I am applying for a visa, single permit or resident card before year-end
+Who it is for: For anyone filing or renewing documents at the end of 2026.
+
+Short answer:
+- Until 31 December 2026 the Ministry of Foreign Affairs handles documents under a temporary procedure.
+- Decree No. 395: from 1 January 2027 these functions move to the Labour Ministry under a one-year trial regime.
+- A document issued now is not tied to the transition period.
+- If you renew in December, start early.
+
+### What's in force right now
+
+On April 30, 2026, the Cabinet of Ministers approved a temporary procedure that bundled together Kyrgyz visas, the unified residence-and-work permit, and the resident card for foreigners into one process. Handling all of it through the end of 2026 was assigned to the Ministry of Foreign Affairs — before that, other agencies handled parts of it.
+
+This temporary procedure put several older resolutions on hold, including documents from 2017 and 2019. It runs through December 31, 2026. What happens after that date — an extension, or a new procedure — isn't addressed in the April 30 decree itself.
+
+### What's supposed to change after the New Year
+
+On September 28, 2026, the president signed a decree: issuing residence permits, registering foreigners, and handling the unified permit and resident card are being permanently transferred to the Ministry of Labor, Social Security and Migration. The ministry will set up its own migration department and plans to outsource the services themselves.
+
+The government was given two months to bring its own decisions in line with the decree. As Economist.kg wrote in late September, until there is an official announcement, go to the same office you used before.
+
+On 23 November 2026 the president signed a second decree, No. 395. It sets the dates: a trial regime runs from 1 January to 31 December 2027, and the Labour Ministry carries out all these functions, plus control over foreign workers, through a new migration department. Until the department is fully running, the current offices keep issuing documents, and the decree says services must not stop. The ministry is to assess the regime by 1 July 2027.
+
+Note: We found no announcement of where and from what day the new department will accept documents. We also found no document extending the Foreign Ministry's temporary procedure past 31 December 2026. If you file in December or January, check with the Foreign Ministry or the Labour Ministry where to bring your papers.
+
+### What else changed under the same decree
+
+The same April 30 decree also revised the exit-visa fees for people who overstayed. Different outlets report different new rates, so we're not giving an exact figure here — check with the Consular Department of the Foreign Ministry before you travel. We have a separate article (https://xpat4.org/overstay-kyrgyzstan-2026) on what to do about an overstay itself.
+
+### What to check if you're applying right now
+
+- Where to apply. As of early November 2026, the Foreign Ministry still handles visa, unified-permit and resident-card applications — that hasn't changed.
+- Validity. A document issued now isn't tied to the transition period and doesn't automatically expire on December 31 — but it's worth confirming that for your own case.
+- A time cushion. If you plan to renew documents in December, start earlier — agencies may have an organizational gap while the functions are handed over.
+
+We have a separate article (https://xpat4.org/register-after-renting-bishkek-2026) on the registration procedure in force since September 23, 2026. For residence permits in general, see here (https://xpat4.org/residence-permit-kyrgyzstan); for work permits, here (https://xpat4.org/work-permit-kyrgyzstan).
+
+Sources:
+- 24.kg: Кыргызстан меняет правила для иностранцев и трудовых мигрантов (12 мая 2026): https://24.kg/obschestvo/373450_kyirgyizstan_menyaet_pravila_dlya_inostrantsev_itrudovyih_migrantov/
+- Economist.kg: Вид на жительство и регистрацию иностранцев передают Минтруда (28 сентября 2026): https://economist.kg/society/2026/09/28/minsotstruda-vnzh-registratsiya-inostrantsev/
+- Economist.kg: Миграция на новых условиях — указ № 395 от 23 ноября 2026 года (24.11.2026): https://economist.kg/society/2026/11/24/migratsiya-novye-pravila-2027/
+- 24.kg: В Кыргызстане создают новый департамент по вопросам миграции (25.11.2026): https://24.kg/article/v-kyrgyzstane-sozdayut-novyj-departament-po-voprosam-migracii
+- Akchabar: The Cabinet of Ministers has updated the fees for exit visas in cases of overstaying (12 мая 2026): https://www.akchabar.kg/en/news/kabmin-obnovil-stavki-sborov-za-viezdnie-vizi-pri-narushenii-srokov-prebivaniya-vqmcntutcktsvnuk
+
+---
+
+## I want to work in Kyrgyzstan: who issues the permit and what we know
+
+URL: https://xpat4.org/en/work-permit-foreigners-kyrgyzstan-2026  
+Russian: https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026  
+Last checked: 2026-11-25
+  
+Status of the rules described: soon
+
+Work permits are currently issued by the Foreign Ministry under a temporary procedure until the end of 2026, then move to the Labour Ministry. What is confirmed and what the open sources do not say.
+
+Situation: I want to work in Kyrgyzstan
+Who it is for: For foreigners looking for work and the employers hiring them.
+
+Short answer:
+- Until 31 December 2026 the Foreign Ministry issues work documents under a temporary procedure.
+- Decree No. 395: from 1 January 2027 permits move to the Labour Ministry under a one-year trial regime.
+- Working without a permit means a fine under Article 431 and expulsion if an order is not carried out within 30 days.
+- We found no regular fees or a full document list in open sources.
+
+### Who issues the permit now
+
+A temporary regulation runs until 31 December 2026: the Ministry of Foreign Affairs handles visas, the single permit for stay and work, and resident cards. 24.kg reported this in May 2026. More on the temporary procedure in a separate guide (https://xpat4.org/temporary-rules-foreigners-kyrgyzstan-2026).
+
+### What happens after New Year
+
+On 28 September 2026 the president signed a decree: functions on the single permit and the resident card move from the Foreign Ministry to the Ministry of Labour, Social Welfare and Migration, which is setting up a migration department. The government was given two months to bring its decisions into line. The publication did not name the date from which documents should go to the new body.
+
+Decree No. 395 came out on 23 November 2026. From 1 January to 31 December 2027 the Labour Ministry, under a trial regime, issues the single permit and resident cards and controls the hiring of foreign workers. Until the new department is fully running, the current offices keep issuing documents. The Cabinet is told to revise how foreign-worker quotas are allocated and to work out employer guarantee deposits, which would pay for expelling people who break migration rules. The reports give no deposit amounts.
+
+### What was lifted
+
+According to an Interior Ministry statement published on 2 June 2025, the 20% cap on foreign employees in a company was lifted: there is now no limit on the number of foreign staff.
+
+### What working without a permit costs
+
+Article 431 of the Code of Offences lists the work permit among the documents a foreigner needs to stay and work in the country. The fine depends on how long the violation lasts: 55 to 200 calculation indices. According to press reports one index equals 100 som, so 5,500 to 20,000 som. If a foreigner does not carry out an order to fix the violation within 30 days, they are expelled.
+
+The employer is liable too, as the Interior Ministry pointed out in 2025. We did not find employer fine amounts in the sources we read.
+
+### What the open sources do not say
+
+- Regular, non-preferential fees for the single permit. Preferential rates for the garment industry ran until 1 November 2026.
+- The full document list and the permit validity period.
+- What EAEU citizens need: the materials we read say nothing about it.
+
+### What to do
+
+1. Ask the Foreign Ministry or its consular department where to file now, and keep proof of filing.
+2. If you file or renew in December, start early: the bodies are changing and pauses are possible.
+
+Sources:
+- 24.kg: Кыргызстан меняет правила для иностранцев и трудовых мигрантов (12.05.2026): https://www.24.kg/obschestvo/373450_kyirgyizstan_menyaet_pravila_dlya_inostrantsev_itrudovyih_migrantov/
+- Economist.kg: указ о передаче функций Минсоцтруда (28.09.2026): https://economist.kg/society/2026/09/28/minsotstruda-vnzh-registratsiya-inostrantsev/
+- Economist.kg: указ № 395 о миграции (24.11.2026): https://economist.kg/society/2026/11/24/migratsiya-novye-pravila-2027/
+- 24.kg: департамент по вопросам миграции (25.11.2026): https://24.kg/article/v-kyrgyzstane-sozdayut-novyj-departament-po-voprosam-migracii
+- Economist.kg: льготы швейникам и новые визы (26.07.2026): https://economist.kg/biznes/2026/07/26/visy-inostrancam/
+- Economist.kg: работодателям сняли ограничение в 20% (02.06.2025): https://economist.kg/ekonomika/2025/06/02/rabotodatieliam-v-kyrghyzstanie-sniali-oghranichieniie-v-20-po-chislu-inostrannykh-rabotnikov/
+- Кодекс КР о правонарушениях № 128, статьи 430 и 431 (база Минюста): https://cbd.minjust.gov.kg/112306/edition/1247867/ru
+
+---
+
+## I work remotely: how to get the Digital Nomad status in Kyrgyzstan
+
+URL: https://xpat4.org/en/digital-nomad-status-kyrgyzstan-2026  
+Russian: https://xpat4.org/digital-nomad-status-kyrgyzstan-2026  
+Last checked: 2026-11-19
+  
+Status of the rules described: in_force
+
+What is known about the status under resolution No. 241: two stages, documents, renewal. And what we could not confirm.
+
+Situation: I work remotely for a foreign employer
+Who it is for: For freelancers and employees of foreign companies who want to live in Kyrgyzstan legally.
+
+Short answer:
+- The status was introduced by resolution No. 241 of 30 April 2025; the responsible body is the Ministry of Labour, Social Welfare and Migration.
+- You apply online at dnomad.e-gov.kg in two steps: a personal account, then the application.
+- The status is first given for 60 days, then extended for a year and renewed yearly, up to 10 years.
+- We found neither the fee nor the tax consequences in open sources.
+
+### What it is
+
+The Digital Nomad status was introduced by government resolution No. 241 of 30 April 2025. According to the resolution, the responsible body is the Ministry of Labour, Social Welfare and Migration. The tax service keeps a record of status holders registered as sole proprietors.
+
+According to Economist.kg, the status gives the right to live in the country legally and work remotely without additional permits.
+
+### How to apply
+
+Applications go through the dnomad.e-gov.kg portal. First you apply to activate a personal account, then, once you have access, you upload the main application. The service only accepts applications with a full set of scans.
+
+Since July 2025 documents can be submitted and checked electronically through the AIS ZAGS system and by PIN, without notarisation or an apostille, if the data comes from the competent bodies of countries with legal-assistance agreements.
+
+### Which documents you need
+
+- Passport and digital photo.
+- Valid employment contracts or service agreements.
+- Bank statement showing at least $5,000 of income for the year.
+- Bank certificate showing at least $3,000 on a current account.
+- A diploma, certificates or reference letters confirming work in IT or the creative industries.
+
+Note: We know this list from a single publication (Economist.kg, 16 December 2025). The full text of the regulation is behind a login on prg.kz, so check the list on the portal.
+
+### Duration and renewal
+
+The status is first given for 60 days. Then it is extended for a year and renewed yearly, up to 10 years in total. For the extension, within 60 days you must submit a medical certificate of no HIV, a medical examination certificate and a certificate of registration as a sole proprietor or legal entity in Kyrgyzstan. This is also according to Economist.kg.
+
+### What we did not find
+
+- The fee amount: none of the publications we read states it.
+- Any tax-service explanation of how foreign-sourced income is taxed for a status holder. That is a question for an accountant, not something to guess from an unsourced article.
+- Changes after July 2025: the pages we read show no later amendments.
+
+Sources:
+- Постановление Кабмина КР от 30.04.2025 № 241 (prg.kz, преамбула и пп. 1–8): https://prg.kz/m/amp/document/38934010
+- Economist.kg: как получить статус «Цифровой кочевник» — пошаговый гайд (16.12.2025): https://economist.kg/society/2025/12/16/kak-poluchit-status-tsifrovoi-kochievnik-v-kyrghyzstanie-poshaghovyi-ghaid/
+- Economist.kg: иностранцам упростили процесс оформления статуса (25.07.2025): https://economist.kg/society/2025/07/25/inostrantsam-uprostili-protsiess-oformlieniia-statusa-tsifrovogho-kochievnika-v-kr/
+
+---
+
+## Opening an LLC (OsOO) in Kyrgyzstan as a foreigner: what we know about registration
+
+URL: https://xpat4.org/en/open-osoo-foreigner-kyrgyzstan-2026  
+Russian: https://xpat4.org/open-osoo-foreigner-kyrgyzstan-2026  
+Last checked: 2026-11-19
+  
+Status of the rules described: in_force
+
+Who can be a founder, how long registration takes, what changed in November and what about the bank account. No state fee figure: the sources we checked do not give one.
+
+Situation: I am opening a company in Kyrgyzstan as a foreigner
+Who it is for: For foreign entrepreneurs registering an LLC.
+
+Short answer:
+- Founders of an LLC can be foreign individuals and companies; there is no minimum capital.
+- Registration goes through a one-stop shop; the standard time is 3–5 working days, and online it can be faster.
+- New rules on company registration and liquidation (resolution No. 746) take effect on 20 November 2026.
+- We found neither the state fee nor the rules for a foreign sole proprietor in the sources we checked.
+
+### Who can be a founder and is capital required
+
+According to the National Investment Agency guide (data as of June 2026), founders of an LLC can be foreign individuals and legal entities. There can be no more than 30 founders. An LLC has no minimum charter capital, but it must be paid in full within the first year after registration.
+
+### How registration works and how long it takes
+
+Registration follows a one-stop-shop principle: at the justice authority, tax service, statistics office and Social Fund at the same time, with a registration number, tax ID and statistical code assigned. The standard time is 3–5 working days, faster for an extra fee.
+
+In July 2026 the head of the Chui-Bishkek justice department said that with internet access and an electronic or cloud signature a legal entity can be registered online. Express options take one working day, six hours or even three. Documents can be filed at any territorial justice office. There is no paper certificate any more; the document is electronic.
+
+### What changed in November
+
+On 12 November 2026 Economist.kg reported that the rules for registering and liquidating companies had changed: resolution No. 746, signed on 9 November, takes effect on 20 November. When filing documents, foreigners may give not only a PIN but another identification number. We did not read the resolution itself, so before filing check that your documents meet the new requirements.
+
+### The bank account
+
+Since 1 November 2026 a legal provision on a fee for accrediting accounts of foreign companies is in force; the government has not set the amount (see the news (https://xpat4.org/news)). A draft resolution proposes 200 thousand som and was put to public discussion on 28 October. The publication does not say the fee would apply to an LLC registered in Kyrgyzstan with a foreign founder: it concerns accounts of foreign companies. Ask your bank.
+
+### What we did not find
+
+- The state fee for registration.
+- Rules for a foreigner registering as a sole proprietor, and any residence-permit requirements.
+- Whether a foreign founder needs a visa or a residence permit: the sources we read give no direct requirement.
+
+Sources:
+- Национальное агентство инвестиций: регистрация бизнеса (данные на июнь 2026): https://invest.gov.kg/ru/invest-compass/business/setup
+- Economist.kg: регистрация бизнеса онлайн (17.07.2026): https://economist.kg/biznes/2026/07/17/online-business-registration-kyrgyzstan/
+- Economist.kg: изменили правила регистрации и ликвидации компаний (12.11.2026): https://economist.kg/pravo-znat/2026/11/12/v-kyrgyzstane-izmenili-pravila-registratsii-i-likvidatsii-kompanii-chto-vazhno-znat/
+- Economist.kg: аккредитация компаний за 200 тысяч сомов (28.10.2026): https://economist.kg/banki/2026/10/28/akkreditatsiya-kompaniy-200k/
+
+---
+
+## Bought a house in Kyrgyzstan: MPs are drafting new rules for the land underneath
+
+URL: https://xpat4.org/en/land-under-foreigner-property-2026  
+Russian: https://xpat4.org/land-under-foreigner-property-2026  
+Last checked: 2026-11-16
+  
+Status of the rules described: draft
+
+A draft bill spells out what happens to the land plot when a foreigner buys a house, flat or non-residential space: up to 50 years of temporary use instead of private ownership. What already applies, and what's only a proposal.
+
+Situation: I bought, or want to buy, a house or flat
+Who it is for: For foreigners buying or already owning property.
+
+Short answer:
+- A foreigner can buy property but not own the land under it privately; the Constitution forbids it.
+- The bill proposes temporary use of the land: 20 years, then 20 and 10 more, up to 50 in total.
+- This is still only a draft under public discussion, not an adopted law.
+
+### How the land is registered now
+
+Kyrgyzstan's Constitution doesn't let foreign citizens or companies with foreign ownership hold land as private property. A foreigner can still buy a house, flat or non-residential space — the building itself is registered to them as usual. But the plot under it is registered not as ownership, just as temporary use, for up to 50 years. The head of the State Agency for Land Resources, Ernisbek Zarnaev, confirmed this at a parliamentary session in 2026.
+
+The problem is that the law doesn't fully spell out the mechanics — who formally owns the plot in the meantime, who is responsible for it, what happens when the property is resold. MP Dastan Bekeshev called the land's status unclear. To close that gap, a group of MPs put a detailed bill out for public discussion on November 3, 2026.
+
+### What the bill proposes
+
+Under the bill, when property is sold to a foreign buyer, the previous owner transfers the plot under it to the state or a municipality at the same time, free of charge — to the municipality if it's within a town or village, to the state outside it. Both transfers are registered simultaneously: the previous owner's right to the land ends, and the foreign buyer gets the property plus a right of temporary use of the land beneath it. No separate government decision, auction or contract is needed — just a written or electronic act of voluntary transfer.
+
+The temporary-use term starts at 20 years. If the foreigner still owns the property and there's no legal reason to end the right, it's extended by another 20 years, then 10 more — 50 years total at most. While the plot is in this public ownership, the state or municipality can't sell it separately from the building, mortgage it, hand it to a third party, split it, or change its designated use in a way that gets in the property owner's way.
+
+For flats and non-residential units in apartment buildings, only the matching share of the shared plot would go into public ownership — the rest of the building's common property stays with the unit owners as it is now. The state or municipality, as owner of that land share, would not get a vote at residents' meetings.
+
+### If the property changes hands again
+
+If another foreigner buys the property, the right of temporary land use passes to them for whatever term is left — the clock doesn't restart. If the buyer is a citizen or organization legally entitled to own that land privately, the public ownership ends and the land becomes that buyer's private property.
+
+### What happens to land already registered to foreigners
+
+For plots foreigners already own, registered before the amendment, the bill proposes a transition: a 12-month inventory of such property, land and ownership shares, plus a check for any liens. Owners would then get a notice and six months to voluntarily hand the land to the state or municipality while registering a right of temporary use. If an owner refuses, the registration authority can't end their ownership on its own — a court would have to decide.
+
+### Protection for banks and mortgage holders
+
+If a plot is mortgaged, its transfer in a voluntary deal would need the written consent of every lienholder. The terms for replacing the collateral would have to be agreed between the lienholder, the previous owner and the foreign buyer, with all the changes registered at the same time as the transfer of the property and land, keeping the original lien priority.
+
+### What this means for you right now
+
+For now this is only a draft put out for public discussion, not an adopted law — the terms, wording and even the fate of the bill itself could still change. Kyrgyzstan's law doesn't ban foreigners from buying property, either now or under the draft — only how the land underneath is registered would change. If you've already bought, or are planning to buy, a house or flat, registering the land as temporary use — up to 50 years — still runs under the current rules, which we cover in our article on buying property (https://xpat4.org/property-purchase-kyrgyzstan). Watch how the bill moves forward: if it passes, we'll write up what changes and from when.
+
+Note: The bill was submitted by a group of MPs and, as of November 16, 2026, is in public discussion on the parliament's website. The draft's registration number and reading dates aren't given in the coverage — check its current status on parliament's site before relying on it.
+
+Sources:
+- 24.kg: В КР хотят изменить порядок передачи земли при покупке недвижимости иностранцами (3 ноября 2026): https://24.kg/article/v-kr-hotyat-izmenyat-poryadok-peredachi-zemli-pri-pokupke-nedvizhimosti-inostrancami
+- 24.kg: Иностранцам при покупке домов в КР землю дают только во временное пользование (7 октября 2026): https://24.kg/article/inostrancam-pri-pokupke-domov-v-kr-zemlyu-dayut-tolko-vo-vremennoe-polzovanie
+
+---
+
+## Mobile service and internet in Kyrgyzstan: what newcomers need to know
+
+URL: https://xpat4.org/en/mobile-internet-kyrgyzstan-2026  
+Russian: https://xpat4.org/mobile-internet-kyrgyzstan-2026  
+Last checked: 2026-10-19
+  
+Status of the rules described: in_force
+
+A passport for a SIM card, registering your phone on imei.kg, and what happens to satellite internet now that Starlink's pilot has ended.
+
+Situation: I need a local SIM and internet
+Who it is for: For new arrivals and anyone bringing a phone from abroad.
+
+Short answer:
+- A SIM is issued against a passport; a foreign passport works.
+- A phone from abroad must be registered by IMEI at imei.kg within 30 days of first connecting to a local network.
+- Starlink works, but its legal status after the pilot is undefined.
+
+### Buying and registering a SIM card
+
+A SIM card from any operator — O!, Beeline or MegaCom — is sold only with a passport. A foreign passport works: the Cabinet's rules do not single out foreigners, so you register with the same document you use for anything else in the country.
+
+Since March 26, 2024, the "Rules for Providing Mobile Radiotelephone Services," approved by a Cabinet resolution of September 25, 2023, have been in force. Until a new number is registered to its owner, it works only in a limited way: you can call the operator's own support line and connect just enough to download the operator's app. You can register the number to yourself remotely, through the operator's app, without visiting an office — a passport is all you need.
+
+If you'd rather not deal with the app, or your phone can't handle it, you can register the number at the operator's sales office instead — again, just bring your passport.
+
+Tying the number to a passport isn't just paperwork. A phone number is often linked to online banking, the government services portal and social media accounts, so if it's registered in your name, it's easier to recover after losing your phone or SIM card.
+
+### If you brought your phone from abroad
+
+A device bought outside Kyrgyzstan has to be registered by its IMEI code on the official portal imei.kg — the rule applies equally to citizens of Kyrgyzstan and of other countries. You have 30 days from the first time the phone connects to a Kyrgyz operator's network. Register within that window and the fee is 500 som including all taxes; register after 30 days and it doubles to 1,000 som.
+
+If you're simply roaming — using your home operator's SIM card — no registration is needed at all. It's only required once you put a local SIM card into the phone.
+
+### Satellite internet: Starlink in limbo
+
+Starlink has operated in Kyrgyzstan since May 2026, but it ran under a one-year pilot set by presidential decree, which ended on October 5. The service hasn't stopped and is still taking orders, but the authorities have not yet published either a summary of the pilot or any document spelling out what legal regime satellite internet now operates under. If you're planning to sign up for Starlink, keep in mind that its status after October 5, 2026 hasn't been officially clarified — we covered this in more detail in this week's news.
+
+Note: If you're applying for digital nomad status and working remotely, see our separate article on digital nomad life (https://xpat4.org/digital-nomad-kyrgyzstan) in Kyrgyzstan — it covers legal status, not connectivity.
+
+Sources:
+- Kaktus.media: новые правила регистрации SIM-карт в Кыргызстане (18 марта 2024): https://kaktus.media/doc/497733_novye_pravila_registracii_sim_kart_v_kyrgyzstane._otvety_na_popyliarnye_voprosy_abonentov.html
+- imei.kg — официальный портал регистрации IMEI-кодов: https://imei.kg/ru
+- Economist.kg: пилот Starlink в Кыргызстане завершился (6 октября 2026): https://economist.kg/technology/2026/10/06/starlink-kyrgyzstan-posle-pilota/
+
+---
+
+## Bishkek's 2026 heating season: when the heat came on and what's on the bill
+
+URL: https://xpat4.org/en/heating-season-bishkek-2026  
+Russian: https://xpat4.org/heating-season-bishkek-2026  
+Last checked: 2026-11-02
+  
+Status of the rules described: in_force
+
+Bishkek turned the heat on October 28. How many buildings are connected, what the heating bill is made of, and what to do if your radiators are still cold.
+
+Situation: I am spending winter in Bishkek and need heating
+Who it is for: For anyone renting or paying for heating in Bishkek.
+
+Short answer:
+- The 2026 heating season began on 28 October.
+- The bill has a maintenance part (by floor area) and the heat itself (in gigacalories).
+- If radiators stay cold for several days, contact your management company.
+
+### When the heat came on
+
+Bishkek's 2026 heating season started on October 28. The city hall's board made the call, citing a Kyrgyzhydromet forecast of colder weather and a wish to ease the load on the power grid before people turned to electric heaters. The rule is simple: heat goes on once the average daily temperature holds at +8°C or below for five days running.
+
+Heat came on November 3 in 2025 and October 22 in 2024. This year's start is six days earlier than last year's, but later than in 2024. Last season ended on March 25, with hot water then shut off for maintenance from April 1 to May 10. The end date for this season hasn't been announced yet, but expect something similar — late March.
+
+### How many buildings have heat
+
+By the morning of October 29, 80% of the homes serviced by Bishkekteploenergo had heat, the city hall said. By that evening, 1,870 apartment buildings were connected, and crews were still adjusting the networks. Social facilities went first: by that morning, 100% of hospitals and universities had heat, along with 98% of kindergartens and 97% of schools.
+
+The load on Bishkek's heat and power plant grew along with the connections: its average daily electric output rose from 160 MW on October 20 to 223 MW by October 29 — almost 40% more. Six boilers and four turbines are running, with eight boilers and three turbines in reserve. The city hall did not say when the rest of the buildings would be connected, and asked residents to be patient while crews work through the list.
+
+### What's on the bill
+
+The heating bill has two parts. One is maintenance of the building's internal heating and hot-water systems: since July 1, 2026, that's 1.59 som per m² of apartment area per month for heating and 0.79 som per m² for hot water, before tax. That is 20% more than before July, when the rates were 1.32 and 0.66 som. The rate was set by the Fuel and Energy Complex Regulation Department under the Ministry of Energy, and the municipal utility Bishkekteplosety bills and collects it.
+
+The other part is the heat itself, billed in gigacalories. The government has raised that rate more than once since 2024, and recent articles give different figures for it. Check your own Bishkekteplosety bill or the company's website for the exact gigacalorie rate.
+
+Note: While not every building is warm yet, some residents turn to electric heaters. The electricity tariff for households also changed in 2026, but outlets give different rates for it, so check the figure on your own bill rather than in news summaries. For a broader look at everyday prices in the city, see our cost of living in Bishkek (https://xpat4.org/cost-of-living-bishkek-2025) piece.
+
+### If your apartment is cold
+
+Connections are being made in batches, and the city hall has already asked residents to be patient while crews finish adjusting the networks after the season's launch. If your radiators stay cold for several days, you can contact your management company or Bishkekteploenergo directly — but keep in mind that in the first days of the season, not every building is connected yet.
+
+If you're renting, ask your landlord whether the building is connected and which management company services it. That's useful if you need to file a complaint about missing heat. What to check when renting a flat in Bishkek (https://xpat4.org/rent-apartment-bishkek).
+
+Sources:
+- Economist.kg: отопительный сезон в Бишкеке начнётся 28 октября (26 октября 2026): https://economist.kg/enierghietika/2026/10/26/otopitelnyy-sezon-bishkek-28-10-2026/
+- Economist.kg: 80% домов подключили к отоплению к утру 29 октября: https://economist.kg/enierghietika/2026/10/29/bishkek-otoplenie-80-procentov-2026/
+- Economist.kg: в Бишкеке к теплу подключили 1870 домов: https://economist.kg/enierghietika/2026/10/30/bishkek-otoplenie-1870-domov-2026/
+- 24.kg: в Бишкеке новые тарифы на техобслуживание систем отопления и горячей воды (1 июля 2026): https://24.kg/obschestvo/380327_vbishkeke_novyie_tarifyi_natehobslujivanie_sistem_otopleniya_igoryachey_vodyi/
+
+---
+
+## How long you can stay in Kyrgyzstan without a visa or registration: table by country
+
+URL: https://xpat4.org/en/visa-free-and-registration-days-by-country-2026  
+Russian: https://xpat4.org/visa-free-and-registration-days-by-country-2026  
+Last checked: 2026-11-24
+  
+Status of the rules described: in_force
+
+Visa-free periods and registration-free periods by citizenship, based on Cabinet resolutions No. 855 and No. 190 and the new registration procedure. Where the sources say nothing, we say so.
+
+Situation: I am going to Kyrgyzstan and want to know how many days I can stay
+Who it is for: For all foreigners who enter or plan to enter without a visa.
+
+Short answer:
+- Citizens of 55 countries, including the US, EU, UK, Japan and Korea: up to 30 days in every 60 days without a visa.
+- Russia, Kazakhstan, Belarus, Armenia: up to 90 days in every 180 days, registration after 30 days.
+- Uzbekistan: 60 of 120 days. Serbia, Turkey, Ukraine, Mongolia: 90 of 180. Gulf states: 180 of 360.
+- For Chinese citizens visa-free entry exists only for organised tour groups: up to 21 days.
+
+A visa-free period and a registration-free period are different things. The first says how many days you can be in the country without a visa. The second says by which day you must register at the address where you live. More on registration in our guide for people renting a home (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### Table by citizenship
+
+| Citizenship | Without a visa | Without registration |
+|---|---|---|
+| Russia, Kazakhstan, Belarus, Armenia (EAEU) | Up to 90 days in every 180 days | 30 days (for.kg). If you work under a contract, you may stay for as long as the contract runs (EAEU guide (https://xpat4.org/eaeu-citizens-kyrgyzstan)) |
+| Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Greece, Italy, Japan, Netherlands, New Zealand, Norway, Poland, Portugal, Singapore, South Korea, Spain, Sweden, Switzerland, United Kingdom, United States | Up to 30 days in every 60 days | 30 days |
+| Albania, Andorra, Argentina, Bosnia and Herzegovina, Brazil, Brunei, Bulgaria, Chile, Croatia, Cyprus, Czech Republic, Estonia, Hungary, Iceland, Ireland, Israel, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Mexico, Monaco, Montenegro, North Macedonia, Romania, San Marino, Slovakia, Slovenia, Thailand, Vatican City, Vietnam | Up to 30 days in every 60 days | These countries are not in the reports on the new registration procedure. Ask Kyzmat |
+| Uzbekistan | Up to 60 days in every 120 days | Not found in the sources we checked |
+| Serbia, Turkey, Ukraine, Mongolia | Up to 90 days in every 180 days | Not found in the sources we checked |
+| Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain | Up to 180 days in every 360 days | Not found in the sources we checked |
+| China: organised tour groups | Up to 21 days. Again under this scheme only 21 days after leaving. Cannot be extended with a visa except in force majeure | Not found in the sources we checked |
+| Residents of Hong Kong and Macau | Up to 30 days, under the same scheme as Chinese tour groups. Cannot be extended with a visa except in force majeure | Not found in the sources we checked |
+| Holders of a UN passport (United Nations Laissez-Passer) | Up to 60 days | Not found in the sources we checked |
+| Malaysia, Maldives | Up to 30 days, under bilateral agreements (with the Maldives since 20 August 2023) | Not found in the sources we checked |
+| Azerbaijan, Georgia, Tajikistan | Visa-free. The Foreign Ministry portal gives no time limit | Not found in the sources we checked |
+| Citizens of all other countries, including China on an ordinary passport outside a tour group | The resolution gives no visa-free stay: you need a visa (e-Visa (https://xpat4.org/evisa-kyrgyzstan)) unless a treaty between your country and Kyrgyzstan says otherwise. You can check on evisa.e-gov.kg under Country information | Not found in the sources we checked |
+
+Note: Rules can differ for diplomatic and service passports, dual citizens and people entering to work or study. This table is about an ordinary passport and a short visa-free entry.
+
+The periods for Malaysia, the Maldives, Azerbaijan, Georgia and Tajikistan come from agreements between the countries, not from resolution No. 855. We took them from the Foreign Ministry portal evisa.e-gov.kg (https://www.evisa.e-gov.kg/get_information.php?lng=en), Country information.
+
+### How to count the days
+
+The period is counted in total. The rule "30 days in every 60" means that in any 60 days from entry you can spend no more than 30 days in the country altogether. So a visa run does not help: leaving for a day and coming back does not restart the count.
+
+To stay longer you need a visa, a residence permit or another document. If your time has already run out, read the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026): since September 2026 anyone who overstayed is refused visa-free entry the next time.
+
+### What changed in 2026
+
+- Cabinet resolution No. 855 of 31 December 2025 set the periods in the table: 30 of 60 days for 55 countries, separate periods for the EAEU, Uzbekistan, Serbia, Turkey, Ukraine, Mongolia and the Gulf states, 60 days for a UN passport.
+- Resolution No. 190 of 24 March 2026 introduced visa-free stays of up to 21 days for organised tour groups from China and up to 30 days for residents of Hong Kong and Macau.
+- Since 23 September 2026 a new registration procedure applies: for citizens of 23 countries the registration-free period is 30 days.
+
+### What may change
+
+On 18 November 2026 the State Tourism Development Agency put a draft up for discussion: visa-free entry for 18 more countries and 60 days in every 120 instead of 30 of 60. It is only a draft and not in force. We follow it in the news (https://xpat4.org/news).
+
+### What we did not find
+
+- The registration-free period for Uzbekistan, Serbia, Turkey, Ukraine, Mongolia, the Gulf states and 32 countries from the general list.
+- Periods for CIS countries with their own agreements with Kyrgyzstan, such as Tajikistan, Azerbaijan and Moldova.
+- What a tour group from China must look like (how many people, whether a tour programme is needed): the 2026 reports give no conditions.
+- The texts of resolutions No. 855 and No. 190 in the Justice Ministry database: we read them as reported by the media. The country lists match across outlets.
+- Whether Moldova has visa-free entry. The Foreign Ministry portal says "no" for an ordinary passport, while a 2024 ministry page lists visa-free travel under a CIS agreement. The sources disagree, so Moldova is not in the table.
+
+Sources:
+- Economist.kg: кабмин обновил сроки безвизового пребывания иностранцев (31.12.2025): https://economist.kg/vlast/2025/12/31/kabmin-obnovil-sroki-biezvizovogho-priebyvaniia-inostrantsiev-v-kr/
+- Kaktus.media: изменён порядок безвизового пребывания для граждан 55 стран (31.12.2025): https://kaktus.media/doc/538103_v_kyrgyzstane_izmenen_poriadok_bezvizovogo_prebyvaniia_dlia_grajdan_55_stran.html
+- 24.kg: без виз и дольше — изменены правила пребывания иностранцев (13.01.2026): https://24.kg/vlast/357624_bez_viz_idolshe_izmenenyi_pravila_prebyivaniya_inostrantsev_vkyirgyizstane/
+- Economist.kg: изменены правила пребывания и легализации, постановление № 190 (28.03.2026): https://economist.kg/society/2026/03/28/kyrghyzstan-izmienil-pravila-priebyvaniia-i-lieghalizatsii-dlia-inostrannykh-ghrazhdan/
+- Kaktus.media: изменён порядок пребывания иностранных граждан (29.03.2026): https://kaktus.media/doc/543322_v_kyrgyzstane_izmenen_poriadok_prebyvaniia_inostrannyh_grajdan.html
+- Economist.kg: в Кыргызстане изменили порядок регистрации иностранных граждан (21.09.2026): https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/
+- For.kg: регистрация иностранных граждан — сроки, документы, штрафы (23.09.2026): https://www.for.kg/news-929892-ru.html
+- Economist.kg: Кыргызстан предлагает отменить визы для граждан ещё 18 стран (18.11.2026): https://economist.kg/society/2026/11/18/kyrgyzstan-bezviz-18-stran/
+- Портал электронной визы МИД КР: информация по странам (Малайзия, Мальдивы, Азербайджан, Грузия, Таджикистан, Молдова): https://www.evisa.e-gov.kg/get_information.php?lng=ru
+- Economist.kg: соглашение с Мальдивами о взаимном безвизе вступает в силу 20 августа 2023 года (19.08.2023): https://economist.kg/vlast/2023/08/19/kyrghyzstantsy-s-20-avghusta-moghut-lietat-na-maldivy-biez-viz/
+- МИД КР, генконсульство в Екатеринбурге: визовые вопросы (копия страницы от 12.07.2024 в веб-архиве): https://web.archive.org/web/20240712221819/https://mfa.gov.kg/ru/dm/generalnoe-konsulstvo-kyrgyzskoy-respubliki-v-g-ekaterinburg/menyu---inostrannoe/konsulskie-voprosy/vizovye-voprosy/izovye-voprosy-5c175d02e6a1c
+
+---
+
+## My country needs a visa: how to get a Kyrgyzstan e-visa
+
+URL: https://xpat4.org/en/evisa-kyrgyzstan  
+Russian: https://xpat4.org/evisa-kyrgyzstan  
+Last checked: 2026-11-24
+  
+Status of the rules described: in_force
+
+Who needs a visa, how to apply on the Foreign Ministry portal, how long review takes and what to do if the application is sent back. Based on the official evisa.e-gov.kg portal.
+
+Situation: My country needs a visa for Kyrgyzstan
+Who it is for: For anyone without visa-free entry, and anyone for whom the visa-free period is too short.
+
+Short answer:
+- Apply only on the Foreign Ministry portal evisa.e-gov.kg, in English. An e-visa gives the same right of entry as a visa sticker in the passport.
+- Review takes 5 working days from the moment all documents are in. When applying you can choose review within 2 working days.
+- The fee is not refunded after a refusal or if you never use the visa. Buy tickets after approval.
+- We did not find the fee on the portal's open pages. You can enter only through certain border crossings.
+
+### Do you need a visa
+
+First check whether you need a visa at all. Citizens of many countries can enter without one: periods by country are in our table (https://xpat4.org/visa-free-and-registration-days-by-country-2026). The official check is on the portal: Information → Country information, then pick the country that issued your passport.
+
+You need a visa if your country has no visa-free entry, for example Chinese citizens with an ordinary passport travelling outside a tour group. To stay longer than the visa-free period you also need a visa or another document, such as a residence permit. A visa run does not reset the count.
+
+If you fly through and do not leave the airport transit area, you do not need a visa. The portal's FAQ says so.
+
+### Which visa fits
+
+The portal describes more than a dozen visa types. For trips these are the most common:
+
+- Tourist (type TS): for tourism, for up to 30 days.
+- Business (type B): up to 90 days for meetings, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work or running a business.
+- Transit (type TR): up to 3 days to travel through Kyrgyzstan to another country.
+- To work you need the Uniform permit rather than a visa: it combines the work visa and the work permit. See the work guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+There are other types too: study, visiting relatives, Digital nomad (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)), and for family members of a foreigner. Their terms are on the portal under Information on visa categories and types.
+
+### How to apply
+
+1. Open evisa.e-gov.kg and choose Apply for a visa. Enter the country of your passport, the passport type and the service: standard, or review within 2 working days.
+2. Fill in the form in English. You need a valid passport, a photo and a bank card. Depending on the visa type, other documents may be needed; they must be translated into Kyrgyz or Russian.
+3. Confirm the application with the code from the email within 72 hours, or it is cancelled and you start again. If no email arrives, check spam.
+4. Check everything at the preview step. Nothing can be changed after payment.
+5. Pay by card. It does not have to be in your name, but it must be enabled for international payments.
+
+Each traveller needs their own e-visa, including children, even if they are entered in a parent's passport.
+
+### Timing and money
+
+Review takes 5 working days, counted from the moment all required documents are in. On the price the portal says only that it depends on the category, length and number of entries; you see the amount when you apply.
+
+Payment is not refunded after a refusal, after a mistake in your details, or if you never use the visa. Mistakes in the form lead to refusal, so check everything against your passport. The portal advises buying flights only after approval.
+
+Visa validity and length of stay are different things. Validity is the window in which you can enter. Length of stay is how many days you may spend in the country within it.
+
+### Where you can enter
+
+You cannot enter on an e-visa through every border crossing. A Foreign Ministry page we opened in a copy from 12 July 2024 lists twelve: Manas and Osh airports and the road crossings Chon-Kapka, Chaldybar, Ak-Zhol, Ak-Tilek, Dostuk, Kyzyl-Bel, Kulundu, Bor-Dobo, Irkeshtam and Torugart. We found no newer list: the ministry site was down on 24 November 2026. If you travel overland, check your crossing first.
+
+Note: From 25 November 2026 Chaldybar is closed to vehicles (news (https://xpat4.org/news#n-24)).
+
+Once the visa is issued, the portal gives a link where you can print it. The printout has a QR code that can be read with a phone.
+
+### If the application is sent back
+
+A returned application is not a refusal, and the visa fee is not lost. If something needs fixing, more documents or a further payment, you get an email. Go to the portal, choose Check status and enter your reference number. Fields to fix are marked red: correct them and press Submit. The 5 working days restart once everything is in.
+
+Portal support phones: +996 703 428 865 and +996 999 312 002.
+
+Note: If your stay has already run out, an exit visa (type L) for up to 10 days is issued so you can leave. See the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026).
+
+### What we did not find
+
+- The fee. It is not on the portal's open pages. Figures on agency sites differ, and they are the agencies' prices, not the state fee.
+- A list of entry points newer than July 2024.
+- Whether an e-visa can be extended inside the country. The portal says nothing about it.
+- Whether you must show the visa on paper. The ministry says it can be printed, but not that this is required.
+
+Sources:
+- Портал электронной визы МИД КР: о системе: https://www.evisa.e-gov.kg/index.php?lng=ru
+- Портал электронной визы: полезная информация (важная информация, вопросы и ответы, категории и типы виз, информация по странам): https://www.evisa.e-gov.kg/get_information.php?lng=ru
+- Портал электронной визы: подача заявки (тип услуги): https://www.evisa.e-gov.kg/step_1.php?lng=ru
+- МИД КР, генконсульство в Екатеринбурге: визовые вопросы (копия страницы от 12.07.2024 в веб-архиве): https://web.archive.org/web/20240712221819/https://mfa.gov.kg/ru/dm/generalnoe-konsulstvo-kyrgyzskoy-respubliki-v-g-ekaterinburg/menyu---inostrannoe/konsulskie-voprosy/vizovye-voprosy/izovye-voprosy-5c175d02e6a1c
+- 24.kg: МИД разъясняет, как работает электронная виза (10.08.2017): https://24.kg/obschestvo/59822_elektronnaya_viza_ili_obyichnaya_mid_kyirgyizstana_razyyasnyaet_/
+
+---
+
+## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
+
+URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  
+Russian: https://xpat4.org/learn-russian-kyrgyz-online-magnit-academy  
+Last checked: 2026-12-02
+
+Live group classes, short lessons on your phone and an AI tutor. What the course includes, how to start and where to take the free level test.
+
+Kyrgyzstan has two languages: Kyrgyz is the state language and Russian is an official language. In Bishkek most of daily life happens in Russian: taxis, the bazaar, the doctor, talking to your landlord. Kyrgyz helps in the regions and is a good way to show respect and make local friends.
+
+Magnit Academy (https://learn.xpat4.org/) is an online Russian and Kyrgyz course for foreigners living in Kyrgyzstan. It is part of xpat4.org and is run by the Bishkek school OsOO «Магнит кейджи» (LLC). The student area is in English.
+
+### What the course includes
+
+- Live group classes with a teacher on Google Meet or Zoom. Every class is in your schedule and you join with one tap.
+- Short lessons, about ten minutes a day, easy on a phone. The next module opens once you pass the previous one with 60% or more.
+- An AI tutor, Tilek, at any time. Practise a taxi ride, the bazaar or a visit to the doctor. He replies in Russian or Kyrgyz and explains your mistakes in English.
+- Homework with real feedback. Quizzes are checked instantly. Writing is checked by AI first, then your teacher adds a grade and a comment.
+- Real situations first: greetings, prices, directions, numbers. Words you can use the same day.
+- Beginner to advanced. The course has 68 lessons so far, and more are being added. Your progress is saved in your account on any device.
+- A certificate. Finish every lesson of the course and pass all the tests (at least 60% in each), then print your certificate of completion or save it as a PDF.
+
+### How to start
+
+1. Try a free lesson without signing up: Russian (https://learn.xpat4.org/try/ru-1) or Kyrgyz (https://learn.xpat4.org/try/ky-1).
+2. If you already know a little, take the free level test (https://learn.xpat4.org/placement). It takes about five minutes.
+3. Create an account (https://learn.xpat4.org/) with your email and confirm it. It takes about a minute.
+4. Your teacher adds you to a group, and your live classes appear in the schedule.
+
+You enrol in one language. If you want the other one too, the school can open it for you. Prices are not listed on the course site, so ask the school: xpat4kg@gmail.com.
+
+Note: Texts you write to the AI tutor and voice recordings for the pronunciation check are processed by Google (Gemini). Do not share passwords, card details or other private data there.
+
+---
+
+## How a foreigner can complain to the ombudsman in Kyrgyzstan
+
+URL: https://xpat4.org/en/ombudsman-complaint-foreigners-kyrgyzstan-2026  
+Russian: https://xpat4.org/ombudsman-complaint-foreigners-kyrgyzstan-2026  
+Last checked: 2026-11-23
+
+The ombudsman takes complaints from foreigners too. Where to write or call, the deadlines and what to put in your complaint.
+
+Kyrgyzstan has an Akyikatchy, or ombudsman. It is a state institution that looks into complaints about human rights violations by government bodies, local authorities and their staff. You do not have to be a citizen. The ombudsman's website says foreigners and stateless people who are in Kyrgyzstan may apply too.
+
+More foreigners are doing it. From January to October 2026 the ombudsman received 91 complaints from foreigners from 21 countries. In the whole of 2025 there were 36. Economist.kg reported (https://economist.kg/society/2026/11/18/obrashcheniya-inostrantsev-ombudsmen-2026/) the figures.
+
+In 2026 the most complaints came from citizens of Pakistan (27), Russia (23), Turkey (6) and Uzbekistan (5). There were also complaints from citizens of the US, Germany, the UK, China, India and other countries.
+
+### What you can complain about
+
+The ombudsman deals with disputes between a person and the state. For example, when an official breached your rights, refused you without grounds or acted unlawfully. The ombudsman's website describes these as disputes with government bodies, local authorities and officials. It says nothing about disputes with private people or companies.
+
+If your question is about a visa, registration or stay documents, check the rules first. Our guides can help: registering after renting (https://xpat4.org/register-after-renting-bishkek-2026), overstaying (https://xpat4.org/overstay-kyrgyzstan-2026), the temporary rules until 31 December (https://xpat4.org/temporary-rules-foreigners-kyrgyzstan-2026).
+
+### Deadlines and cost
+
+- You file in writing within one year of the day you learned of the violation.
+- In exceptional cases the ombudsman can extend this, but to no more than two years.
+- It is free: there is no state fee, and the ombudsman charges nothing.
+
+We did not find on the ombudsman's website how many days it takes to review a complaint.
+
+### How to file
+
+1. Online. The website has an online reception form (https://ombudsman.kg/ru/internet-reception): name, email, subject and message.
+2. By email: akyikatchy@ombudsman.kg.
+3. By phone. The 115 hotline is free. Calls are recorded and last no more than 15 minutes. If your issue needs looking into, you will be asked to file it in writing or online.
+4. On messengers. WhatsApp 0999-000-115 for legal advice, and the Telegram bot @Akyikatchy_bot.
+5. In person. The Bishkek office is at 120 Tynystanov Street. Reception: 0312 66 31 36, general department: 0312 66 32 80.
+
+The office is open on weekdays from 9:00 to 18:00, with a lunch break from 13:00 to 14:00. To see the ombudsman or a deputy in person, book ahead on 0312 66 32 80 or 0312 66 32 73. The schedule is on the website (https://ombudsman.kg/ru/reception-schedule).
+
+Outside Bishkek, the ombudsman has offices in Osh, Jalal-Abad, Talas, Karakol, Naryn and Batken. Addresses and phone numbers are on the representatives page (in Kyrgyz) (https://ombudsman.kg/kg/representatives).
+
+If your issue involves the police or other law enforcement, the ombudsman has a separate 24-hour WhatsApp number: 0554-999-222. It belongs to the centre for torture prevention and monitoring of human rights in law enforcement.
+
+### What to put in your complaint
+
+Anonymous complaints are not considered, except reports of crimes being planned or committed. Give your full name, phone number and a postal address for the reply. Complaints with insults, obscene language or no clear point are not considered either.
+
+Then set out in order what happened, when and where, which body or official did it, and what outcome you want. Attach copies of any documents, refusals, receipts or messages. Keep the originals.
+
+Note: The ombudsman's website does not say which languages are accepted. If you cannot write in Russian or Kyrgyz, ask first on the 115 line or WhatsApp. The ombudsman is not a substitute for a court or a lawyer: if you have an urgent question about your stay or expulsion, see a lawyer at the same time.
+
+Sources:
+- Омбудсмен (Акыйкатчы) КР: вопросы и ответы — кто может обращаться, сроки, бесплатность: https://ombudsman.kg/ru/faq
+- Омбудсмен КР: контакты: https://ombudsman.kg/ru/contacts
+- Омбудсмен КР: интернет-приёмная: https://ombudsman.kg/ru/internet-reception
+- Омбудсмен КР: положение о горячей линии 115: https://ombudsman.kg/ru/administration/hotline115
+- Омбудсмен КР: график приёма граждан: https://ombudsman.kg/ru/reception-schedule
+- Омбудсмен КР: представительства в областях: https://ombudsman.kg/kg/representatives
+- Economist.kg: число обращений иностранцев к омбудсмену выросло более чем вдвое (18 ноября 2026): https://economist.kg/society/2026/11/18/obrashcheniya-inostrantsev-ombudsmen-2026/
+
+---
+
+## How we check information
+
+URL: https://xpat4.org/en/how-we-check  
+Russian: https://xpat4.org/how-we-check  
+Last checked: 2026-11-20
+
+Where the facts on xpat4.org come from, what the dates and labels mean, and what to do if you find a mistake.
+
+### Where facts come from
+
+We only write what we have read on an open page: an official text of a law or resolution, a government or embassy website, a major Kyrgyz news outlet. A search-engine summary is not a source. We do not use websites that sell their own services as a source of figures.
+
+### Amounts, deadlines and fines
+
+We publish fines, ban periods, tax rates and prices only if they appear in an official text or in two independent sources. We check fines and tax rates against the Code of Offences and the Tax Code in the Ministry of Justice database. If a figure is missing or sources disagree, we say so.
+
+### Dates and labels
+
+- Every guide shows a check date: the day its facts were checked against sources.
+- The “What changed” block shows what was edited and when.
+- News items carry labels: “In force”, “Coming soon”, “Draft only”. A draft is not yet a law.
+- We check for news every day. If there is nothing new and reliable, we publish nothing.
+
+### Older articles
+
+Some articles were written before these rules. They carry a yellow note at the top. For verified answers by situation, see the guides (https://xpat4.org/guides).
+
+### What we do not do
+
+- We do not publish invented stories, reviews or quotes.
+- We do not draw legal conclusions that are not in the source.
+- We run no ads. The “Useful service” block is our recommendation, not a paid placement.
+
+### Found a mistake
+
+Every guide page has a “Report a mistake” button: it opens WhatsApp with the page title. We will fix the text and record the edit in the “What changed” block.
+
+Note: xpat4.org does not replace a consultation. If your situation differs from what is described, describe it in 3 steps (https://xpat4.org/contact#brief) and Gulnara Mambetaliyeva, a migration consultant, will reply personally.
+
+Sources:
+- Налоговый кодекс КР № 3 от 18.01.2022 (база Минюста): https://cbd.minjust.gov.kg/3-39/edition/57656/ru
+- Кодекс КР о правонарушениях № 128 (база Минюста): https://cbd.minjust.gov.kg/112306/edition/1247867/ru
+
+---
+
+## Latest news for foreigners in Kyrgyzstan
+
+### 2026-12-03: Security service detains a foreigner over fake study documents
+
+Kyrgyzstan's State Committee for National Security (SCNS) has detained a foreign citizen suspected of selling documents about studies that never took place. According to the agency, he charged USD 1,000 to 6,000, and the buyers, citizens of other countries, used the documents to get into medical universities abroad. A search turned up official forms, seals and cash. The suspect is held in the SCNS detention facility. The investigation is ongoing and is checking whether university officials were involved. The reports do not name the universities or the suspect's nationality. If someone offers you a paid certificate for studies you did not do, do not buy it.
+
+Link: https://xpat4.org/en/news#n-31 · Source: 24.kg, kaktus.media https://24.kg/article/gknb-zaderzhal-inostranca-za-prodazhu-poddelnyh-dokumentov-ob-uchebe
+
+### 2026-12-02: Cabinet sets up a migration department at the Labour Ministry: residence permits, registration, single permit [adopted, not yet in force]
+
+The Cabinet has adopted a resolution on a Department for Migration at the Ministry of Labour, Social Security and Migration. It follows Decree No. 395, which moves these services to the Labour Ministry for a trial year from 1 January 2027. The department will issue, extend and cancel single permits, resident cards and residence permits, register foreigners at their place of stay and residence, set quotas for foreign workers and accept citizenship applications. Visas stay with the Foreign Ministry: its agency E-Diplomat accepts visa applications. The resolution takes effect in 10 days. Where to apply from January has not been announced yet.
+
+Link: https://xpat4.org/en/news#n-30 · Source: 24.kg, economist.kg https://24.kg/article/ot-grazhdanstva-do-trudoustrojstva-inostrancev-kabmin-menyaet-pravila
+
+### 2026-12-01: Online Russian and Kyrgyz course for expats: Magnit Academy [in force]
+
+xpat4.org now has its own language course, Magnit Academy (learn.xpat4.org). It teaches Russian and Kyrgyz to foreigners living in Kyrgyzstan: live group classes with a teacher on Google Meet or Zoom, short lessons of about ten minutes a day on your phone, and an AI tutor that explains your mistakes in English. The course has 68 lessons so far, from beginner to advanced. You can start with a free trial lesson without signing up, or a free five-minute level test. More in our article "Learn Russian and Kyrgyz online".
+
+Link: https://xpat4.org/en/news#n-29 · Source: Magnit Academy https://learn.xpat4.org/
+
+### 2026-11-30: Security service proposes expelling foreigners without a court decision and entry bans of up to 10 years [draft, not in force]
+
+The State Committee for National Security (GKNB) has put amendments to the law on external migration out for public comment. If a foreigner's stay is deemed a threat to national security, the GKNB could order them to leave without a court decision. The person would not be told the grounds, and an appeal would not stop the departure. Proposed entry bans: 10 years on national security grounds, 5 years to protect public order. Foreigners who break the stay rules (expired visa or residence permit, no work documents) would get an order to fix it; if they do not within 30 days, a court could expel them with a two-year entry ban. This is only a draft and is not in force.
+
+Link: https://xpat4.org/en/news#n-28 · Source: 24.kg https://24.kg/article/gknb-predlozhil-vydvoryat-inostrancev-iz-kyrgyzstana-bez-resheniya-suda
+
+### 2026-11-27: MP asks the Cabinet to simplify residence permits for foreigners married to Kyrgyz citizens
+
+On 25 November MP Dastan Bekeshev asked the Cabinet to make it easier for foreigners married to Kyrgyz citizens to get a residence permit. He said these foreigners, mostly citizens of Kazakhstan, can't get one because the procedure is too complicated, and that staff at public service centres (TsON) don't know how to process it. He suggested simplifying the rules, printing them out and putting them up where people can see them in the TsONs. This is an MP's request, not a decision: the report has no response from the Cabinet, and the current rules haven't changed.
+
+Link: https://xpat4.org/en/news#n-27 · Source: Kaktus.media https://kaktus.media/doc/557446_depytat_ozvychil_prosby_inostrancev_sostoiashih_v_brake_s_grajdanami_kyrgyzstana.html
+
+### 2026-11-26: Security service: medical certificates were sold to foreigners without an exam, a foreigner was detained too
+
+The State Committee for National Security (GKNB) says staff at a general practice clinic sold form No. 086 medical certificates to foreigners for cash, with no exam and without the applicants showing up. According to the committee, the certificates were then used to legalise foreigners' stay in Kyrgyzstan. A clinic employee and a foreign national were detained, and the foreigner is being held in the GKNB pre-trial jail. The investigation is looking for others involved. If your paperwork needs a medical certificate, go to the exam yourself and don't accept a 'no visit needed' offer from a middleman. The report doesn't name the clinic or say which documents the certificates were used for.
+
+Link: https://xpat4.org/en/news#n-26 · Source: 24.kg https://24.kg/article/v-kyrgyzstane-vyyavili-nezakonnoe-oformlenie-medspravok-dlya-inostrancev
+
+### 2026-11-25: From 1 January the Labour Ministry takes over residence permits, registration and the single permit [adopted, not yet in force]
+
+The president signed Decree No. 395 "On certain migration issues" on 23 November 2026. From 1 January to 31 December 2027 a trial regime applies: residence permits, registration of foreigners, the single permit, resident cards and control over foreign workers move to the Ministry of Labour, Social Welfare and Migration, which is setting up a migration department. Until that department is fully running, the same offices as now keep issuing documents, and the decree says services must not stop. The Cabinet is told to simplify the paperwork and revise how foreign-worker quotas are allocated. The reports do not say exactly where to file from January.
+
+Link: https://xpat4.org/en/news#n-25 · Source: Economist.kg https://economist.kg/society/2026/11/24/migratsiya-novye-pravila-2027/
+
+### 2026-11-24: Chaldybar border crossing with Kazakhstan closes to vehicles from 25 November [adopted, not yet in force]
+
+From 01:00 on 25 November the Chaldybar checkpoint in Chuy region stops letting through cars, trucks and buses, in both directions. You can still cross on foot as usual. The reason is major construction at the Kazakh checkpoint Sypatay Batyr on the other side. The Kazakh side's preliminary estimate is that vehicle traffic will reopen by the end of 2027. The Border Service suggests the Ak-Zhol, Ak-Tilek, Ken-Bulun or Tokmok checkpoints instead. The reports don't say which vehicle types each of them accepts, so check before you drive.
+
+Link: https://xpat4.org/en/news#n-24 · Source: 24.kg https://24.kg/article/pp-chaldybar-zakroyut-dlya-avtomobilej-s-25-noyabrya
+
+### 2026-11-23: Lawmakers want to ban surrogacy for foreigners in Kyrgyzstan [draft, not in force]
+
+An interagency commission is drafting a bill that would make surrogacy in Kyrgyzstan available only to Kyrgyz citizens. Foreigners and stateless people would be barred. The current law has no such ban. Two drafts went out for discussion in August, one from MP Bolot Ibragimov and one from Speaker Marlen Mamataliev. The Speaker's draft cites Health Ministry figures: 153 children born to surrogate mothers were registered in 2024 and 2025, 138 of them to foreigners. The Health Ministry, though, told the outlet it keeps no central statistics split by citizens and foreigners. This is still a draft: parliament has not passed it, and a single version is still being worked out.
+
+Link: https://xpat4.org/en/news#n-22 · Source: 24.kg https://24.kg/article/deti-na-eksport-pochemu-v-kyrgyzstane-hotyat-zapretit-surmaterinstvo-inostrancam
+
+### 2026-11-18: Foreigners are turning to Kyrgyzstan's ombudsman 2.5 times more often
+
+From January to October 2026 the Akyikatchy (Ombudsman) Institute received 91 complaints from foreigners from 21 countries. In the whole of 2025 there were 36, from 11 countries. Most came from citizens of Pakistan (27), Russia (23), Turkey (6) and Uzbekistan (5). The ombudsman gave the figures at an international conference. Foreigners in Kyrgyzstan have the right to complain to the ombudsman about state bodies and officials. You can file in writing, through the online form at ombudsman.kg, or on the free 115 hotline. We explain how in a separate article (https://xpat4.org/ombudsman-complaint-foreigners-kyrgyzstan-2026).
+
+Link: https://xpat4.org/en/news#n-23 · Source: Economist.kg https://economist.kg/society/2026/11/18/obrashcheniya-inostrantsev-ombudsmen-2026/
+
+### 2026-11-18: Kyrgyzstan proposes a 60-day visa-free stay and 18 more visa-free countries [draft, not in force]
+
+Kyrgyzstan's State Agency for Tourism Development has put a draft Cabinet resolution out for public discussion. It would extend the allowed visa-free stay from 30 days within any 60 days to 60 days within any 120 days, for every country already on the main visa-free list, not just new ones. Separately, the draft would add 18 countries to that list: Indonesia, the Philippines, Jordan, Morocco, South Africa, Venezuela, Nepal, Tunisia, Colombia, the Dominican Republic, Costa Rica, Ecuador, Peru, Panama, the Seychelles, Guatemala, Trinidad and Tobago, and Jamaica. The agency says the longer stay is mainly meant for high-altitude tourism: climbing expeditions to Lenin Peak, Khan Tengri and Victory Peak take 45 to 60 days. This is still a draft — it only takes effect once the Cabinet adopts the resolution, and registration and border-control rules stay in place either way.
+
+Link: https://xpat4.org/en/news#n-20 · Source: Economist.kg https://economist.kg/society/2026/11/18/kyrgyzstan-bezviz-18-stran/
+
+### 2026-11-14: Tax service publishes 2027 reference salaries — they set the tax floor if you're paid less [adopted, not yet in force]
+
+On October 30, 2026, the Tax Service published the 2027 reference average monthly salary (SMZ) by region — the figure used, in cases set by law, to calculate income tax and insurance contributions when an employee's official salary is lower. The nationwide figure rose from 36,047 to 42,493 som; in Bishkek, from 44,074 to 54,354 som. There's also a lower version that excludes the region's highest-paying companies — 33,727 som for Bishkek. Which figure applies depends on the employer's category and contribution rate. This affects every employer in Kyrgyzstan, including foreign-owned companies and sole proprietors with staff, if the salary in the employment contract is below the reference figure. The SMZ is not a mandatory minimum wage, just a tax calculation base; the new figures apply from January 1, 2027.
+
+Link: https://xpat4.org/en/news#n-17 · Source: Economist.kg https://economist.kg/biznes/2026/11/14/smz-2027-raiony-kyrgyzstana/
+
+### 2026-11-12: New company registration and liquidation rules let foreigners use another ID number instead of a Kyrgyz PIN [adopted, not yet in force]
+
+Cabinet Resolution No. 746, signed November 9, 2026, changes the rules for registering, re-registering and shutting down legal entities, branches and representative offices in Kyrgyzstan. Foreign citizens filing company paperwork can now give a different ID number instead of a Kyrgyz personal ID number (PIN). A re-registration decision must now spell out every beneficial owner's full name, citizenship, ID number and address. When a company is liquidated, the registering authority will check through inter-agency data exchange for unpaid taxes, insurance contributions, non-tax payments and customs debts — if there is a debt, liquidation is refused. The resolution was published November 10 and takes effect November 20, 2026. If you own or plan to register a company in Kyrgyzstan, the new beneficiary-disclosure and debt-check rules apply from that date.
+
+Link: https://xpat4.org/en/news#n-21 · Source: Economist.kg https://economist.kg/pravo-znat/2026/11/12/v-kyrgyzstane-izmenili-pravila-registratsii-i-likvidatsii-kompanii-chto-vazhno-znat/
+
+### 2026-11-04: MPs propose a warning instead of a fine for foreigners who cover their face in public [draft, not in force]
+
+Kyrgyzstan's parliament has put out for public discussion a bill on fines for fully covering one's face in government buildings and public places. The general fine would drop from 20,000 to 10,000 som. For foreign citizens specifically, the bill proposes something different: a warning for a first violation, and only a 10,000-som fine if it happens again within a year. Foreigners would still have to uncover their face temporarily when needed for an ID check. The bill's authors say Kyrgyzstan draws tourists from countries where face-covering clothing is part of their tradition, and they don't want a fine to sour a first-time visitor's trip. This is only a draft so far, not an adopted law.
+
+Link: https://xpat4.org/en/news#n-18 · Source: 24.kg https://24.kg/article/shtraf-za-nikab-hotyat-snizit-vdvoe-dlya-inostrancev-predlozhili-poslableniya
+
+### 2026-11-03: MPs draft a law on land under property bought by foreigners — up to 50 years of temporary use [draft, not in force]
+
+A group of MPs has put forward a bill spelling out what happens to the land plot when a foreigner buys a house, flat or non-residential space. The plot under the property would transfer, free of charge, to the state or a municipality, and the buyer would get a right of temporary use of the land — 20 years at first, extendable by another 20, then 10 more, up to 50 years total. For land already tied to property owned by foreigners, the bill proposes a 12-month inventory, then six months for owners to hand the plot to the state voluntarily; if they refuse, a court would decide. The bill doesn't ban foreigners from buying property — it only changes how the land under it is registered, since the Constitution already bars foreigners from owning land outright. This is still a draft, not an adopted law.
+
+Link: https://xpat4.org/en/news#n-19 · Source: 24.kg https://24.kg/article/v-kr-hotyat-izmenyat-poryadok-peredachi-zemli-pri-pokupke-nedvizhimosti-inostrancami
+
+### 2026-11-02: Currency exchange offices now ID you for any amount, big or small [in force]
+
+Since October 16, 2026, currency exchange offices in Kyrgyzstan must verify a customer's identity for every cash foreign-currency transaction, regardless of the amount. A passport isn't the only option — a Kyrgyz residence permit, driver's license or military ID also work. For deals of 100,000 som and up, the office logs the customer's details and the transaction; for 1 million som and up, the check goes deeper, including who actually owns the money. The National Bank says each exchange office stores this data itself for at least five years and is responsible for keeping it safe; customers can ask what data about them is held. If you exchange currency in Kyrgyzstan, bring your passport or residence permit even for a small amount.
+
+Link: https://xpat4.org/en/news#n-13 · Source: Economist.kg https://economist.kg/dengi/2026/11/02/obmen-valyut-pasport-dannye/
+
+### 2026-11-01: Kazakhstan phases in its QazETA entry permit — not mandatory yet [adopted, not yet in force]
+
+Starting November 1, 2026, Kazakhstan began phasing in QazETA, its electronic entry permit: the first stage covers Aktau airport and the Urlyutobe, Aukhatty, Atameken and Nurly Zhol border crossings. The rule applies to foreigners entering visa-free, including Kyrgyzstani citizens. Until July 1, 2027, it's only recommended — not having a QazETA isn't by itself grounds for refusal. You apply through the QazETA app up to 72 hours before travel; it's free and valid for 180 days. Astana and Almaty airports join on January 1, 2027, the remaining crossings on March 1, and it becomes mandatory on July 1. If you're planning a trip to Kazakhstan, getting a QazETA in advance doesn't hurt, even though it isn't required yet.
+
+Link: https://xpat4.org/en/news#n-16 · Source: Economist.kg https://economist.kg/exclusive/2026/10/30/izmeneniya-1-noyabrya-2026/#qazeta
+
+### 2026-11-01: The fee rule for foreign companies' bank-account accreditation is now in force — the amount isn't set yet [in force]
+
+As of November 1, 2026, provisions of Law No. 145 of August 6 are in force: non-resident companies that want to open or keep an account at a Kyrgyz bank will have to pay a fee for a permit or accreditation. The Cabinet of Ministers still has to set the fee amount and payment procedure in a separate resolution. The Ministry of Economy earlier proposed 200,000 som, but that draft is still under discussion, and the law taking effect doesn't mean the amount is approved. Under the draft, the accreditation and registry would be run by the state agency Kyrgyz Export. If your non-resident company uses accounts at Kyrgyz banks, watch for the resolution on the fee amount separately from the law provision already in force.
+
+Link: https://xpat4.org/en/news#n-15 · Source: Economist.kg https://economist.kg/exclusive/2026/10/30/izmeneniya-1-noyabrya-2026/
+
+### 2026-10-28: Economy Ministry proposes a 200,000-som accreditation fee for foreign companies' bank accounts [draft, not in force]
+
+Kyrgyzstan's Ministry of Economy has put out for public discussion a draft rule: foreign companies that want to open or keep a bank account in Kyrgyzstan would need accreditation and a 200,000-som fee. The fee is paid before submitting documents, and half of it goes to the regulator's development fund. The process: the company files with a bank, which checks the company and its beneficiaries, then forwards the file to the state body 'Kyrgyz Export' under the Ministry of Economy, which keeps the registry and issues an accreditation certificate within five working days. The certificate doesn't obligate the bank to open an account — each bank still decides on non-resident clients on its own, and if accreditation is refused, the fee is generally not returned. The draft hasn't been adopted yet and its terms could change — if your non-resident company uses accounts at Kyrgyz banks, watch for the final text of the resolution.
+
+Link: https://xpat4.org/en/news#n-12 · Source: Economist.kg https://economist.kg/banki/2026/10/28/akkreditatsiya-kompaniy-200k/
+
+### 2026-10-25: Overstayers can get an exit visa right at Manas airport — for triple the price [in force]
+
+The Consular Department of the Foreign Ministry clarified that citizens of 67 countries under the simplified stay regime who overstayed can get an exit visa right at Manas airport before their flight. This express service costs three times the normal fee. For citizens of other countries, the clarification does not cover getting a visa at the airport — they need to sort it out in advance. You can apply for an exit visa ahead of time, without the markup, through the e-Visa portal. The Foreign Ministry did not give the exact fee amount, so check it on the portal or with the Consular Department before you travel.
+
+Link: https://xpat4.org/en/news#n-11 · Source: Economist.kg https://economist.kg/pravo-znat/2026/10/25/manas-vyezdnaya-viza-troynoy-tarif/
+
+### 2026-10-23: Kyrgyzstan caps coal prices for households for 90 days [in force]
+
+Since October 22, 2026, Kyrgyzstan has capped retail coal prices for households for 90 days, with the option to extend. The rule comes from Order No. 219 of the Ministry of Economy and Commerce. The Anti-Monopoly Service sets a separate ceiling price for each region plus Bishkek and Osh; when the order was issued, Bishkek was selling Kara-Kече coal at 7,000 som a ton and Shabyrkul at 7,800. Sellers who charge more face fines: 3,000 som for an individual, 13,000 for a company. If you heat with coal, ask for a receipt and check the price tag matches what you're quoted — inspectors check for that too.
+
+Link: https://xpat4.org/en/news#n-14 · Source: Economist.kg https://economist.kg/enierghietika/2026/10/23/ugol-gosregulirovanie-90-dney/
+
+### 2026-10-20: October's 'Illegal' raids: 1,487 citations against foreigners and their employers
+
+GKNB and the police reported the results of the October 1–10 'Illegal' raids: 1,487 administrative citations totaling 13.4 million soms. Most of them — 1,412 — were issued under Article 431 of the Code on Offenses, covering violations of foreigners' stay and work rules; fines there came to 10.48 million soms. Another 75 citations worth 2.93 million soms went to employers under Article 93, for breaking the rules on hiring foreign labor. Officials also ran outreach with foreigners and the companies that employ them, though the report gives no details on that. If you work in Kyrgyzstan without an official permit, or employ foreigners without the right paperwork, the checks are ongoing, and both the worker and the employer can be fined.
+
+Link: https://xpat4.org/en/news#n-10 · Source: Economist.kg https://economist.kg/society/2026/10/20/reyd-nelegal-13-4-mln/
+
+### 2026-10-13: Kyrgyzstan keeps its 2027 permanent-residence quota at 400 people
+
+The Cabinet of Ministers' order No. 780-т of October 13 keeps the 2027 immigration quota at 400 people, unchanged from 2026. This quota covers only immigrant status — permanent residence — and does not limit labor migrants or tourists. The regional breakdown stays the same: Chuy region gets 110 slots, Bishkek 100, Jalal-Abad and Osh regions 50 each, Osh city 30, Issyk-Kul and Naryn regions 20 each, and Batken and Talas 10 each. Priority goes to ethnic Kyrgyz, certain categories of relatives of Kyrgyz citizens, and highly qualified specialists the economy needs, and applications take up to nine months to review. If you are planning permanent residence in Kyrgyzstan, the 2027 cap and priority rules are the same as in 2026.
+
+Link: https://xpat4.org/en/news#n-9 · Source: Economist.kg https://economist.kg/society/2026/10/17/immigratsionnaya-kvota-kyrgyzstan-2027/
+
+### 2026-10-13: Bishkek keeps raiding couriers and taxi drivers who are foreigners without a work permit
+
+Bishkek's city police reported on October 13 another round of "Illegal" and "Moto-courier" raids: more than 30 foreign nationals were brought in for checks. Officers verified the legality of people's stay, their documents and work permits among those working as couriers and drivers. The raids produced 15 administrative citations against foreigners, with fines topping 200,000 som; police are separately checking whether taxi companies hired foreigners in violation of the rules. Some of those detained were students riding mopeds for their own errands rather than working as couriers, and they were released after a warning talk. Police said raids to identify migration-law violations are continuing. If you work or plan to work in Kyrgyzstan as a courier or taxi driver, you need an official work permit — without one, a check can mean a fine.
+
+Link: https://xpat4.org/en/news#n-7 · Source: Kaktus.media https://kaktus.media/doc/554970_v_bishkeke_za_naryshenie_migracionnyh_pravil_oshtrafovali_bolee_desiati_inostrancev.html
+
+### 2026-10-07: Buy a house in Kyrgyzstan as a foreigner, and the land under it comes as temporary use only
+
+The head of the State Agency for Land Resources, Ernisbek Zarnaev, confirmed at an October 7 session of parliament: when a foreigner buys a house or building in Kyrgyzstan, the land under it is registered not as ownership but as temporary use, for up to 50 years. The reason is that the Constitution bars foreigners from owning land, which leaves the plot's owner formally undefined. If the foreigner later sells the house to a Kyrgyz citizen, the land automatically becomes that buyer's private property. MP Dastan Bekeshev called the land's status unclear and said a group of deputies is drafting a bill for the voluntary transfer of such plots to the state; deputy prime minister Daniyar Amangeldiev said he was open to discussing the idea separately. The amendments have not been adopted, so the current rule still applies: a foreigner can own the house, but only holds temporary use of the land beneath it.
+
+Link: https://xpat4.org/en/news#n-8 · Source: 24.kg https://24.kg/article/inostrancam-pri-pokupke-domov-v-kr-zemlyu-dayut-tolko-vo-vremennoe-polzovanie
