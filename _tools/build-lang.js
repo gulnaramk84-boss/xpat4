@@ -425,3 +425,6 @@ if (fs.existsSync(lPath)) {
 
 console.log(`Language pages: ru ${LANGS.ru.size}, en ${LANGS.en.size}, zh ${LANGS.zh.size}; sitemap ${sm.filter((x) => x === '  <url>').length} URLs.`);
 if (report.length) console.log('Нет перевода:\n' + report.join('\n'));
+
+// full-text file for AI search engines
+require("./build-llms-full.js");

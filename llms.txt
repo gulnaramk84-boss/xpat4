@@ -1,6 +1,8 @@
 # xpat4.org — Visa & Relocation to Kyrgyzstan
 
-> Практический гид для иностранцев и экспатов в Кыргызстане: визы, регистрация, ВНЖ и ПМЖ, статус «цифровой кочевник», работа, налоги, открытие компании и банковского счёта, аренда жилья, жизнь в Бишкеке. Контент на русском, английском и китайском. Правовые разделы сверены с официальными источниками в сентябре 2026 года (в т.ч. новый порядок регистрации иностранцев ГУ «Кызмат» от 21.09.2026).
+> Practical guide for foreigners living in or moving to Kyrgyzstan: visas and visa-free stays, registration, residence permits, work permits, digital nomad status, taxes, company registration, banking, housing and daily life in Bishkek. Every guide shows its last-checked date and links to official sources; news items say whether a rule is a draft, adopted or in force. Run by Gulnara Mambetaliyeva, a migration consultant in Bishkek (10+ years). Content in English (/en/), Russian and Chinese (/zh/). Full text of all guides and the latest news: https://xpat4.org/llms-full.txt
+
+> Практический гид для иностранцев в Кыргызстане: визы, регистрация, ВНЖ, работа, налоги, бизнес, жильё и жизнь в Бишкеке. У каждого гайда дата проверки и ссылки на официальные источники; новости сайта обновляются каждый день.
 
 ## Разделы / Sections
 - [Cost of Living Calculator Bishkek — xpat4.org | Калькулятор стоимости жизни](https://xpat4.org/calculator): Compare your monthly expenses in Bishkek, Kyrgyzstan vs your home city. Free interactive calculator for expats. Сравните расходы в Бишкеке с вашим городом.
