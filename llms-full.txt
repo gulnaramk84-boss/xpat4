@@ -525,7 +525,7 @@ Sources:
 
 URL: https://xpat4.org/en/heating-season-bishkek-2026  
 Russian: https://xpat4.org/heating-season-bishkek-2026  
-Last checked: 2026-11-02
+Last checked: 2026-12-04
   
 Status of the rules described: in_force
 
@@ -538,6 +538,7 @@ Short answer:
 - The 2026 heating season began on 28 October.
 - The bill has a maintenance part (by floor area) and the heat itself (in gigacalories).
 - If radiators stay cold for several days, contact your management company.
+- At peak hours (07:00–09:00 and 18:00–22:00) the power limit is 3 kW, or 5 kW in apartment buildings with no other heating.
 
 ### When the heat came on
 
@@ -559,6 +560,10 @@ The other part is the heat itself, billed in gigacalories. The government has ra
 
 Note: While not every building is warm yet, some residents turn to electric heaters. The electricity tariff for households also changed in 2026, but outlets give different rates for it, so check the figure on your own bill rather than in news summaries. For a broader look at everyday prices in the city, see our cost of living in Bishkek (https://xpat4.org/cost-of-living-bishkek-2025) piece.
 
+### Electric heaters and the peak-hour limit
+
+On December 4, 2026, local media reported that the national grid company had temporarily cut the power limit. For households it is now 3 kW instead of 5 kW. For residents of apartment buildings with no heating other than electricity it is 5 kW instead of 7 kW. The hours are 07:00 to 09:00 and 18:00 to 22:00. What counts is the appliances running at the same time. If you go over, the meter cuts the power and restores it once the load drops. A 2 kW kettle plus a 1.5 kW heater is already over 3 kW. The grid company's round-the-clock number is 105. No end date has been reported.
+
 ### If your apartment is cold
 
 Connections are being made in batches, and the city hall has already asked residents to be patient while crews finish adjusting the networks after the season's launch. If your radiators stay cold for several days, you can contact your management company or Bishkekteploenergo directly — but keep in mind that in the first days of the season, not every building is connected yet.
@@ -570,6 +575,8 @@ Sources:
 - Economist.kg: 80% домов подключили к отоплению к утру 29 октября: https://economist.kg/enierghietika/2026/10/29/bishkek-otoplenie-80-procentov-2026/
 - Economist.kg: в Бишкеке к теплу подключили 1870 домов: https://economist.kg/enierghietika/2026/10/30/bishkek-otoplenie-1870-domov-2026/
 - 24.kg: в Бишкеке новые тарифы на техобслуживание систем отопления и горячей воды (1 июля 2026): https://24.kg/obschestvo/380327_vbishkeke_novyie_tarifyi_natehobslujivanie_sistem_otopleniya_igoryachey_vodyi/
+- 24.kg: потребление электричества в часы пик ограничат до 3 киловатт (4 декабря 2026): https://24.kg/article/v-kyrgyzstane-ogranichat-potreblenie-elektrichestva-v-chasy-pik-do-3-kilovatt
+- Economist.kg: лимит мощности в часы пик снизили до 3 кВт (4 декабря 2026): https://economist.kg/enierghietika/2026/12/04/v-kyrgyzstane-snizili-limit-moshchnosti-potrebleniia-elektroenergii-do-3-kvt-v-chasy-pik/
 
 ---
 
@@ -885,6 +892,18 @@ Sources:
 
 ## Latest news for foreigners in Kyrgyzstan
 
+### 2026-12-04: Days off in 2027: January 1–7 and an extra one on January 27 [adopted, not yet in force]
+
+The Labour Ministry has approved the 2027 working calendar. January 1 to 7 are non-working days: the New Year holidays and Christmas on January 7. People on a five-day week return to work on January 8, and January 9 and 10 are the weekend. Wednesday, January 27, is an extra day off because of the presidential election. In May, economist.kg reports nine days off in a row, May 1 to 9. The 2027 dates of Orozo Ait and Kurman Ait have not been set yet. If you need to file or collect documents early in the year, allow for these days.
+
+Link: https://xpat4.org/en/news#n-33 · Source: economist.kg, kaktus.media https://economist.kg/exclusive/2026/12/03/proizvodstvennyy-kalendar-kyrgyzstan-2027/
+
+### 2026-12-04: Peak-hour power limit for homes cut to 3 kW
+
+Kyrgyzstan's national grid company has temporarily cut the power limit for households from 5 kW to 3 kW. For residents of apartment buildings with no heating other than electricity, the limit drops from 7 kW to 5 kW. It applies from 07:00 to 09:00 and from 18:00 to 22:00. What counts is the combined power of appliances running at the same time. If you go over, the meter cuts the power and restores it once the load drops. A 2 kW kettle and a 1.5 kW heater together are already over 3 kW. During peak hours, do not run a heater, water boiler, washing machine, electric stove and oven at once. The grid company's round-the-clock number is 105. The reports do not say when the limit will be lifted.
+
+Link: https://xpat4.org/en/news#n-32 · Source: 24.kg, economist.kg https://24.kg/article/v-kyrgyzstane-ogranichat-potreblenie-elektrichestva-v-chasy-pik-do-3-kilovatt
+
 ### 2026-12-03: Security service detains a foreigner over fake study documents
 
 Kyrgyzstan's State Committee for National Security (SCNS) has detained a foreign citizen suspected of selling documents about studies that never took place. According to the agency, he charged USD 1,000 to 6,000, and the buyers, citizens of other countries, used the documents to get into medical universities abroad. A search turned up official forms, seals and cash. The suspect is held in the SCNS detention facility. The investigation is ongoing and is checking whether university officials were involved. The reports do not name the universities or the suspect's nationality. If someone offers you a paid certificate for studies you did not do, do not buy it.
@@ -1022,15 +1041,3 @@ Link: https://xpat4.org/en/news#n-10 · Source: Economist.kg https://economist.k
 The Cabinet of Ministers' order No. 780-т of October 13 keeps the 2027 immigration quota at 400 people, unchanged from 2026. This quota covers only immigrant status — permanent residence — and does not limit labor migrants or tourists. The regional breakdown stays the same: Chuy region gets 110 slots, Bishkek 100, Jalal-Abad and Osh regions 50 each, Osh city 30, Issyk-Kul and Naryn regions 20 each, and Batken and Talas 10 each. Priority goes to ethnic Kyrgyz, certain categories of relatives of Kyrgyz citizens, and highly qualified specialists the economy needs, and applications take up to nine months to review. If you are planning permanent residence in Kyrgyzstan, the 2027 cap and priority rules are the same as in 2026.
 
 Link: https://xpat4.org/en/news#n-9 · Source: Economist.kg https://economist.kg/society/2026/10/17/immigratsionnaya-kvota-kyrgyzstan-2027/
-
-### 2026-10-13: Bishkek keeps raiding couriers and taxi drivers who are foreigners without a work permit
-
-Bishkek's city police reported on October 13 another round of "Illegal" and "Moto-courier" raids: more than 30 foreign nationals were brought in for checks. Officers verified the legality of people's stay, their documents and work permits among those working as couriers and drivers. The raids produced 15 administrative citations against foreigners, with fines topping 200,000 som; police are separately checking whether taxi companies hired foreigners in violation of the rules. Some of those detained were students riding mopeds for their own errands rather than working as couriers, and they were released after a warning talk. Police said raids to identify migration-law violations are continuing. If you work or plan to work in Kyrgyzstan as a courier or taxi driver, you need an official work permit — without one, a check can mean a fine.
-
-Link: https://xpat4.org/en/news#n-7 · Source: Kaktus.media https://kaktus.media/doc/554970_v_bishkeke_za_naryshenie_migracionnyh_pravil_oshtrafovali_bolee_desiati_inostrancev.html
-
-### 2026-10-07: Buy a house in Kyrgyzstan as a foreigner, and the land under it comes as temporary use only
-
-The head of the State Agency for Land Resources, Ernisbek Zarnaev, confirmed at an October 7 session of parliament: when a foreigner buys a house or building in Kyrgyzstan, the land under it is registered not as ownership but as temporary use, for up to 50 years. The reason is that the Constitution bars foreigners from owning land, which leaves the plot's owner formally undefined. If the foreigner later sells the house to a Kyrgyz citizen, the land automatically becomes that buyer's private property. MP Dastan Bekeshev called the land's status unclear and said a group of deputies is drafting a bill for the voluntary transfer of such plots to the state; deputy prime minister Daniyar Amangeldiev said he was open to discussing the idea separately. The amendments have not been adopted, so the current rule still applies: a foreigner can own the house, but only holds temporary use of the land beneath it.
-
-Link: https://xpat4.org/en/news#n-8 · Source: 24.kg https://24.kg/article/inostrancam-pri-pokupke-domov-v-kr-zemlyu-dayut-tolko-vo-vremennoe-polzovanie
