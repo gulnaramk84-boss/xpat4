@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2026-12-04",
+    "category": "life",
+    "title_ru": "В часы пик лимит мощности для квартир и домов снизили до 3 кВт",
+    "title_en": "Peak-hour power limit for homes cut to 3 kW",
+    "body_ru": "Национальная электросетевая компания (НЭСК) временно снизила лимит мощности для бытовых потребителей с 5 до 3 кВт. Для жителей многоквартирных домов, где нет другого отопления, кроме электрического, лимит снижен с 7 до 5 кВт. Ограничение действует с 07:00 до 09:00 и с 18:00 до 22:00. Считается мощность приборов, включённых одновременно. Если превысить лимит, счётчик сам отключит электричество и включит снова, когда нагрузка упадёт. Например, чайник на 2 кВт и обогреватель на 1,5 кВт вместе уже превышают 3 кВт. В часы пик не включайте одновременно обогреватель, бойлер, стиральную машину, электроплиту и духовку. Круглосуточный номер НЭСК: 105. Когда лимит снимут, в публикациях не сказано.",
+    "body_en": "Kyrgyzstan's national grid company has temporarily cut the power limit for households from 5 kW to 3 kW. For residents of apartment buildings with no heating other than electricity, the limit drops from 7 kW to 5 kW. It applies from 07:00 to 09:00 and from 18:00 to 22:00. What counts is the combined power of appliances running at the same time. If you go over, the meter cuts the power and restores it once the load drops. A 2 kW kettle and a 1.5 kW heater together are already over 3 kW. During peak hours, do not run a heater, water boiler, washing machine, electric stove and oven at once. The grid company's round-the-clock number is 105. The reports do not say when the limit will be lifted.",
+    "source_name": "24.kg, economist.kg",
+    "source_url": "https://24.kg/article/v-kyrgyzstane-ogranichat-potreblenie-elektrichestva-v-chasy-pik-do-3-kilovatt"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "life",
+    "status": "soon",
+    "title_ru": "Выходные 2027: в январе нерабочие дни с 1 по 7, ещё один — 27 января",
+    "title_en": "Days off in 2027: January 1–7 and an extra one on January 27",
+    "body_ru": "Минтруда утвердило производственный календарь на 2027 год. С 1 по 7 января дни нерабочие: новогодние каникулы и Рождество 7 января. При пятидневной неделе на работу выходят 8 января, а 9 и 10 января снова выходные. 27 января, в среду, дополнительный выходной из-за выборов президента. В мае, по данным economist.kg, отдыхают девять дней подряд, с 1 по 9 мая. Даты Орозо айт и Курман айт на 2027 год ещё не определены. Если вам в начале года нужно подать или получить документы, заложите эти дни в свои сроки.",
+    "body_en": "The Labour Ministry has approved the 2027 working calendar. January 1 to 7 are non-working days: the New Year holidays and Christmas on January 7. People on a five-day week return to work on January 8, and January 9 and 10 are the weekend. Wednesday, January 27, is an extra day off because of the presidential election. In May, economist.kg reports nine days off in a row, May 1 to 9. The 2027 dates of Orozo Ait and Kurman Ait have not been set yet. If you need to file or collect documents early in the year, allow for these days.",
+    "source_name": "economist.kg, kaktus.media",
+    "source_url": "https://economist.kg/exclusive/2026/12/03/proizvodstvennyy-kalendar-kyrgyzstan-2027/"
+  }
+]

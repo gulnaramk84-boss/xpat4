@@ -405,11 +405,15 @@
         {
           "ru": "Если радиаторы холодные несколько дней, обращайтесь в управляющую компанию.",
           "en": "If radiators stay cold for several days, contact your management company."
+        },
+        {
+          "ru": "В часы пик (07:00–09:00 и 18:00–22:00) лимит мощности 3 кВт, в многоквартирных домах без другого отопления 5 кВт.",
+          "en": "At peak hours (07:00–09:00 and 18:00–22:00) the power limit is 3 kW, or 5 kW in apartment buildings with no other heating."
         }
       ]
     },
-    "checked": "2026-11-02",
-    "sources": 4
+    "checked": "2026-12-04",
+    "sources": 6
   },
   {
     "slug": "mobile-internet-kyrgyzstan-2026",
