@@ -279,10 +279,12 @@ function homeHtml(html, lang) {
   if (fs.existsSync(jPath('specialists.json'))) {
     const sp = JSON.parse(read(jPath('specialists.json'))).slice(0, 6);
     const open = { ru: 'Профиль', en: 'Profile', zh: '查看资料' }[lang], online = { ru: 'Онлайн', en: 'Online', zh: '在线' }[lang];
+    const JOIN = {"ru":["Для специалистов","Станьте доверенным специалистом","Работаете с иностранцами как юрист, переводчик, нотариус, риелтор или в другой сфере? Пришлите информацию о себе и резюме в наш Telegram-бот, мы рассмотрим. Можно порекомендовать и коллегу.","Написать боту"],"en":["For specialists","Become a trusted specialist","Do you work with foreigners as a lawyer, translator, notary, realtor or in another field? Send your details and CV to our Telegram bot and we will review them. You can also recommend a colleague.","Message the bot"],"zh":["专业人士","成为可信赖的专家","您是为外国人服务的律师、翻译、公证员、房产中介或其他专业人士吗？请通过我们的Telegram机器人发送您的信息和简历，我们会进行审核。也可以推荐同行。","联系机器人"]}[lang];
+    const joinCard = '<a class="consultant-card consultant-join" href="https://t.me/xpat4_bot" target="_blank" rel="noopener"><div class="consultant-avatar">+</div><div class="consultant-role">' + JOIN[0] + '</div><div class="consultant-name">' + JOIN[1] + '</div><p class="consultant-desc">' + JOIN[2] + '</p><div class="consultant-footer"><span class="consultant-city">Telegram · @xpat4_bot</span><span class="consultant-open">' + JOIN[3] + '</span></div></a>';
     html = fill(html, 'home-specialists', sp.map((s) => '<a class="consultant-card" href="/catalog#specialist-' + escH(s.id) + '"><div class="consultant-avatar">' +
       (s.photo ? '<img src="' + escH(s.photo) + '" alt="' + escH(pick(s, 'name')) + '" width="44" height="44" loading="lazy">' : escH(s.initials)) + '</div>' +
       '<div class="consultant-role">' + escH(pick(s, 'role')) + '</div><div class="consultant-name">' + escH(pick(s, 'name')) + '</div><p class="consultant-desc">' + escH(pick(s, 'desc')) + '</p>' +
-      '<div class="consultant-footer"><span class="consultant-city">' + escH(pick(s, 'city')) + (s.online ? ' · ' + online : '') + '</span><span class="consultant-open">' + open + '</span></div></a>').join(''));
+      '<div class="consultant-footer"><span class="consultant-city">' + escH(pick(s, 'city')) + (s.online ? ' · ' + online : '') + '</span><span class="consultant-open">' + open + '</span></div></a>').join('') + joinCard);
   }
   return html;
 }
