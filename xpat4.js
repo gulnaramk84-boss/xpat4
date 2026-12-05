@@ -1026,6 +1026,82 @@ XPAT4.SEARCH_I18N = {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addButton); else addButton();
 })();
 
+/* ── TELEGRAM CHANNEL INVITE ──
+   One place for the @expat4kg invite: a band above the footer on every page,
+   a card at the top of the news feed, and a "Telegram" link in the footer. */
+(function () {
+  if (/\/admin(\.html)?$/.test(location.pathname)) return;
+  const URL_TG = 'https://t.me/expat4kg';
+  const TXT = {
+    ru: { title: 'Наш Telegram-канал для экспатов', text: 'Новости, инсайты, гайды и мероприятия для иностранцев в Кыргызстане — коротко и раньше всех.', share: 'Есть новость, событие или предложение для экспатов? Присылайте — расскажем в канале.', join: 'Подписаться на @expat4kg', send: 'Предложить новость' },
+    en: { title: 'Our Telegram channel for expats', text: 'News, insights, guides and events for foreigners in Kyrgyzstan — short and first.', share: 'Have news, an event or an offer for expats? Send it to us and we will share it on the channel.', join: 'Join @expat4kg', send: 'Share your news' },
+    zh: { title: '我们的外籍人士Telegram频道', text: '面向在吉尔吉斯斯坦外国人的新闻、资讯、指南和活动——简短、及时。', share: '有新闻、活动或给外籍人士的优惠？发给我们，我们会在频道分享。', join: '关注 @expat4kg', send: '投稿新闻' }
+  };
+  const T = () => TXT[XPAT4.currentLang] || TXT.en;
+  const ICON = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>';
+
+  function css() {
+    if (document.getElementById('xpat4-tg-css')) return;
+    const s = document.createElement('style');
+    s.id = 'xpat4-tg-css';
+    s.textContent = `
+      .tg-invite { display:flex; gap:20px; align-items:center; justify-content:space-between; flex-wrap:wrap; box-sizing:border-box; }
+      .tg-invite-band { max-width:1100px; margin:48px auto 0; padding:28px 32px; background:#2d5a3d; color:#faf8f4; }
+      .tg-invite-card { margin:0 0 24px; padding:20px 22px; border:1px solid rgba(45,90,61,.35); background:rgba(45,90,61,.06); color:#1a1814; }
+      .tg-invite-body { flex:1 1 380px; min-width:0; }
+      .tg-invite-title { display:flex; align-items:center; gap:10px; font-family:'Cormorant Garamond',serif; font-size:24px; line-height:1.2; margin:0 0 6px; }
+      .tg-invite-card .tg-invite-title { font-size:21px; color:#2d5a3d; }
+      .tg-invite p { margin:0; font-size:14px; line-height:1.6; opacity:.92; }
+      .tg-invite p + p { margin-top:4px; }
+      .tg-invite-actions { display:flex; gap:10px; flex-wrap:wrap; }
+      .tg-invite-actions a { display:inline-block; padding:11px 18px; font-size:14px; text-decoration:none; white-space:nowrap; }
+      .tg-invite-band .tg-join { background:#faf8f4; color:#2d5a3d; }
+      .tg-invite-band .tg-send { color:#faf8f4; border:1px solid rgba(250,248,244,.6); }
+      .tg-invite-card .tg-join { background:#2d5a3d; color:#faf8f4; }
+      .tg-invite-card .tg-send { color:#2d5a3d; border:1px solid rgba(45,90,61,.5); }
+      @media (max-width:900px) { .tg-invite-band { margin:40px 20px 0; padding:24px 20px; } }
+    `;
+    document.head.appendChild(s);
+  }
+
+  function html() {
+    const t = T();
+    const contact = XPAT4.localPath ? XPAT4.localPath('/contact') : '/contact';
+    return '<div class="tg-invite-body"><div class="tg-invite-title">' + ICON + '<span>' + t.title + '</span></div>' +
+      '<p>' + t.text + '</p><p>' + t.share + '</p></div>' +
+      '<div class="tg-invite-actions"><a class="tg-join" href="' + URL_TG + '" target="_blank" rel="noopener">' + t.join + '</a>' +
+      '<a class="tg-send" href="' + contact + '">' + t.send + '</a></div>';
+  }
+
+  function build() {
+    css();
+    const footer = document.querySelector('footer');
+    if (footer && !document.querySelector('.tg-invite-band')) {
+      const band = document.createElement('aside');
+      band.className = 'tg-invite tg-invite-band';
+      band.setAttribute('aria-label', 'Telegram');
+      footer.parentNode.insertBefore(band, footer);
+      const ul = footer.querySelector('.footer-links');
+      if (ul && !ul.querySelector('a[href="' + URL_TG + '"]')) {
+        const li = document.createElement('li');
+        li.innerHTML = '<a href="' + URL_TG + '" target="_blank" rel="noopener">Telegram</a>';
+        ul.insertBefore(li, ul.firstChild);
+      }
+    }
+    const feed = document.getElementById('news-filters');
+    if (feed && !document.querySelector('.tg-invite-card')) {
+      const card = document.createElement('aside');
+      card.className = 'tg-invite tg-invite-card';
+      card.setAttribute('aria-label', 'Telegram');
+      feed.parentNode.insertBefore(card, feed);
+    }
+    document.querySelectorAll('.tg-invite').forEach((el) => { el.innerHTML = html(); });
+  }
+
+  document.addEventListener('xpat4-lang-change', () => { document.querySelectorAll('.tg-invite').forEach((el) => { el.innerHTML = html(); }); });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+})();
+
 /* ── AUTO-INIT on DOMContentLoaded ── */
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', () => {
