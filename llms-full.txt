@@ -2091,6 +2091,74 @@ Sources:
 
 ---
 
+## How to find a company in the Kyrgyz Ministry of Justice register: search by name, tax number and OKPO
+
+URL: https://xpat4.org/en/find-company-kyrgyzstan-minjust-register-2026  
+Russian: https://xpat4.org/find-company-kyrgyzstan-minjust-register-2026  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+Searching for a legal entity on the Ministry of Justice portal: which fields the form has, what the results table shows and how to check the tax number and OKPO before a deal.
+
+Situation: I want to check whether a company exists in Kyrgyzstan
+Who it is for: For anyone about to sign a contract, pay in advance or take a job with a local company.
+
+Short answer:
+- Legal entities are searched on the official Ministry of Justice portal, in the "Search" section. The screenshots do not show whether a sign-in was needed.
+- The form has fields for the full and short name in the official and the state language.
+- The results table shows the full name, registration number, status, tax number, OKPO code and date.
+- A short name returns many records. Compare the tax number and OKPO with the ones the company gave you.
+
+### Where to search
+
+The register of legal entities and branches is kept by the Ministry of Justice. The portal page is called "Electronic database of legal entities, branches (representative offices)". The menu has "Submit an application", "Search" and "Contacts". Search opens with the "View register" button on the portal home page.
+
+Link: online.minjust.gov.kg (https://online.minjust.gov.kg/user). The language is switched in the top right corner (Kyrgyz and Russian).
+
+### What the search form has
+
+The fields are listed on the left and the table is on the right. Four fields are visible at the top:
+
+- full company name in the official language;
+- full company name in the state language;
+- short company name in the official language;
+- short company name in the state language.
+
+Below them, judging by the scroll bar, there are more fields. We did not see them, so we cannot say whether they include a search by tax number or OKPO. At the bottom there are two buttons: "Search" and "Clear filter".
+
+### What the table shows
+
+For every organisation found the table has these columns:
+
+- full name;
+- registration number (in the examples on screen it ends with the legal form, for example "-ООО");
+- status (the examples showed "Re-registration"; we saw no other values);
+- a 14-digit tax number, which starts with a zero for the companies in the examples;
+- an 8-digit OKPO code;
+- a date and an "Action" column.
+
+We did not check what the date means or what the button in the "Action" column opens.
+
+### How to check a company
+
+1. Enter the name as it is written in the contract. It is better to use the full name with the legal form.
+2. See how many records were found. A search for one word from a name gave 101 records on screen, so there are many companies with similar names.
+3. Compare the tax number and OKPO code with those in the contract or given by the company. If both numbers match, it is the organisation you need.
+4. Look at the status. If it surprises you, ask the company and the Ministry of Justice through the "Contacts" section.
+
+Note: The portal may show a "confirm you are human" check if you request many certificates in a row. You have to pass it yourself. We do not bypass it.
+
+### What the register does not settle
+
+An entry in the register shows that an organisation is registered. It does not prove the company can be trusted. It does not replace caution with prepayment: ask for a contract, check who signs it and compare the address. We did not look for sole proprietors in this database. If you need a company of your own, see an LLC for a foreigner (https://xpat4.org/open-osoo-foreigner-kyrgyzstan-2026) and a PIN and tax number for a foreigner (https://xpat4.org/pin-inn-foreigner-kyrgyzstan-2026).
+
+Sources:
+- Минюст КР: электронная база данных юридических лиц: https://online.minjust.gov.kg/user
+- Минюст КР: поиск по реестру: https://online.minjust.gov.kg/user/search
+
+---
+
 ## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
 
 URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  

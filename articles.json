@@ -832,6 +832,48 @@
     "sources": 6
   },
   {
+    "slug": "find-company-kyrgyzstan-minjust-register-2026",
+    "date": "2026-12-06",
+    "category": "business",
+    "title_ru": "Как найти компанию в реестре Минюста Кыргызстана: поиск по названию, ИНН и ОКПО",
+    "title_en": "How to find a company in the Kyrgyz Ministry of Justice register: search by name, tax number and OKPO",
+    "summary_ru": "Поиск юридического лица на портале Минюста: какие поля есть в форме, что показывает таблица результатов и как сверить ИНН и ОКПО перед сделкой.",
+    "summary_en": "Searching for a legal entity on the Ministry of Justice portal: which fields the form has, what the results table shows and how to check the tax number and OKPO before a deal.",
+    "guide": {
+      "num": 31,
+      "group": "work",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я хочу проверить, существует ли компания в Кыргызстане",
+        "en": "I want to check whether a company exists in Kyrgyzstan"
+      },
+      "who": {
+        "ru": "Тем, кто собирается заключить договор, внести предоплату или устроиться в местную компанию.",
+        "en": "For anyone about to sign a contract, pay in advance or take a job with a local company."
+      },
+      "short": [
+        {
+          "ru": "Юридические лица ищут на официальном портале Минюста, в разделе «Поиск». Вошли ли мы в личный кабинет перед поиском, на снимках не видно.",
+          "en": "Legal entities are searched on the official Ministry of Justice portal, in the \"Search\" section. The screenshots do not show whether a sign-in was needed."
+        },
+        {
+          "ru": "В форме есть поля для полного и сокращённого названия на официальном и государственном языках.",
+          "en": "The form has fields for the full and short name in the official and the state language."
+        },
+        {
+          "ru": "В таблице результатов видны полное название, регистрационный номер, статус, ИНН, код ОКПО и дата.",
+          "en": "The results table shows the full name, registration number, status, tax number, OKPO code and date."
+        },
+        {
+          "ru": "По короткому названию находится много записей. Сверяйте ИНН и ОКПО с теми, что назвала компания.",
+          "en": "A short name returns many records. Compare the tax number and OKPO with the ones the company gave you."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
     "slug": "learn-russian-kyrgyz-online-magnit-academy",
     "date": "2026-12-01",
     "category": "life",
