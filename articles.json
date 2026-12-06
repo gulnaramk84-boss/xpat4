@@ -1,5 +1,47 @@
 [
   {
+    "slug": "check-kyrgyzstan-evisa-status-online",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Как проверить визу Кыргызстана онлайн: статус заявки и QR-код",
+    "title_en": "How to check your Kyrgyzstan visa online: application status and QR code",
+    "summary_ru": "Статус электронной визы проверяют на портале МИД по номеру заявки из письма, а не по номеру паспорта. Как это сделать, что делать, если письмо потерялось, и что мы не нашли.",
+    "summary_en": "You check an e-visa on the Foreign Ministry portal with the reference number from your email, not with a passport number. How to do it, what to do if the email is lost, and what we could not find.",
+    "guide": {
+      "num": 19,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я подал заявку на электронную визу и хочу узнать, что с ней",
+        "en": "I applied for an e-visa and want to know what is happening with it"
+      },
+      "who": {
+        "ru": "Тем, кто уже подал заявку на evisa.e-gov.kg, и тем, кто хочет проверить чужую визу перед поездкой.",
+        "en": "Anyone who has applied on evisa.e-gov.kg, and anyone who wants to check a visa before travelling."
+      },
+      "short": [
+        {
+          "ru": "Статус проверяют на evisa.e-gov.kg: «Проверить статус» (Check status). Нужен номер заявки: код из 8 букв и цифр, он пришёл вам на почту.",
+          "en": "Check on evisa.e-gov.kg: Check status. You need the reference number, an 8-character code of letters and digits that was emailed to you."
+        },
+        {
+          "ru": "Проверки по номеру паспорта на портале мы не нашли. Только номер заявки и код с картинки.",
+          "en": "We found no lookup by passport number on the portal. Only the reference number and the code from the picture."
+        },
+        {
+          "ru": "Потеряли номер: проверьте «Спам» и «Нежелательные», потом пишите в поддержку портала. Новую заявку подавать не нужно, пока не убедитесь, что старой нет.",
+          "en": "Lost the number: check Spam and Junk, then write to the portal support desk. Do not file a new application until you know the old one is gone."
+        },
+        {
+          "ru": "Выданную визу можно распечатать. На распечатке есть QR-код, его читает телефон.",
+          "en": "An issued visa can be printed. The printout carries a QR code that a phone can read."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 4
+  },
+  {
     "slug": "kyrgyzstan-visa-for-bangladeshi-citizens",
     "date": "2026-12-06",
     "category": "visa",
@@ -295,41 +337,41 @@
     "sources": 4
   },
   {
-    "slug": "check-kyrgyzstan-evisa-status-online",
+    "slug": "open-sole-proprietor-foreigner-kyrgyzstan-2026",
     "date": "2026-12-06",
-    "category": "visa",
-    "title_ru": "Как проверить визу Кыргызстана онлайн: статус заявки и QR-код",
-    "title_en": "How to check your Kyrgyzstan visa online: application status and QR code",
-    "summary_ru": "Статус электронной визы проверяют на портале МИД по номеру заявки из письма, а не по номеру паспорта. Как это сделать, что делать, если письмо потерялось, и что мы не нашли.",
-    "summary_en": "You check an e-visa on the Foreign Ministry portal with the reference number from your email, not with a passport number. How to do it, what to do if the email is lost, and what we could not find.",
+    "category": "business",
+    "title_ru": "ИП в Кыргызстане для иностранца: документы, патент и миграционные условия",
+    "title_en": "Sole proprietor (IP) in Kyrgyzstan for a foreigner: documents, patent and migration conditions",
+    "summary_ru": "Как иностранцу зарегистрировать ИП: ПИН, документы, налоговая или кабинет налогоплательщика, патент или ИП, и новое миграционное условие 2026 года. Что подтверждено, а что нет.",
+    "summary_en": "How a foreigner registers as a sole proprietor: PIN, documents, tax office or the taxpayer cabinet, patent or IP, and the new 2026 migration condition. What is confirmed and what is not.",
     "guide": {
-      "num": 19,
-      "group": "stay",
+      "num": 21,
+      "group": "work",
       "status": "in_force",
       "situation": {
-        "ru": "Я подал заявку на электронную визу и хочу узнать, что с ней",
-        "en": "I applied for an e-visa and want to know what is happening with it"
+        "ru": "Я иностранец и хочу работать на себя в Кыргызстане как ИП",
+        "en": "I am a foreigner and want to work for myself in Kyrgyzstan as a sole proprietor"
       },
       "who": {
-        "ru": "Тем, кто уже подал заявку на evisa.e-gov.kg, и тем, кто хочет проверить чужую визу перед поездкой.",
-        "en": "Anyone who has applied on evisa.e-gov.kg, and anyone who wants to check a visa before travelling."
+        "ru": "Фрилансерам, мастерам и мелким предпринимателям, которым не нужна компания (ОсОО).",
+        "en": "For freelancers, craftspeople and small traders who do not need a company (LLC)."
       },
       "short": [
         {
-          "ru": "Статус проверяют на evisa.e-gov.kg: «Проверить статус» (Check status). Нужен номер заявки: код из 8 букв и цифр, он пришёл вам на почту.",
-          "en": "Check on evisa.e-gov.kg: Check status. You need the reference number, an 8-character code of letters and digits that was emailed to you."
+          "ru": "Иностранец может зарегистрироваться как ИП. Нужны ПИН (в ЦОН), паспорт с нотариальным переводом и адрес пребывания.",
+          "en": "A foreigner can register as a sole proprietor. You need a PIN (from a public service centre), a passport with a notarised translation and a stay address."
         },
         {
-          "ru": "Проверки по номеру паспорта на портале мы не нашли. Только номер заявки и код с картинки.",
-          "en": "We found no lookup by passport number on the portal. Only the reference number and the code from the picture."
+          "ru": "Подают заявление в налоговой или онлайн в кабинете налогоплательщика. Свидетельство выдают в течение 3 рабочих дней (по данным Economist.kg).",
+          "en": "You apply at the tax office or online in the taxpayer cabinet. The certificate is issued within 3 working days (per Economist.kg)."
         },
         {
-          "ru": "Потеряли номер: проверьте «Спам» и «Нежелательные», потом пишите в поддержку портала. Новую заявку подавать не нужно, пока не убедитесь, что старой нет.",
-          "en": "Lost the number: check Spam and Junk, then write to the portal support desk. Do not file a new application until you know the old one is gone."
+          "ru": "Если деятельность есть в перечне для патента и вы работаете с физлицами, можно взять патент. Иначе нужен ИП.",
+          "en": "If your activity is on the patent list and you serve individuals, you can take a patent. Otherwise you need an IP."
         },
         {
-          "ru": "Выданную визу можно распечатать. На распечатке есть QR-код, его читает телефон.",
-          "en": "An issued visa can be printed. The printout carries a QR code that a phone can read."
+          "ru": "По публикации Sputnik.kg, с 2026 года для ИП вне патента нужен документ миграционного органа о праве пребывания не менее года. Это один источник, проверьте в ГНС.",
+          "en": "Per a Sputnik.kg piece, from 2026 an IP outside the patent regime needs a migration-authority document giving the right to stay at least a year. That is one source: check with the tax service."
         }
       ]
     },
@@ -377,48 +419,6 @@
     },
     "checked": "2026-12-06",
     "sources": 6
-  },
-  {
-    "slug": "open-sole-proprietor-foreigner-kyrgyzstan-2026",
-    "date": "2026-12-06",
-    "category": "business",
-    "title_ru": "ИП в Кыргызстане для иностранца: документы, патент и миграционные условия",
-    "title_en": "Sole proprietor (IP) in Kyrgyzstan for a foreigner: documents, patent and migration conditions",
-    "summary_ru": "Как иностранцу зарегистрировать ИП: ПИН, документы, налоговая или кабинет налогоплательщика, патент или ИП, и новое миграционное условие 2026 года. Что подтверждено, а что нет.",
-    "summary_en": "How a foreigner registers as a sole proprietor: PIN, documents, tax office or the taxpayer cabinet, patent or IP, and the new 2026 migration condition. What is confirmed and what is not.",
-    "guide": {
-      "num": 21,
-      "group": "work",
-      "status": "in_force",
-      "situation": {
-        "ru": "Я иностранец и хочу работать на себя в Кыргызстане как ИП",
-        "en": "I am a foreigner and want to work for myself in Kyrgyzstan as a sole proprietor"
-      },
-      "who": {
-        "ru": "Фрилансерам, мастерам и мелким предпринимателям, которым не нужна компания (ОсОО).",
-        "en": "For freelancers, craftspeople and small traders who do not need a company (LLC)."
-      },
-      "short": [
-        {
-          "ru": "Иностранец может зарегистрироваться как ИП. Нужны ПИН (в ЦОН), паспорт с нотариальным переводом и адрес пребывания.",
-          "en": "A foreigner can register as a sole proprietor. You need a PIN (from a public service centre), a passport with a notarised translation and a stay address."
-        },
-        {
-          "ru": "Подают заявление в налоговой или онлайн в кабинете налогоплательщика. Свидетельство выдают в течение 3 рабочих дней (по данным Economist.kg).",
-          "en": "You apply at the tax office or online in the taxpayer cabinet. The certificate is issued within 3 working days (per Economist.kg)."
-        },
-        {
-          "ru": "Если деятельность есть в перечне для патента и вы работаете с физлицами, можно взять патент. Иначе нужен ИП.",
-          "en": "If your activity is on the patent list and you serve individuals, you can take a patent. Otherwise you need an IP."
-        },
-        {
-          "ru": "По публикации Sputnik.kg, с 2026 года для ИП вне патента нужен документ миграционного органа о праве пребывания не менее года. Это один источник, проверьте в ГНС.",
-          "en": "Per a Sputnik.kg piece, from 2026 an IP outside the patent regime needs a migration-authority document giving the right to stay at least a year. That is one source: check with the tax service."
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 4
   },
   {
     "slug": "learn-russian-kyrgyz-online-magnit-academy",

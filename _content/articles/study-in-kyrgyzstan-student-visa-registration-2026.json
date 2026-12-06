@@ -174,40 +174,6 @@
         "ru": "Проверьте лицензию и аккредитацию вуза. За это в системе отвечает Департамент развития качества образования. Государственную аккредитацию обязаны проходить медицинские вузы: кабмин установил порядок в апреле 2026 года, а в конце ноября дал 30 дней на перевод студентам тех, кто её не прошёл. Если вуз вам обещает «скоро пройдёт», это его слова, не документ.",
         "en": "Check the university's licence and accreditation. The Department for the Development of Education Quality is responsible for that. Medical schools must pass state accreditation: the cabinet set the procedure in April 2026 and in late November gave students of those that failed 30 days to transfer. If a school tells you it will pass soon, that is its word, not a document."
       }
-    },
-    {
-      "h2": {
-        "ru": "Чего мы не нашли",
-        "en": "What we did not find"
-      }
-    },
-    {
-      "ul": [
-        {
-          "ru": "Цену визы S на портале при подаче из-за рубежа.",
-          "en": "The price of the S visa on the portal for applications from abroad."
-        },
-        {
-          "ru": "Текст постановления № 663 целиком и порядок, по которому абитуриент получает приглашение от Центра. Мы читали пересказы 24.kg и Economist.kg.",
-          "en": "The full text of resolution No. 663 and the procedure by which an applicant gets the center's invitation. We read the 24.kg and Economist.kg reports."
-        },
-        {
-          "ru": "Официальный реестр аккредитованных посредников.",
-          "en": "The official register of accredited agents."
-        },
-        {
-          "ru": "Единый срок студенческой визы: портал пишет до 90 дней, вуз пишет год.",
-          "en": "A single validity for the student visa: the portal says up to 90 days, the university says a year."
-        },
-        {
-          "ru": "Условия для вузов, кроме медицинских: мы подробно читали страницу только КГМА.",
-          "en": "Conditions at universities other than medical ones: we read in detail only the KSMA page."
-        },
-        {
-          "ru": "Работает ли educate.gov.kg и обязателен ли он для всех вузов, а не только для медицинских.",
-          "en": "Whether educate.gov.kg is live and whether it is mandatory for all universities, not only medical ones."
-        }
-      ]
     }
   ],
   "sources": [

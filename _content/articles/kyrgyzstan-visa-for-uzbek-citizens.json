@@ -259,27 +259,6 @@
         "en": "A tourist visa cannot be issued while you are in Kyrgyzstan. Which visa to choose and how to apply: see the [e-visa guide](/evisa-kyrgyzstan).",
         "zh": "人在吉尔吉斯斯坦境内时不能办理旅游签证。选择哪种签证、如何申请，请看[电子签证指南](/evisa-kyrgyzstan)。"
       }
-    },
-    {
-      "h2": {
-        "ru": "Чего мы не нашли",
-        "en": "What we did not find",
-        "zh": "我们没有找到的信息"
-      }
-    },
-    {
-      "ul": [
-        {
-          "ru": "Срок без регистрации именно для граждан Узбекистана.",
-          "en": "The registration-free period for Uzbek citizens specifically.",
-          "zh": "乌兹别克斯坦公民的具体免登记期限。"
-        },
-        {
-          "ru": "Текст постановления № 855 в базе Минюста: мы читали его в пересказе изданий, списки стран у них совпадают.",
-          "en": "The text of resolution No. 855 in the Justice Ministry database: we read it as reported by the media, whose lists of countries match.",
-          "zh": "司法部数据库中第855号决议的原文：我们参考的是媒体转述，各媒体的国家名单一致。"
-        }
-      ]
     }
   ],
   "sources": [
