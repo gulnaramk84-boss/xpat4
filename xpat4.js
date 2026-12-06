@@ -1032,10 +1032,12 @@ XPAT4.SEARCH_I18N = {
 (function () {
   if (/\/admin(\.html)?$/.test(location.pathname)) return;
   const URL_TG = 'https://t.me/expat4kg';
+  const URL_FB = 'https://www.facebook.com/xpat4kg/';
+  const URL_IG = 'https://www.instagram.com/xpat4kg/';
   const TXT = {
-    ru: { title: 'Наш Telegram-канал для экспатов', text: 'Новости, инсайты, гайды и мероприятия для иностранцев в Кыргызстане — коротко и раньше всех.', share: 'Есть новость, событие или предложение для экспатов? Присылайте — расскажем в канале.', join: 'Подписаться на @expat4kg', send: 'Предложить новость' },
-    en: { title: 'Our Telegram channel for expats', text: 'News, insights, guides and events for foreigners in Kyrgyzstan — short and first.', share: 'Have news, an event or an offer for expats? Send it to us and we will share it on the channel.', join: 'Join @expat4kg', send: 'Share your news' },
-    zh: { title: '我们的外籍人士Telegram频道', text: '面向在吉尔吉斯斯坦外国人的新闻、资讯、指南和活动——简短、及时。', share: '有新闻、活动或给外籍人士的优惠？发给我们，我们会在频道分享。', join: '关注 @expat4kg', send: '投稿新闻' }
+    ru: { title: 'Мы в соцсетях: Telegram, Facebook, Instagram', text: 'Короткие новости и гайды для иностранцев в Кыргызстане — на английском, со ссылкой на полную страницу сайта.', share: 'Есть новость, событие или предложение для экспатов? Присылайте — расскажем в канале.', join: 'Подписаться на @expat4kg', send: 'Предложить новость' },
+    en: { title: 'Follow us: Telegram, Facebook, Instagram', text: 'Short news and guides for foreigners in Kyrgyzstan in English, each with a link to the full page on the site.', share: 'Have news, an event or an offer for expats? Send it to us and we will share it on the channel.', join: 'Join @expat4kg', send: 'Share your news' },
+    zh: { title: '关注我们：Telegram、Facebook、Instagram', text: '面向在吉尔吉斯斯坦外国人的英文简讯和指南，附网站完整页面链接。', share: '有新闻、活动或给外籍人士的优惠？发给我们，我们会在频道分享。', join: '关注 @expat4kg', send: '投稿新闻' }
   };
   const T = () => TXT[XPAT4.currentLang] || TXT.en;
   const ICON = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg>';
@@ -1070,6 +1072,8 @@ XPAT4.SEARCH_I18N = {
     return '<div class="tg-invite-body"><div class="tg-invite-title">' + ICON + '<span>' + t.title + '</span></div>' +
       '<p>' + t.text + '</p><p>' + t.share + '</p></div>' +
       '<div class="tg-invite-actions"><a class="tg-join" href="' + URL_TG + '" target="_blank" rel="noopener">' + t.join + '</a>' +
+      '<a class="tg-send" href="' + URL_FB + '" target="_blank" rel="noopener">Facebook</a>' +
+      '<a class="tg-send" href="' + URL_IG + '" target="_blank" rel="noopener">Instagram</a>' +
       '<a class="tg-send" href="' + contact + '">' + t.send + '</a></div>';
   }
 
@@ -1086,6 +1090,9 @@ XPAT4.SEARCH_I18N = {
         const li = document.createElement('li');
         li.innerHTML = '<a href="' + URL_TG + '" target="_blank" rel="noopener">Telegram</a>';
         ul.insertBefore(li, ul.firstChild);
+        const after = [['Facebook', URL_FB], ['Instagram', URL_IG]];
+        let ref = li.nextSibling;
+        after.forEach(([n, u]) => { const l = document.createElement('li'); l.innerHTML = '<a href="' + u + '" target="_blank" rel="noopener">' + n + '</a>'; ul.insertBefore(l, ref); });
       }
     }
     const feed = document.getElementById('news-filters');
