@@ -1,0 +1,314 @@
+{
+  "slug": "kyrgyzstan-visa-for-uzbek-citizens",
+  "date": "2026-12-06",
+  "checked": "2026-12-06",
+  "category": "visa",
+  "title": {
+    "ru": "Нужна ли виза в Кыргызстан гражданам Узбекистана: 60 дней без визы",
+    "en": "Do Uzbek citizens need a visa for Kyrgyzstan? 60 days visa-free",
+    "zh": "乌兹别克斯坦公民去吉尔吉斯斯坦需要签证吗？免签60天"
+  },
+  "summary": {
+    "ru": "Гражданам Узбекистана виза не нужна: до 60 дней в каждые 120 дней. Что делать, если нужно остаться дольше, сколько стоит виза и где проверить правила. По порталу МИД evisa.e-gov.kg и постановлению № 855.",
+    "en": "Uzbek citizens do not need a visa: up to 60 days in every 120 days. What to do if you need to stay longer, what a visa costs and where to check the rules. Based on the evisa.e-gov.kg portal and resolution No. 855.",
+    "zh": "乌兹别克斯坦公民免签：每120天内最多60天。需要停留更久怎么办、签证多少钱、在哪里核实规定。依据 evisa.e-gov.kg 和第855号决议。"
+  },
+  "guide": {
+    "num": 18,
+    "group": "stay",
+    "status": "in_force",
+    "situation": {
+      "ru": "У меня паспорт Узбекистана, я еду в Кыргызстан",
+      "en": "I hold an Uzbek passport and I am going to Kyrgyzstan",
+      "zh": "我持乌兹别克斯坦护照，要去吉尔吉斯斯坦"
+    },
+    "who": {
+      "ru": "Гражданам Узбекистана: тем, кто едет в гости, по делам, на учёбу или на работу.",
+      "en": "Uzbek citizens travelling to visit, on business, to study or to work.",
+      "zh": "前往探亲、出差、学习或工作的乌兹别克斯坦公民。"
+    },
+    "short": [
+      {
+        "ru": "Виза не нужна: можно находиться до 60 дней в каждые 120 дней.",
+        "en": "No visa needed: you may stay up to 60 days in every 120 days.",
+        "zh": "免签：每120天内最多停留60天。"
+      },
+      {
+        "ru": "Выезд и повторный въезд счёт не обнуляют: считаются все дни в стране за последние 120 дней.",
+        "en": "Leaving and coming back does not reset the count: all days in the country in the last 120 days are counted.",
+        "zh": "出境再入境不会清零：计算过去120天内在境内的所有天数。"
+      },
+      {
+        "ru": "Работать без разрешения нельзя: Узбекистан не входит в ЕАЭС.",
+        "en": "You cannot work without a permit: Uzbekistan is not in the EAEU.",
+        "zh": "没有许可不能工作：乌兹别克斯坦不是欧亚经济联盟成员。"
+      },
+      {
+        "ru": "Если 60 дней мало, нужен другой документ. Виза для граждан Узбекистана на портале стоит 10,30 $.",
+        "en": "If 60 days is not enough, you need another document. On the portal a visa for Uzbek citizens costs US$10.30.",
+        "zh": "如果60天不够，需要其他证件。网站上乌兹别克斯坦公民的签证费为10.30美元。"
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Нужна ли виза",
+        "en": "Do you need a visa",
+        "zh": "是否需要签证"
+      }
+    },
+    {
+      "p": {
+        "ru": "Нет. Постановление кабмина № 855 от 31 декабря 2025 года разрешает гражданам Узбекистана находиться в Кыргызстане без визы до 60 дней в каждые 120 дней. Портал МИД evisa.e-gov.kg в разделе «Нужна ли мне виза?» тоже показывает безвиз до 60 дней — для обычного, служебного и дипломатического паспорта.",
+        "en": "No. Cabinet resolution No. 855 of 31 December 2025 lets Uzbek citizens stay in Kyrgyzstan without a visa for up to 60 days in every 120 days. The Foreign Ministry portal evisa.e-gov.kg, under \"Do I need visa?\", also shows visa-free entry for up to 60 days for ordinary, service and diplomatic passports.",
+        "zh": "不需要。内阁2025年12月31日第855号决议允许乌兹别克斯坦公民每120天内免签停留最多60天。外交部网站 evisa.e-gov.kg 的“Do I need visa?”栏目也显示：普通、公务和外交护照均免签最多60天。"
+      }
+    },
+    {
+      "p": {
+        "ru": "Срок считается за любые 120 дней подряд. Если вы выехали и вернулись, прошлые дни никуда не деваются. Посчитать свои дни можно в [счётчике](/stay-counter).",
+        "en": "The limit applies to any 120 days in a row. If you leave and come back, the earlier days still count. You can count your days with our [stay counter](/stay-counter).",
+        "zh": "期限按任意连续120天计算。出境再入境，之前的天数仍然计算在内。可以用我们的[停留天数计算器](/stay-counter)计算。"
+      }
+    },
+    {
+      "h2": {
+        "ru": "Регистрация",
+        "en": "Registration",
+        "zh": "登记"
+      }
+    },
+    {
+      "p": {
+        "ru": "Срок, в течение которого гражданин Узбекистана может жить без регистрации, мы в проверенных источниках не нашли. Портал МИД пишет общее правило: иностранцы, кроме граждан стран из особого списка, регистрируются по месту пребывания в течение 5 рабочих дней после въезда. Если приехали надолго, регистрируйтесь в первые дни: так безопаснее.",
+        "en": "We did not find in checked sources how long an Uzbek citizen may stay without registration. The Foreign Ministry portal states the general rule: foreigners, except citizens of countries on a special list, register at their place of stay within 5 working days of entry. If you came for a long time, register in your first days: it is the safer choice.",
+        "zh": "我们在核实的资料中没有找到乌兹别克斯坦公民免登记的期限。外交部网站的一般规定是：除特定名单国家的公民外，外国人须在入境后5个工作日内在居住地登记。如果长期停留，建议在头几天内登记，更为稳妥。"
+      }
+    },
+    {
+      "p": {
+        "ru": "Как зарегистрироваться после аренды квартиры, читайте в [гайде о регистрации](/register-after-renting-bishkek-2026).",
+        "en": "How to register after renting a flat: see our [registration guide](/register-after-renting-bishkek-2026).",
+        "zh": "租房后如何登记，请看[登记指南](/register-after-renting-bishkek-2026)。"
+      }
+    },
+    {
+      "h2": {
+        "ru": "Работа",
+        "en": "Work",
+        "zh": "工作"
+      }
+    },
+    {
+      "p": {
+        "ru": "Безвиз даёт право приехать, но не работать. Граждане Узбекистана, в отличие от граждан стран ЕАЭС, работают в Кыргызстане по разрешению на работу. Как его получают, читайте в [гайде о работе](/work-permit-foreigners-kyrgyzstan-2026).",
+        "en": "Visa-free entry lets you come, not work. Unlike EAEU citizens, Uzbek citizens work in Kyrgyzstan with a work permit. See the [work guide](/work-permit-foreigners-kyrgyzstan-2026).",
+        "zh": "免签只允许入境，不允许工作。与欧亚经济联盟公民不同，乌兹别克斯坦公民在吉尔吉斯斯坦工作需要工作许可。详见[工作指南](/work-permit-foreigners-kyrgyzstan-2026)。"
+      }
+    },
+    {
+      "h2": {
+        "ru": "Если 60 дней мало",
+        "en": "If 60 days is not enough",
+        "zh": "如果60天不够"
+      }
+    },
+    {
+      "p": {
+        "ru": "Регистрация не продлевает безвизовый срок. Чтобы остаться дольше, нужен другой документ: виза, разрешение на работу или [вид на жительство](/residence-permit-kyrgyzstan). Если срок уже прошёл, читайте [гайд о просрочке](/overstay-kyrgyzstan-2026).",
+        "en": "Registration does not extend the visa-free period. To stay longer you need another document: a visa, a work permit or a [residence permit](/residence-permit-kyrgyzstan). If the period has already run out, see the [overstay guide](/overstay-kyrgyzstan-2026).",
+        "zh": "登记不会延长免签期限。要停留更久，需要其他证件：签证、工作许可或[居留许可](/residence-permit-kyrgyzstan)。如果已经超期，请看[逾期停留指南](/overstay-kyrgyzstan-2026)。"
+      }
+    },
+    {
+      "p": {
+        "ru": "Визы для граждан Узбекистана на портале evisa.e-gov.kg стоят намного дешевле, чем для других стран. Цены на 6 декабря 2026:",
+        "en": "Visas for Uzbek citizens on evisa.e-gov.kg cost much less than for other countries. Prices on 6 December 2026:",
+        "zh": "evisa.e-gov.kg 上乌兹别克斯坦公民的签证费比其他国家低得多。2026年12月6日的价格："
+      }
+    },
+    {
+      "table": {
+        "head": [
+          {
+            "ru": "Виза",
+            "en": "Visa",
+            "zh": "签证"
+          },
+          {
+            "ru": "Срок и въезды",
+            "en": "Length and entries",
+            "zh": "期限与入境次数"
+          },
+          {
+            "ru": "Сбор",
+            "en": "Fee",
+            "zh": "费用"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ru": "Туристическая (TS)",
+              "en": "Tourist (TS)",
+              "zh": "旅游签证（TS）"
+            },
+            {
+              "ru": "1 месяц, однократная",
+              "en": "1 month, single entry",
+              "zh": "1个月，单次入境"
+            },
+            {
+              "ru": "900,74 сома (10,30 $)",
+              "en": "900.74 som (US$10.30)",
+              "zh": "900.74索姆（10.30美元）"
+            }
+          ],
+          [
+            {
+              "ru": "Туристическая (TS)",
+              "en": "Tourist (TS)",
+              "zh": "旅游签证（TS）"
+            },
+            {
+              "ru": "1 месяц, многократная",
+              "en": "1 month, multiple entry",
+              "zh": "1个月，多次入境"
+            },
+            {
+              "ru": "900,74 сома (10,30 $)",
+              "en": "900.74 som (US$10.30)",
+              "zh": "900.74索姆（10.30美元）"
+            }
+          ],
+          [
+            {
+              "ru": "Деловая (B)",
+              "en": "Business (B)",
+              "zh": "商务签证（B）"
+            },
+            {
+              "ru": "1 / 2 / 3 месяца, многократная",
+              "en": "1 / 2 / 3 months, multiple entry",
+              "zh": "1 / 2 / 3个月，多次入境"
+            },
+            {
+              "ru": "10,30 $ за 1, 2 или 3 месяца",
+              "en": "US$10.30 for 1, 2 or 3 months",
+              "zh": "1、2或3个月均为10.30美元"
+            }
+          ],
+          [
+            {
+              "ru": "Цифровой кочевник (DN)",
+              "en": "Digital Nomad (DN)",
+              "zh": "数字游民签证（DN）"
+            },
+            {
+              "ru": "от 1 до 12 месяцев, многократная",
+              "en": "1 to 12 months, multiple entry",
+              "zh": "1至12个月，多次入境"
+            },
+            {
+              "ru": "от 10,30 $; 12 месяцев — 20,60 $",
+              "en": "from US$10.30; 12 months US$20.60",
+              "zh": "10.30美元起；12个月20.60美元"
+            }
+          ],
+          [
+            {
+              "ru": "Транзитная (TR)",
+              "en": "Transit (TR)",
+              "zh": "过境签证（TR）"
+            },
+            {
+              "ru": "3 дня, однократная",
+              "en": "3 days, single entry",
+              "zh": "3天，单次入境"
+            },
+            {
+              "ru": "900,74 сома (10,30 $)",
+              "en": "900.74 som (US$10.30)",
+              "zh": "900.74索姆（10.30美元）"
+            }
+          ],
+          [
+            {
+              "ru": "Срочное рассмотрение",
+              "en": "Fast review",
+              "zh": "加急审理"
+            },
+            {
+              "ru": "туристическая на 1 месяц за 2 рабочих дня",
+              "en": "1-month tourist visa reviewed within 2 working days",
+              "zh": "1个月旅游签证，2个工作日内审理"
+            },
+            {
+              "ru": "2 702,21 сома (30,90 $)",
+              "en": "2,702.21 som (US$30.90)",
+              "zh": "2,702.21索姆（30.90美元）"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "p": {
+        "ru": "Туристическую визу нельзя получить, находясь в Кыргызстане. Какую визу выбрать и как подать заявку, читайте в [гайде об электронной визе](/evisa-kyrgyzstan).",
+        "en": "A tourist visa cannot be issued while you are in Kyrgyzstan. Which visa to choose and how to apply: see the [e-visa guide](/evisa-kyrgyzstan).",
+        "zh": "人在吉尔吉斯斯坦境内时不能办理旅游签证。选择哪种签证、如何申请，请看[电子签证指南](/evisa-kyrgyzstan)。"
+      }
+    },
+    {
+      "h2": {
+        "ru": "Чего мы не нашли",
+        "en": "What we did not find",
+        "zh": "我们没有找到的信息"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Срок без регистрации именно для граждан Узбекистана.",
+          "en": "The registration-free period for Uzbek citizens specifically.",
+          "zh": "乌兹别克斯坦公民的具体免登记期限。"
+        },
+        {
+          "ru": "Текст постановления № 855 в базе Минюста: мы читали его в пересказе изданий, списки стран у них совпадают.",
+          "en": "The text of resolution No. 855 in the Justice Ministry database: we read it as reported by the media, whose lists of countries match.",
+          "zh": "司法部数据库中第855号决议的原文：我们参考的是媒体转述，各媒体的国家名单一致。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Uzbekistan)",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "note": "безвиз до 60 дней; регистрация"
+    },
+    {
+      "title": "Портал электронной визы МИД КР: подача заявки (виды виз и цены)",
+      "url": "https://www.evisa.e-gov.kg/step_1.php?lng=en",
+      "note": "цены для паспорта Узбекистана, 06.12.2026"
+    },
+    {
+      "title": "Economist.kg: кабмин обновил сроки безвизового пребывания иностранцев (31.12.2025)",
+      "url": "https://economist.kg/vlast/2025/12/31/kabmin-obnovil-sroki-biezvizovogho-priebyvaniia-inostrantsiev-v-kr/",
+      "note": "постановление № 855"
+    },
+    {
+      "title": "Kaktus.media: изменён порядок безвизового пребывания для граждан 55 стран (31.12.2025)",
+      "url": "https://kaktus.media/doc/538103_v_kyrgyzstane_izmenen_poriadok_bezvizovogo_prebyvaniia_dlia_grajdan_55_stran.html"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "ru": "Гайд опубликован. Сверено с порталом evisa.e-gov.kg.",
+      "en": "Guide published. Checked on the evisa.e-gov.kg portal.",
+      "zh": "发布指南。已与 evisa.e-gov.kg 核对。"
+    }
+  ]
+}

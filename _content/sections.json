@@ -1,10 +1,11 @@
 {
-  "_about": "Site sections. build-sections.js uses this file to build the Guides menu, the guide list on each section page and the 'More in this section' block at the end of every guide. A page belongs to the first section that lists it. Add a new guide here, then run node _tools/build-sections.js (build-article.js runs it automatically).",
+  "_about": "Site sections. build-sections.js uses this file to build the Guides menu, the guide list on each section page and the 'More in this section' block at the end of every guide. A page belongs to the first section that lists it. Add a new guide here, then run node _tools/build-sections.js (build-article.js runs it automatically). The optional countries list (visa section) is shown on the section page as a separate block \"Visa by citizenship\".",
   "sections": [
     {
       "id": "visa", "hub": "/visa",
       "ru": "Виза и въезд", "en": "Visa and entry", "zh": "签证与入境",
-      "pages": ["visa-free-and-registration-days-by-country-2026", "evisa-kyrgyzstan", "kyrgyzstan-visa-for-indian-citizens", "kyrgyzstan-visa-for-pakistani-citizens", "stay-longer-than-30-days-kyrgyzstan", "overstay-kyrgyzstan-2026", "register-after-renting-bishkek-2026", "ovpg-registration-kyrgyzstan", "temporary-rules-foreigners-kyrgyzstan-2026", "eaeu-citizens-kyrgyzstan", "stay-counter"]
+      "pages": ["visa-free-and-registration-days-by-country-2026", "evisa-kyrgyzstan", "kyrgyzstan-visa-for-indian-citizens", "kyrgyzstan-visa-for-pakistani-citizens", "kyrgyzstan-visa-for-bangladeshi-citizens", "kyrgyzstan-visa-for-filipino-citizens", "kyrgyzstan-visa-for-chinese-citizens", "kyrgyzstan-visa-for-uzbek-citizens", "stay-longer-than-30-days-kyrgyzstan", "overstay-kyrgyzstan-2026", "register-after-renting-bishkek-2026", "ovpg-registration-kyrgyzstan", "temporary-rules-foreigners-kyrgyzstan-2026", "eaeu-citizens-kyrgyzstan", "stay-counter"],
+      "countries": ["kyrgyzstan-visa-for-indian-citizens", "kyrgyzstan-visa-for-pakistani-citizens", "kyrgyzstan-visa-for-bangladeshi-citizens", "kyrgyzstan-visa-for-filipino-citizens", "kyrgyzstan-visa-for-chinese-citizens", "kyrgyzstan-visa-for-uzbek-citizens"]
     },
     {
       "id": "residence", "hub": "/residence",
