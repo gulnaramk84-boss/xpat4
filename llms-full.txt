@@ -1461,6 +1461,87 @@ Sources:
 
 ---
 
+## Kyrgyzstan visa for UAE and Gulf residents: is there a visa on arrival
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-uae-gulf-residents-2026  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-uae-gulf-residents-2026  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+A residence card of the UAE or another Gulf country does not give visa-free entry: what counts is your passport. For many passports the Foreign Ministry portal offers a simplified procedure for a tourist visa of up to 1 month. We found no official source for a visa on arrival.
+
+Situation: I live in the UAE or another Gulf country and want to travel to Kyrgyzstan
+Who it is for: People who live in the UAE, Saudi Arabia, Kuwait, Qatar, Oman or Bahrain on a residence card but hold a passport of another country.
+
+Short answer:
+- A residence card of the UAE or another Gulf country does not give visa-free entry by itself. The regime depends on your passport.
+- For passports of India, Pakistan, Bangladesh, Sri Lanka, Nepal, Egypt and Jordan the Foreign Ministry portal says: no visa-free entry, but a simplified procedure for a tourist visa of up to 1 month if you hold a resident card of a Gulf country.
+- No official source we opened mentions a visa on arrival for Gulf residents. Get the e-visa before you fly.
+- Citizens of the UAE, Saudi Arabia, Kuwait, Qatar, Oman and Bahrain with an ordinary passport enter visa-free, up to 180 days according to the portal.
+
+### The main point: your passport counts, not your residence card
+
+The Foreign Ministry e-visa portal (evisa.e-gov.kg) asks you to choose the country of your passport under "Do I need visa?". It does not ask where you live. So an Indian citizen living in Dubai looks at the line "India", not at the line "United Arab Emirates".
+
+Your Gulf residence card is not useless, though. For several passports the portal mentions it separately: with it there is a simplified procedure for a tourist visa.
+
+### What the portal shows for different passports
+
+We looked at the data below on the portal on 6 December 2026, for an ordinary passport.
+
+- India, Pakistan, Bangladesh, Sri Lanka, Nepal, Egypt, Jordan: no visa-free regime and no facilitated visa regime. A note says: if you hold a resident card of the UAE, Kuwait, Qatar, Brunei, Oman, Bahrain or Saudi Arabia, a simplified procedure applies and you can get a tourist visa of up to 1 month.
+- Philippines, Indonesia: no visa-free regime, the portal marks "facilitated visa regime: yes". It shows no note about a resident card for these passports.
+- Iran: no visa-free regime for an ordinary passport, a facilitated regime applies. Visa-free up to 30 days is only for service and diplomatic passports.
+- Nigeria: no visa-free regime, no facilitated regime and no note about a resident card.
+- Citizens of the UAE, Saudi Arabia, Kuwait, Qatar and Bahrain: visa-free up to 180 days with an ordinary passport. Citizens of Oman: also up to 180 days with an ordinary passport.
+
+Note: The portal shows "up to 180 days" without explanation. We did not check it against the text of a resolution, so confirm the period and conditions on the portal and with the consulate before you go.
+
+For other passports, choose your country on the portal yourself. For India, Pakistan, Bangladesh, China, Uzbekistan and the Philippines we have separate guides with prices.
+
+- Visa for Indian citizens (https://xpat4.org/kyrgyzstan-visa-for-indian-citizens)
+- Visa for Pakistani citizens (https://xpat4.org/kyrgyzstan-visa-for-pakistani-citizens)
+- Visa for Bangladeshi citizens (https://xpat4.org/kyrgyzstan-visa-for-bangladeshi-citizens)
+- Visa for Filipino citizens (https://xpat4.org/kyrgyzstan-visa-for-filipino-citizens)
+
+### Is there a visa on arrival
+
+In the materials we opened there is no official "visa on arrival for Gulf residents". The Foreign Ministry portal does not mention it. The note only speaks of a "simplified procedure" and the "opportunity to obtain a tourist visa for up to 1 month". It does not explain what is simplified, or whether the visa is issued at the airport.
+
+Visa agency sites write about this in different ways. We found no confirmation on official pages and we do not rely on their words.
+
+Note: Our advice, not a rule of law: get the e-visa before you fly and buy tickets after approval. That way you do not risk being refused at check-in or at the border.
+
+### How much the e-visa costs
+
+For passports of India, Pakistan, Bangladesh and the Philippines the portal showed the same prices for a 1-month tourist visa on 6 December: US$51.50 single entry and US$61.80 multiple entry. Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even if the visa is refused.
+
+For other passports, check the price on the portal when you choose your country. The portal shows no separate price for residents.
+
+### How to apply
+
+1. Open evisa.e-gov.kg → "Apply for a visa". Choose your passport country, document type and visa type.
+2. Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 free pages.
+3. Confirm the application from the email within 72 hours, otherwise it is cancelled.
+4. Check your data and pay by card. After payment you cannot correct anything: you would have to apply again.
+5. Print the approved visa. The portal does not say which documents about your residence to attach. Take your resident card with you: it is simpler if a border officer asks.
+
+The steps in detail are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan). How to check the status of an application is here (https://xpat4.org/check-kyrgyzstan-evisa-status-online).
+
+Note: The last sentence of step 5 about the resident card is our advice. We found no such requirement on the portal.
+
+### If you plan a longer stay
+
+A tourist visa gives up to 1 month. To stay longer you need other grounds: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan). If your time has run out and you are still in the country, read the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026).
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (страны паспорта из списка выше): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: часто задаваемые вопросы: https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
+
+---
+
 ## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
 
 URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  

@@ -1,5 +1,89 @@
 [
   {
+    "slug": "open-sole-proprietor-foreigner-kyrgyzstan-2026",
+    "date": "2026-12-06",
+    "category": "business",
+    "title_ru": "ИП в Кыргызстане для иностранца: документы, патент и миграционные условия",
+    "title_en": "Sole proprietor (IP) in Kyrgyzstan for a foreigner: documents, patent and migration conditions",
+    "summary_ru": "Как иностранцу зарегистрировать ИП: ПИН, документы, налоговая или кабинет налогоплательщика, патент или ИП, и новое миграционное условие 2026 года. Что подтверждено, а что нет.",
+    "summary_en": "How a foreigner registers as a sole proprietor: PIN, documents, tax office or the taxpayer cabinet, patent or IP, and the new 2026 migration condition. What is confirmed and what is not.",
+    "guide": {
+      "num": 21,
+      "group": "work",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я иностранец и хочу работать на себя в Кыргызстане как ИП",
+        "en": "I am a foreigner and want to work for myself in Kyrgyzstan as a sole proprietor"
+      },
+      "who": {
+        "ru": "Фрилансерам, мастерам и мелким предпринимателям, которым не нужна компания (ОсОО).",
+        "en": "For freelancers, craftspeople and small traders who do not need a company (LLC)."
+      },
+      "short": [
+        {
+          "ru": "Иностранец может зарегистрироваться как ИП. Нужны ПИН (в ЦОН), паспорт с нотариальным переводом и адрес пребывания.",
+          "en": "A foreigner can register as a sole proprietor. You need a PIN (from a public service centre), a passport with a notarised translation and a stay address."
+        },
+        {
+          "ru": "Подают заявление в налоговой или онлайн в кабинете налогоплательщика. Свидетельство выдают в течение 3 рабочих дней (по данным Economist.kg).",
+          "en": "You apply at the tax office or online in the taxpayer cabinet. The certificate is issued within 3 working days (per Economist.kg)."
+        },
+        {
+          "ru": "Если деятельность есть в перечне для патента и вы работаете с физлицами, можно взять патент. Иначе нужен ИП.",
+          "en": "If your activity is on the patent list and you serve individuals, you can take a patent. Otherwise you need an IP."
+        },
+        {
+          "ru": "По публикации Sputnik.kg, с 2026 года для ИП вне патента нужен документ миграционного органа о праве пребывания не менее года. Это один источник, проверьте в ГНС.",
+          "en": "Per a Sputnik.kg piece, from 2026 an IP outside the patent regime needs a migration-authority document giving the right to stay at least a year. That is one source: check with the tax service."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 4
+  },
+  {
+    "slug": "study-in-kyrgyzstan-student-visa-registration-2026",
+    "date": "2026-12-06",
+    "category": "work",
+    "title_ru": "Учёба в Кыргызстане: студенческая виза S и регистрация студента",
+    "title_en": "Studying in Kyrgyzstan: the S student visa and student registration",
+    "summary_ru": "Как иностранцу получить студенческую визу S: приглашение от вуза или Центра приёма иностранных студентов, заявка на портале МИД, регистрация после приезда. Что изменилось осенью 2026 и чего мы не нашли.",
+    "summary_en": "How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign Ministry portal, registration after arrival. What changed in autumn 2026 and what we could not find.",
+    "guide": {
+      "num": 20,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я поступаю в вуз в Кыргызстане и мне нужна студенческая виза",
+        "en": "I am enrolling at a university in Kyrgyzstan and need a student visa"
+      },
+      "who": {
+        "ru": "Абитуриентам и студентам-иностранцам, которым нужна виза, и их родителям.",
+        "en": "Applicants and foreign students who need a visa, and their parents."
+      },
+      "short": [
+        {
+          "ru": "Учебная виза называется S. Подают на портале evisa.e-gov.kg, но сначала нужно приглашение: от вуза, а с осени 2026 его выдаёт и Центр приёма иностранных студентов.",
+          "en": "The study visa is type S. You apply on evisa.e-gov.kg, but first you need an invitation: from the university, and since autumn 2026 also from the Center for Admission of Foreign Students."
+        },
+        {
+          "ru": "После приезда студента нужно зарегистрировать. Обычно это делает международный отдел вуза. Выезд на 30 дней и больше аннулирует регистрацию.",
+          "en": "After arrival the student must be registered. The university's international office usually does it. Leaving for 30 days or more cancels the registration."
+        },
+        {
+          "ru": "Работать по студенческой визе нельзя, пишет вуз, чью страницу мы читали. Сменить тип визы внутри страны тоже нельзя.",
+          "en": "The university page we read says you may not work on a student visa. You also cannot change the visa type inside the country."
+        },
+        {
+          "ru": "Прежде чем платить, проверьте, что у вуза есть лицензия и госаккредитация. Студентам неаккредитованных медвузов дали 30 дней на перевод.",
+          "en": "Before you pay, check that the university is licensed and accredited. Students of non-accredited medical schools were given 30 days to transfer."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 6
+  },
+  {
     "slug": "check-kyrgyzstan-evisa-status-online",
     "date": "2026-12-06",
     "category": "visa",
@@ -40,151 +124,6 @@
     },
     "checked": "2026-12-06",
     "sources": 4
-  },
-  {
-    "slug": "kyrgyzstan-visa-for-bangladeshi-citizens",
-    "date": "2026-12-06",
-    "category": "visa",
-    "title_ru": "Виза в Кыргызстан для граждан Бангладеш: цена, сроки, как подать",
-    "title_en": "Kyrgyzstan visa for Bangladeshi citizens: price, length, how to apply",
-    "summary_ru": "Гражданам Бангладеш нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
-    "summary_en": "Citizens of Bangladesh need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
-    "title_zh": "孟加拉国公民吉尔吉斯斯坦签证：费用、期限与申请方法",
-    "summary_zh": "孟加拉国公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
-    "guide": {
-      "num": 15,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "У меня паспорт Бангладеш, я еду в Кыргызстан",
-        "en": "I hold a passport of Bangladesh and I am going to Kyrgyzstan",
-        "zh": "我持孟加拉国护照，要去吉尔吉斯斯坦"
-      },
-      "who": {
-        "ru": "Гражданам Бангладеш: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
-        "en": "Citizens of Bangladesh: tourists, business visitors, people in transit and remote workers.",
-        "zh": "孟加拉国公民：游客、商务访客、过境旅客和远程工作者。"
-      },
-      "short": [
-        {
-          "ru": "Да, с обычным паспортом Бангладеш нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
-          "en": "Yes, with an ordinary Bangladeshi passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
-          "zh": "需要，持孟加拉国普通护照需要签证。没有免签，也没有简化签证制度。"
-        },
-        {
-          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
-          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
-          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
-        },
-        {
-          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
-          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
-          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
-        },
-        {
-          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
-          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
-          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 2
-  },
-  {
-    "slug": "kyrgyzstan-visa-for-chinese-citizens",
-    "date": "2026-12-06",
-    "category": "visa",
-    "title_ru": "Виза в Кыргызстан для граждан Китая: цена, сроки, как подать",
-    "title_en": "Kyrgyzstan visa for Chinese citizens: price, length, how to apply",
-    "summary_ru": "Гражданам Китая с обычным паспортом нужна виза, без визы — только в тургруппе до 21 дня. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
-    "summary_en": "Chinese citizens with an ordinary passport need a visa; visa-free entry is only for tour groups, up to 21 days. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
-    "title_zh": "中国公民吉尔吉斯斯坦签证：费用、期限与申请方法",
-    "summary_zh": "持普通护照的中国公民需要签证，只有旅游团可免签最长21天。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
-    "guide": {
-      "num": 17,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "У меня паспорт Китая, я еду в Кыргызстан",
-        "en": "I hold a passport of China and I am going to Kyrgyzstan",
-        "zh": "我持中国护照，要去吉尔吉斯斯坦"
-      },
-      "who": {
-        "ru": "Гражданам Китая: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
-        "en": "Citizens of China: tourists, business visitors, people in transit and remote workers.",
-        "zh": "中国公民：游客、商务访客、过境旅客和远程工作者。"
-      },
-      "short": [
-        {
-          "ru": "С обычным паспортом Китая нужна виза. Без визы можно приехать только в организованной туристической группе — до 21 дня.",
-          "en": "With an ordinary Chinese passport you need a visa. Without a visa you can come only in an organised tour group, for up to 21 days.",
-          "zh": "持中国普通护照需要签证。只有参加有组织的旅游团才能免签入境，最长21天。"
-        },
-        {
-          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
-          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
-          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
-        },
-        {
-          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
-          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
-          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 4
-  },
-  {
-    "slug": "kyrgyzstan-visa-for-filipino-citizens",
-    "date": "2026-12-06",
-    "category": "visa",
-    "title_ru": "Виза в Кыргызстан для граждан Филиппин: цена, сроки, как подать",
-    "title_en": "Kyrgyzstan visa for Filipino citizens: price, length, how to apply",
-    "summary_ru": "Гражданам Филиппин нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
-    "summary_en": "Citizens of the Philippines need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
-    "title_zh": "菲律宾公民吉尔吉斯斯坦签证：费用、期限与申请方法",
-    "summary_zh": "菲律宾公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
-    "guide": {
-      "num": 16,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "У меня паспорт Филиппин, я еду в Кыргызстан",
-        "en": "I hold a passport of the Philippines and I am going to Kyrgyzstan",
-        "zh": "我持菲律宾护照，要去吉尔吉斯斯坦"
-      },
-      "who": {
-        "ru": "Гражданам Филиппин: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
-        "en": "Citizens of the Philippines: tourists, business visitors, people in transit and remote workers.",
-        "zh": "菲律宾公民：游客、商务访客、过境旅客和远程工作者。"
-      },
-      "short": [
-        {
-          "ru": "Да, гражданам Филиппин нужна виза. Портал называет режим «упрощённым визовым», но безвиза нет.",
-          "en": "Yes, citizens of the Philippines need a visa. The portal calls the regime \"facilitated\", but there is no visa-free entry.",
-          "zh": "需要，菲律宾公民需要签证。网站称其为“简化签证制度”，但没有免签。"
-        },
-        {
-          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
-          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
-          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
-        },
-        {
-          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
-          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
-          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
-        },
-        {
-          "ru": "В ноябре 2026 года предложили отменить визы для Филиппин. Это пока проект, он не действует.",
-          "en": "In November 2026 a draft proposed visa-free entry for the Philippines. It is only a draft and not in force.",
-          "zh": "2026年11月有草案提议对菲律宾免签。目前只是草案，尚未生效。"
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 3
   },
   {
     "slug": "kyrgyzstan-visa-for-indian-citizens",
@@ -287,6 +226,151 @@
     "sources": 2
   },
   {
+    "slug": "kyrgyzstan-visa-for-bangladeshi-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Бангладеш: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Bangladeshi citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Бангладеш нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Bangladesh need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "孟加拉国公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "孟加拉国公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 15,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Бангладеш, я еду в Кыргызстан",
+        "en": "I hold a passport of Bangladesh and I am going to Kyrgyzstan",
+        "zh": "我持孟加拉国护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Бангладеш: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Bangladesh: tourists, business visitors, people in transit and remote workers.",
+        "zh": "孟加拉国公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, с обычным паспортом Бангладеш нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Bangladeshi passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持孟加拉国普通护照需要签证。没有免签，也没有简化签证制度。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        },
+        {
+          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
+          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
+          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-filipino-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Филиппин: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Filipino citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Филиппин нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of the Philippines need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "菲律宾公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "菲律宾公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 16,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Филиппин, я еду в Кыргызстан",
+        "en": "I hold a passport of the Philippines and I am going to Kyrgyzstan",
+        "zh": "我持菲律宾护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Филиппин: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of the Philippines: tourists, business visitors, people in transit and remote workers.",
+        "zh": "菲律宾公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, гражданам Филиппин нужна виза. Портал называет режим «упрощённым визовым», но безвиза нет.",
+          "en": "Yes, citizens of the Philippines need a visa. The portal calls the regime \"facilitated\", but there is no visa-free entry.",
+          "zh": "需要，菲律宾公民需要签证。网站称其为“简化签证制度”，但没有免签。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        },
+        {
+          "ru": "В ноябре 2026 года предложили отменить визы для Филиппин. Это пока проект, он не действует.",
+          "en": "In November 2026 a draft proposed visa-free entry for the Philippines. It is only a draft and not in force.",
+          "zh": "2026年11月有草案提议对菲律宾免签。目前只是草案，尚未生效。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 3
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-chinese-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Китая: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Chinese citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Китая с обычным паспортом нужна виза, без визы — только в тургруппе до 21 дня. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Chinese citizens with an ordinary passport need a visa; visa-free entry is only for tour groups, up to 21 days. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "中国公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "持普通护照的中国公民需要签证，只有旅游团可免签最长21天。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 17,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Китая, я еду в Кыргызстан",
+        "en": "I hold a passport of China and I am going to Kyrgyzstan",
+        "zh": "我持中国护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Китая: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of China: tourists, business visitors, people in transit and remote workers.",
+        "zh": "中国公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "С обычным паспортом Китая нужна виза. Без визы можно приехать только в организованной туристической группе — до 21 дня.",
+          "en": "With an ordinary Chinese passport you need a visa. Without a visa you can come only in an organised tour group, for up to 21 days.",
+          "zh": "持中国普通护照需要签证。只有参加有组织的旅游团才能免签入境，最长21天。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 4
+  },
+  {
     "slug": "kyrgyzstan-visa-for-uzbek-citizens",
     "date": "2026-12-06",
     "category": "visa",
@@ -337,88 +421,46 @@
     "sources": 4
   },
   {
-    "slug": "open-sole-proprietor-foreigner-kyrgyzstan-2026",
+    "slug": "kyrgyzstan-visa-for-uae-gulf-residents-2026",
     "date": "2026-12-06",
-    "category": "business",
-    "title_ru": "ИП в Кыргызстане для иностранца: документы, патент и миграционные условия",
-    "title_en": "Sole proprietor (IP) in Kyrgyzstan for a foreigner: documents, patent and migration conditions",
-    "summary_ru": "Как иностранцу зарегистрировать ИП: ПИН, документы, налоговая или кабинет налогоплательщика, патент или ИП, и новое миграционное условие 2026 года. Что подтверждено, а что нет.",
-    "summary_en": "How a foreigner registers as a sole proprietor: PIN, documents, tax office or the taxpayer cabinet, patent or IP, and the new 2026 migration condition. What is confirmed and what is not.",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для жителей ОАЭ и стран Залива: есть ли виза по прилёту",
+    "title_en": "Kyrgyzstan visa for UAE and Gulf residents: is there a visa on arrival",
+    "summary_ru": "Вид на жительство ОАЭ или другой страны Залива не даёт права на въезд без визы: смотрят на ваш паспорт. Для многих паспортов портал МИД предлагает упрощённую процедуру на туристическую визу до 1 месяца. Визу по прилёту в официальных источниках мы не нашли.",
+    "summary_en": "A residence card of the UAE or another Gulf country does not give visa-free entry: what counts is your passport. For many passports the Foreign Ministry portal offers a simplified procedure for a tourist visa of up to 1 month. We found no official source for a visa on arrival.",
     "guide": {
-      "num": 21,
-      "group": "work",
-      "status": "in_force",
-      "situation": {
-        "ru": "Я иностранец и хочу работать на себя в Кыргызстане как ИП",
-        "en": "I am a foreigner and want to work for myself in Kyrgyzstan as a sole proprietor"
-      },
-      "who": {
-        "ru": "Фрилансерам, мастерам и мелким предпринимателям, которым не нужна компания (ОсОО).",
-        "en": "For freelancers, craftspeople and small traders who do not need a company (LLC)."
-      },
-      "short": [
-        {
-          "ru": "Иностранец может зарегистрироваться как ИП. Нужны ПИН (в ЦОН), паспорт с нотариальным переводом и адрес пребывания.",
-          "en": "A foreigner can register as a sole proprietor. You need a PIN (from a public service centre), a passport with a notarised translation and a stay address."
-        },
-        {
-          "ru": "Подают заявление в налоговой или онлайн в кабинете налогоплательщика. Свидетельство выдают в течение 3 рабочих дней (по данным Economist.kg).",
-          "en": "You apply at the tax office or online in the taxpayer cabinet. The certificate is issued within 3 working days (per Economist.kg)."
-        },
-        {
-          "ru": "Если деятельность есть в перечне для патента и вы работаете с физлицами, можно взять патент. Иначе нужен ИП.",
-          "en": "If your activity is on the patent list and you serve individuals, you can take a patent. Otherwise you need an IP."
-        },
-        {
-          "ru": "По публикации Sputnik.kg, с 2026 года для ИП вне патента нужен документ миграционного органа о праве пребывания не менее года. Это один источник, проверьте в ГНС.",
-          "en": "Per a Sputnik.kg piece, from 2026 an IP outside the patent regime needs a migration-authority document giving the right to stay at least a year. That is one source: check with the tax service."
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 4
-  },
-  {
-    "slug": "study-in-kyrgyzstan-student-visa-registration-2026",
-    "date": "2026-12-06",
-    "category": "work",
-    "title_ru": "Учёба в Кыргызстане: студенческая виза S и регистрация студента",
-    "title_en": "Studying in Kyrgyzstan: the S student visa and student registration",
-    "summary_ru": "Как иностранцу получить студенческую визу S: приглашение от вуза или Центра приёма иностранных студентов, заявка на портале МИД, регистрация после приезда. Что изменилось осенью 2026 и чего мы не нашли.",
-    "summary_en": "How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign Ministry portal, registration after arrival. What changed in autumn 2026 and what we could not find.",
-    "guide": {
-      "num": 20,
+      "num": 23,
       "group": "stay",
       "status": "in_force",
       "situation": {
-        "ru": "Я поступаю в вуз в Кыргызстане и мне нужна студенческая виза",
-        "en": "I am enrolling at a university in Kyrgyzstan and need a student visa"
+        "ru": "Я живу в ОАЭ или другой стране Залива и хочу поехать в Кыргызстан",
+        "en": "I live in the UAE or another Gulf country and want to travel to Kyrgyzstan"
       },
       "who": {
-        "ru": "Абитуриентам и студентам-иностранцам, которым нужна виза, и их родителям.",
-        "en": "Applicants and foreign students who need a visa, and their parents."
+        "ru": "Тем, кто живёт в ОАЭ, Саудовской Аравии, Кувейте, Катаре, Омане или Бахрейне по виду на жительство, но имеет паспорт другой страны.",
+        "en": "People who live in the UAE, Saudi Arabia, Kuwait, Qatar, Oman or Bahrain on a residence card but hold a passport of another country."
       },
       "short": [
         {
-          "ru": "Учебная виза называется S. Подают на портале evisa.e-gov.kg, но сначала нужно приглашение: от вуза, а с осени 2026 его выдаёт и Центр приёма иностранных студентов.",
-          "en": "The study visa is type S. You apply on evisa.e-gov.kg, but first you need an invitation: from the university, and since autumn 2026 also from the Center for Admission of Foreign Students."
+          "ru": "Вид на жительство в ОАЭ или другой стране Залива сам по себе не даёт въезда без визы. Режим зависит от паспорта.",
+          "en": "A residence card of the UAE or another Gulf country does not give visa-free entry by itself. The regime depends on your passport."
         },
         {
-          "ru": "После приезда студента нужно зарегистрировать. Обычно это делает международный отдел вуза. Выезд на 30 дней и больше аннулирует регистрацию.",
-          "en": "After arrival the student must be registered. The university's international office usually does it. Leaving for 30 days or more cancels the registration."
+          "ru": "Для паспортов Индии, Пакистана, Бангладеш, Шри-Ланки, Непала, Египта и Иордании портал МИД пишет: безвиза нет, но есть упрощённая процедура на туристическую визу до 1 месяца, если у вас резидентская карта одной из стран Залива.",
+          "en": "For passports of India, Pakistan, Bangladesh, Sri Lanka, Nepal, Egypt and Jordan the Foreign Ministry portal says: no visa-free entry, but a simplified procedure for a tourist visa of up to 1 month if you hold a resident card of a Gulf country."
         },
         {
-          "ru": "Работать по студенческой визе нельзя, пишет вуз, чью страницу мы читали. Сменить тип визы внутри страны тоже нельзя.",
-          "en": "The university page we read says you may not work on a student visa. You also cannot change the visa type inside the country."
+          "ru": "Визу по прилёту для резидентов Залива ни один официальный источник, который мы открыли, не упоминает. Оформляйте электронную визу до вылета.",
+          "en": "No official source we opened mentions a visa on arrival for Gulf residents. Get the e-visa before you fly."
         },
         {
-          "ru": "Прежде чем платить, проверьте, что у вуза есть лицензия и госаккредитация. Студентам неаккредитованных медвузов дали 30 дней на перевод.",
-          "en": "Before you pay, check that the university is licensed and accredited. Students of non-accredited medical schools were given 30 days to transfer."
+          "ru": "Граждане ОАЭ, Саудовской Аравии, Кувейта, Катара, Омана и Бахрейна по обычному паспорту въезжают без визы, по данным портала — до 180 дней.",
+          "en": "Citizens of the UAE, Saudi Arabia, Kuwait, Qatar, Oman and Bahrain with an ordinary passport enter visa-free, up to 180 days according to the portal."
         }
       ]
     },
     "checked": "2026-12-06",
-    "sources": 6
+    "sources": 3
   },
   {
     "slug": "entry-ban-kyrgyzstan-foreigners-2026",
@@ -665,48 +707,6 @@
     "sources": 4
   },
   {
-    "slug": "stay-longer-than-30-days-kyrgyzstan",
-    "date": "2026-11-19",
-    "category": "visa",
-    "title_ru": "Приехал по безвизу и хочу остаться дольше: что делать с регистрацией",
-    "title_en": "Arrived visa-free and want to stay longer: what to do about registration",
-    "summary_ru": "Сколько дней можно жить без регистрации, когда она перестаёт действовать и что грозит за нарушение. По порядку, который действует с 23 сентября 2026 года.",
-    "summary_en": "How many days you can live without registration, when it stops being valid and what a violation costs. Under the procedure in force since 23 September 2026.",
-    "guide": {
-      "num": 1,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "Я приехал по безвизу и хочу остаться дольше 30 дней",
-        "en": "I came visa-free and want to stay longer than 30 days"
-      },
-      "who": {
-        "ru": "Тем, кто въехал без визы и планирует остаться надолго.",
-        "en": "For anyone who entered visa-free and plans a longer stay."
-      },
-      "short": [
-        {
-          "ru": "С 23 сентября 2026 года для граждан США, ЕС, Великобритании, Японии, Кореи и ряда других стран срок без регистрации — 30 дней вместо 60.",
-          "en": "Since 23 September 2026 the registration-free period for citizens of the USA, EU, UK, Japan, Korea and several others is 30 days instead of 60."
-        },
-        {
-          "ru": "Регистрацию подают после въезда и не позже последнего дня этого срока.",
-          "en": "Register after entering and no later than the last day of that period."
-        },
-        {
-          "ru": "Выезд на 30 дней и больше аннулирует регистрацию, после возвращения нужна новая.",
-          "en": "Leaving for 30 days or more cancels the registration; you need a new one on return."
-        },
-        {
-          "ru": "Без документов на пребывание штраф по статье 431: от 55 до 200 расчётных показателей.",
-          "en": "Without documents for your stay the fine under Article 431 is 55 to 200 calculation indices."
-        }
-      ]
-    },
-    "checked": "2026-11-22",
-    "sources": 5
-  },
-  {
     "slug": "work-permit-foreigners-kyrgyzstan-2026",
     "date": "2026-11-19",
     "category": "work",
@@ -755,6 +755,48 @@
     },
     "checked": "2026-11-25",
     "sources": 7
+  },
+  {
+    "slug": "stay-longer-than-30-days-kyrgyzstan",
+    "date": "2026-11-19",
+    "category": "visa",
+    "title_ru": "Приехал по безвизу и хочу остаться дольше: что делать с регистрацией",
+    "title_en": "Arrived visa-free and want to stay longer: what to do about registration",
+    "summary_ru": "Сколько дней можно жить без регистрации, когда она перестаёт действовать и что грозит за нарушение. По порядку, который действует с 23 сентября 2026 года.",
+    "summary_en": "How many days you can live without registration, when it stops being valid and what a violation costs. Under the procedure in force since 23 September 2026.",
+    "guide": {
+      "num": 1,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я приехал по безвизу и хочу остаться дольше 30 дней",
+        "en": "I came visa-free and want to stay longer than 30 days"
+      },
+      "who": {
+        "ru": "Тем, кто въехал без визы и планирует остаться надолго.",
+        "en": "For anyone who entered visa-free and plans a longer stay."
+      },
+      "short": [
+        {
+          "ru": "С 23 сентября 2026 года для граждан США, ЕС, Великобритании, Японии, Кореи и ряда других стран срок без регистрации — 30 дней вместо 60.",
+          "en": "Since 23 September 2026 the registration-free period for citizens of the USA, EU, UK, Japan, Korea and several others is 30 days instead of 60."
+        },
+        {
+          "ru": "Регистрацию подают после въезда и не позже последнего дня этого срока.",
+          "en": "Register after entering and no later than the last day of that period."
+        },
+        {
+          "ru": "Выезд на 30 дней и больше аннулирует регистрацию, после возвращения нужна новая.",
+          "en": "Leaving for 30 days or more cancels the registration; you need a new one on return."
+        },
+        {
+          "ru": "Без документов на пребывание штраф по статье 431: от 55 до 200 расчётных показателей.",
+          "en": "Without documents for your stay the fine under Article 431 is 55 to 200 calculation indices."
+        }
+      ]
+    },
+    "checked": "2026-11-22",
+    "sources": 5
   },
   {
     "slug": "land-under-foreigner-property-2026",
