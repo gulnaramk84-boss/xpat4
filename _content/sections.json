@@ -2,30 +2,110 @@
   "_about": "Site sections. build-sections.js uses this file to build the Guides menu, the guide list on each section page and the 'More in this section' block at the end of every guide. A page belongs to the first section that lists it. Add a new guide here, then run node _tools/build-sections.js (build-article.js runs it automatically). The optional countries list (visa section) is shown on the section page as a separate block \"Visa by citizenship\".",
   "sections": [
     {
-      "id": "visa", "hub": "/visa",
-      "ru": "Виза и въезд", "en": "Visa and entry", "zh": "签证与入境",
-      "pages": ["visa-free-and-registration-days-by-country-2026", "evisa-kyrgyzstan", "check-kyrgyzstan-evisa-status-online", "kyrgyzstan-visa-for-indian-citizens", "kyrgyzstan-visa-for-pakistani-citizens", "kyrgyzstan-visa-for-bangladeshi-citizens", "kyrgyzstan-visa-for-filipino-citizens", "kyrgyzstan-visa-for-chinese-citizens", "kyrgyzstan-visa-for-uzbek-citizens", "stay-longer-than-30-days-kyrgyzstan", "overstay-kyrgyzstan-2026", "register-after-renting-bishkek-2026", "ovpg-registration-kyrgyzstan", "temporary-rules-foreigners-kyrgyzstan-2026", "eaeu-citizens-kyrgyzstan", "stay-counter"],
-      "countries": ["kyrgyzstan-visa-for-indian-citizens", "kyrgyzstan-visa-for-pakistani-citizens", "kyrgyzstan-visa-for-bangladeshi-citizens", "kyrgyzstan-visa-for-filipino-citizens", "kyrgyzstan-visa-for-chinese-citizens", "kyrgyzstan-visa-for-uzbek-citizens"]
+      "id": "visa",
+      "hub": "/visa",
+      "ru": "Виза и въезд",
+      "en": "Visa and entry",
+      "zh": "签证与入境",
+      "pages": [
+        "visa-free-and-registration-days-by-country-2026",
+        "evisa-kyrgyzstan",
+        "check-kyrgyzstan-evisa-status-online",
+        "kyrgyzstan-visa-for-indian-citizens",
+        "kyrgyzstan-visa-for-pakistani-citizens",
+        "kyrgyzstan-visa-for-bangladeshi-citizens",
+        "kyrgyzstan-visa-for-filipino-citizens",
+        "kyrgyzstan-visa-for-chinese-citizens",
+        "kyrgyzstan-visa-for-uzbek-citizens",
+        "stay-longer-than-30-days-kyrgyzstan",
+        "overstay-kyrgyzstan-2026",
+        "register-after-renting-bishkek-2026",
+        "ovpg-registration-kyrgyzstan",
+        "temporary-rules-foreigners-kyrgyzstan-2026",
+        "eaeu-citizens-kyrgyzstan",
+        "stay-counter"
+      ],
+      "countries": [
+        "kyrgyzstan-visa-for-indian-citizens",
+        "kyrgyzstan-visa-for-pakistani-citizens",
+        "kyrgyzstan-visa-for-bangladeshi-citizens",
+        "kyrgyzstan-visa-for-filipino-citizens",
+        "kyrgyzstan-visa-for-chinese-citizens",
+        "kyrgyzstan-visa-for-uzbek-citizens"
+      ]
     },
     {
-      "id": "residence", "hub": "/residence",
-      "ru": "ВНЖ и гражданство", "en": "Residence and citizenship", "zh": "居留与国籍",
-      "pages": ["residence-permit-kyrgyzstan", "kyrgyzstan-permanent-residence", "kyrgyzstan-citizenship-foreigners", "marriage-kyrgyzstan-foreigner", "kyrgyzstan-investment-visa", "digital-nomad-status-kyrgyzstan-2026"]
+      "id": "residence",
+      "hub": "/residence",
+      "ru": "ВНЖ и гражданство",
+      "en": "Residence and citizenship",
+      "zh": "居留与国籍",
+      "pages": [
+        "residence-permit-kyrgyzstan",
+        "kyrgyzstan-permanent-residence",
+        "kyrgyzstan-citizenship-foreigners",
+        "marriage-kyrgyzstan-foreigner",
+        "kyrgyzstan-investment-visa",
+        "digital-nomad-status-kyrgyzstan-2026"
+      ]
     },
     {
-      "id": "work", "hub": "/work",
-      "ru": "Работа и учёба", "en": "Work and study", "zh": "工作与学习",
-      "pages": ["work-permit-foreigners-kyrgyzstan-2026", "study-in-kyrgyzstan-student-visa-registration-2026", "work-permit-kyrgyzstan", "digital-nomad-kyrgyzstan", "kyrgyzstan-freelancer-tax", "bishkek-coworking-spaces", "learn-russian-kyrgyz-online-magnit-academy"]
+      "id": "work",
+      "hub": "/work",
+      "ru": "Работа и учёба",
+      "en": "Work and study",
+      "zh": "工作与学习",
+      "pages": [
+        "work-permit-foreigners-kyrgyzstan-2026",
+        "study-in-kyrgyzstan-student-visa-registration-2026",
+        "work-permit-kyrgyzstan",
+        "digital-nomad-kyrgyzstan",
+        "kyrgyzstan-freelancer-tax",
+        "bishkek-coworking-spaces",
+        "learn-russian-kyrgyz-online-magnit-academy"
+      ]
     },
     {
-      "id": "business", "hub": "/business",
-      "ru": "Бизнес и деньги", "en": "Business and money", "zh": "商业与金融",
-      "pages": ["open-osoo-foreigner-kyrgyzstan-2026", "open-company-kyrgyzstan", "open-bank-account-kyrgyzstan-step-by-step", "tax-foreigners-kyrgyzstan", "property-purchase-kyrgyzstan", "land-under-foreigner-property-2026", "kyrgyzstan-chinese-investors", "kyrgyzstan-crypto-fintech"]
+      "id": "business",
+      "hub": "/business",
+      "ru": "Бизнес и деньги",
+      "en": "Business and money",
+      "zh": "商业与金融",
+      "pages": [
+        "open-osoo-foreigner-kyrgyzstan-2026",
+        "open-sole-proprietor-foreigner-kyrgyzstan-2026",
+        "open-company-kyrgyzstan",
+        "open-bank-account-kyrgyzstan-step-by-step",
+        "tax-foreigners-kyrgyzstan",
+        "property-purchase-kyrgyzstan",
+        "land-under-foreigner-property-2026",
+        "kyrgyzstan-chinese-investors",
+        "kyrgyzstan-crypto-fintech"
+      ]
     },
     {
-      "id": "living", "hub": "/living",
-      "ru": "Жизнь в Кыргызстане", "en": "Living in Kyrgyzstan", "zh": "在吉尔吉斯斯坦生活",
-      "pages": ["relocate-kyrgyzstan-from-russia", "relocate-kyrgyzstan-from-europe", "relocate-kyrgyzstan-from-china", "move-bishkek-checklist", "rent-apartment-bishkek", "cost-of-living-bishkek-2025", "healthcare-bishkek-expats", "insurance-kyrgyzstan-expats", "international-schools-bishkek", "mobile-internet-kyrgyzstan-2026", "heating-season-bishkek-2026", "bishkek-expat-guide", "bishkek-vs-osh-expats", "issyk-kul-expat-guide", "ombudsman-complaint-foreigners-kyrgyzstan-2026"]
+      "id": "living",
+      "hub": "/living",
+      "ru": "Жизнь в Кыргызстане",
+      "en": "Living in Kyrgyzstan",
+      "zh": "在吉尔吉斯斯坦生活",
+      "pages": [
+        "relocate-kyrgyzstan-from-russia",
+        "relocate-kyrgyzstan-from-europe",
+        "relocate-kyrgyzstan-from-china",
+        "move-bishkek-checklist",
+        "rent-apartment-bishkek",
+        "cost-of-living-bishkek-2025",
+        "healthcare-bishkek-expats",
+        "insurance-kyrgyzstan-expats",
+        "international-schools-bishkek",
+        "mobile-internet-kyrgyzstan-2026",
+        "heating-season-bishkek-2026",
+        "bishkek-expat-guide",
+        "bishkek-vs-osh-expats",
+        "issyk-kul-expat-guide",
+        "ombudsman-complaint-foreigners-kyrgyzstan-2026"
+      ]
     }
   ]
 }

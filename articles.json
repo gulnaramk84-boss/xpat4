@@ -379,6 +379,48 @@
     "sources": 6
   },
   {
+    "slug": "open-sole-proprietor-foreigner-kyrgyzstan-2026",
+    "date": "2026-12-06",
+    "category": "business",
+    "title_ru": "ИП в Кыргызстане для иностранца: документы, патент и миграционные условия",
+    "title_en": "Sole proprietor (IP) in Kyrgyzstan for a foreigner: documents, patent and migration conditions",
+    "summary_ru": "Как иностранцу зарегистрировать ИП: ПИН, документы, налоговая или кабинет налогоплательщика, патент или ИП, и новое миграционное условие 2026 года. Что подтверждено, а что нет.",
+    "summary_en": "How a foreigner registers as a sole proprietor: PIN, documents, tax office or the taxpayer cabinet, patent or IP, and the new 2026 migration condition. What is confirmed and what is not.",
+    "guide": {
+      "num": 21,
+      "group": "work",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я иностранец и хочу работать на себя в Кыргызстане как ИП",
+        "en": "I am a foreigner and want to work for myself in Kyrgyzstan as a sole proprietor"
+      },
+      "who": {
+        "ru": "Фрилансерам, мастерам и мелким предпринимателям, которым не нужна компания (ОсОО).",
+        "en": "For freelancers, craftspeople and small traders who do not need a company (LLC)."
+      },
+      "short": [
+        {
+          "ru": "Иностранец может зарегистрироваться как ИП. Нужны ПИН (в ЦОН), паспорт с нотариальным переводом и адрес пребывания.",
+          "en": "A foreigner can register as a sole proprietor. You need a PIN (from a public service centre), a passport with a notarised translation and a stay address."
+        },
+        {
+          "ru": "Подают заявление в налоговой или онлайн в кабинете налогоплательщика. Свидетельство выдают в течение 3 рабочих дней (по данным Economist.kg).",
+          "en": "You apply at the tax office or online in the taxpayer cabinet. The certificate is issued within 3 working days (per Economist.kg)."
+        },
+        {
+          "ru": "Если деятельность есть в перечне для патента и вы работаете с физлицами, можно взять патент. Иначе нужен ИП.",
+          "en": "If your activity is on the patent list and you serve individuals, you can take a patent. Otherwise you need an IP."
+        },
+        {
+          "ru": "По публикации Sputnik.kg, с 2026 года для ИП вне патента нужен документ миграционного органа о праве пребывания не менее года. Это один источник, проверьте в ГНС.",
+          "en": "Per a Sputnik.kg piece, from 2026 an IP outside the patent regime needs a migration-authority document giving the right to stay at least a year. That is one source: check with the tax service."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 4
+  },
+  {
     "slug": "learn-russian-kyrgyz-online-magnit-academy",
     "date": "2026-12-01",
     "category": "life",
