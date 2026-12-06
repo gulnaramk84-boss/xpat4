@@ -1,0 +1,222 @@
+{
+  "slug": "pin-inn-foreigner-kyrgyzstan-2026",
+  "date": "2026-12-06",
+  "checked": "2026-12-06",
+  "category": "business",
+  "title": {
+    "ru": "ПИН и ИНН иностранцу в Кыргызстане: где получить и для чего нужны",
+    "en": "PIN and tax number for a foreigner in Kyrgyzstan: where to get it and what it is for"
+  },
+  "summary": {
+    "ru": "Иностранцу для налоговой регистрации нужен ПИН, его выдают в ЦОН. Что просит налоговая служба, как войти в кабинет налогоплательщика и что меняется в 2026 году.",
+    "en": "A foreigner needs a PIN to register with the tax service, and it is issued at a public service centre (ЦОН). What the tax service asks for, how to open the taxpayer cabinet and what is changing in 2026."
+  },
+  "guide": {
+    "num": 30,
+    "group": "work",
+    "status": "in_force",
+    "situation": {
+      "ru": "Мне нужен ПИН или ИНН в Кыргызстане, я иностранец",
+      "en": "I need a PIN or tax number in Kyrgyzstan and I am a foreigner"
+    },
+    "who": {
+      "ru": "Тем, кто хочет открыть ИП или компанию, платить налоги или войти в кабинет налогоплательщика.",
+      "en": "For anyone who wants to open a sole proprietorship or a company, pay taxes or sign in to the taxpayer cabinet."
+    },
+    "short": [
+      {
+        "ru": "Для налоговой регистрации иностранцу нужен документ о присвоении ПИН. Его выдают в ЦОН.",
+        "en": "For tax registration a foreigner needs a document confirming the PIN. It is issued at a public service centre (ЦОН)."
+      },
+      {
+        "ru": "Кроме него налоговая просит паспорт с нотариальным переводом и регистрационную карточку с адресом временного пребывания.",
+        "en": "The tax service also asks for a passport with a notarised translation and a registration card showing the temporary stay address."
+      },
+      {
+        "ru": "После налоговой регистрации можно открыть кабинет налогоплательщика: на сайте нужно ввести ИНН и придумать пароль.",
+        "en": "After tax registration you can open the taxpayer cabinet: enter the tax number on the site and set a password."
+      },
+      {
+        "ru": "Студентам четырёх вузов ПИН выдают прямо в вузе. Проект выдачи ПИН на границе пока только проект.",
+        "en": "Students at four universities can get a PIN at the university. Issuing a PIN at the border is so far only a draft."
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Что такое ПИН и зачем он иностранцу",
+        "en": "What a PIN is and why a foreigner needs one"
+      }
+    },
+    {
+      "p": {
+        "ru": "ПИН — персональный идентификационный номер из 14 цифр. Налоговая служба на своей странице для физических лиц пишет, что для налоговой регистрации иностранный гражданин предъявляет документ о присвоении ПИН. Без него регистрация в налоговой не идёт, а значит, не открыть ИП и не войти в кабинет налогоплательщика.",
+        "en": "A PIN is a personal identification number of 14 digits. On its page for individuals the tax service writes that for tax registration a foreign citizen presents a document confirming the PIN. Without it the tax registration does not go through, so you cannot open a sole proprietorship or sign in to the taxpayer cabinet."
+      }
+    },
+    {
+      "p": {
+        "ru": "Налоговая использует оба слова: для регистрации просит ПИН, а в кабинет входят по ИНН (поле на сайте рассчитано на 14 цифр). Как эти два номера соотносятся для иностранца, на странице не объяснено. Спросите в налоговой, какой номер вам выдадут и в каком документе он будет.",
+        "en": "The tax service uses both words: it asks for a PIN to register, and the cabinet is entered with an ИНН (the field on the site takes 14 digits). The page does not explain how the two numbers relate for a foreigner. Ask the tax office which number you will get and in which document it will appear."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Где получить ПИН",
+        "en": "Where to get a PIN"
+      }
+    },
+    {
+      "p": {
+        "ru": "По данным Economist.kg, документ о присвоении ПИН иностранцу выдают в ЦОН (центрах обслуживания населения). Набор документов для ПИН в СМИ описан по-разному: у Economist.kg это паспорт и копия с нотариальным переводом, у Sputnik.kg добавляется заявление. Единого официального списка мы не нашли, поэтому в ЦОН заранее спросите, что у вас примут. Стоимость в проверенных нами источниках не названа.",
+        "en": "According to Economist.kg, a foreigner receives the document confirming the PIN at a public service centre (ЦОН). The media describe the set of documents differently: Economist.kg names a passport and a copy with a notarised translation, Sputnik.kg adds an application. We did not find one official list, so ask the centre in advance what it will accept. The sources we checked give no fee."
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Студенты. Иностранные студенты четырёх вузов могут получить ПИН прямо в вузе: Международная школа медицины МУК, КГМА им. Ахунбаева, Международная высшая школа медицины и Институт клинической медицины КРСУ. Об этом 8 ноября 2026 года сообщил Центр приёма иностранных студентов. [Подробнее о студенческой визе](/study-in-kyrgyzstan-student-visa-registration-2026).",
+          "en": "Students. Foreign students at four universities can get a PIN at the university: the International School of Medicine of the International University of Kyrgyzstan, the Akhunbaev Kyrgyz State Medical Academy, the International Higher School of Medicine and the Institute of Clinical Medicine of the Kyrgyz-Russian Slavic University. The Center for Admission of Foreign Students reported this on 8 November 2026. [More on the student visa](/study-in-kyrgyzstan-student-visa-registration-2026)."
+        },
+        {
+          "ru": "Граница. В январе 2026 года кабмин вынес на общественное обсуждение проект: ПИН иностранцу будут присваивать при первом въезде, без визита в ЦОН. Подтверждения, что проект принят, мы не нашли. Пока исходите из того, что ПИН оформляют в ЦОН.",
+          "en": "The border. In January 2026 the Cabinet put out a draft for public discussion: a foreigner would get a PIN at the first entry, with no visit to a ЦОН. We found no confirmation that the draft was adopted. For now assume that the PIN is issued at a ЦОН."
+        }
+      ]
+    },
+    {
+      "h2": {
+        "ru": "Как выглядит номер",
+        "en": "What the number looks like"
+      }
+    },
+    {
+      "p": {
+        "ru": "По 24.kg, с 1 июля 2025 года первая цифра ПИН показывает, кому он выдан: 1 и 2 — гражданам Кыргызстана (женщина и мужчина), 4 — иностранцам и лицам без гражданства. Kaktus.media в день вступления постановления писал о цифрах 3 и 4 для иностранцев. Источники расходятся, текст постановления №207 мы не открывали. Поэтому по первой цифре документ не проверяйте: смотрите, что написано в выданной вам справке.",
+        "en": "According to 24.kg, since 1 July 2025 the first digit of a PIN shows who it was issued to: 1 and 2 for citizens of Kyrgyzstan (woman and man), 4 for foreigners and stateless persons. On the day the resolution took effect Kaktus.media wrote about the digits 3 and 4 for foreigners. The sources differ and we did not open the text of resolution No. 207. So do not judge a document by its first digit: read what the certificate you receive says."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Как зарегистрироваться в налоговой и открыть кабинет",
+        "en": "How to register with the tax service and open the cabinet"
+      }
+    },
+    {
+      "p": {
+        "ru": "Налоговая служба называет документы для иностранного гражданина:",
+        "en": "The tax service lists the documents for a foreign citizen:"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "оригинал паспорта с нотариально заверенным переводом на государственный или официальный язык;",
+          "en": "the original passport with a notarised translation into the state or official language;"
+        },
+        {
+          "ru": "документ о присвоении ПИН Кыргызской Республики;",
+          "en": "the document confirming the PIN of the Kyrgyz Republic;"
+        },
+        {
+          "ru": "регистрационная карточка с указанием адреса временного пребывания.",
+          "en": "a registration card showing the temporary stay address."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Заявление о налоговой регистрации подают в налоговом органе по месту жительства. Если у вас ещё нет регистрации по адресу, начните с неё: [как зарегистрироваться после аренды жилья](/register-after-renting-bishkek-2026).",
+        "en": "The application for tax registration is filed at the tax office where you live. If you have no registration at your address yet, start with that: [how to register after renting a home](/register-after-renting-bishkek-2026)."
+      }
+    },
+    {
+      "p": {
+        "ru": "Когда ИНН получен, на сайте cabinet.salyk.kg порядок такой:",
+        "en": "Once you have the tax number, the steps on cabinet.salyk.kg are:"
+      }
+    },
+    {
+      "ol": [
+        {
+          "ru": "Откройте Кабинет налогоплательщика и выберите «Регистрация».",
+          "en": "Open the Taxpayer Cabinet and choose \"Registration\"."
+        },
+        {
+          "ru": "Укажите тип лица — «Физическое лицо».",
+          "en": "Select the type of person: \"Individual\"."
+        },
+        {
+          "ru": "Введите ИНН и нажмите «Поиск».",
+          "en": "Enter the tax number and click \"Search\"."
+        },
+        {
+          "ru": "Придумайте пароль и повторите его.",
+          "en": "Make up a password and repeat it."
+        },
+        {
+          "ru": "Нажмите «Зарегистрироваться».",
+          "en": "Click \"Register\"."
+        }
+      ]
+    },
+    {
+      "h2": {
+        "ru": "Платить ли налоги иностранцу",
+        "en": "Does a foreigner pay tax"
+      }
+    },
+    {
+      "p": {
+        "ru": "Для налоговой иностранец — тоже физическое лицо. Резидент — тот, кто в стране 183 дня и больше в течение любого периода из 12 месяцев подряд, остальные нерезиденты. Порядок налогов зависит от гражданства, статуса резидента, источника и вида дохода. Подробнее: [налоги для иностранцев](/tax-foreigners-kyrgyzstan).",
+        "en": "For the tax service a foreigner is also an individual. A resident is a person who is in the country 183 days or more in any period of 12 consecutive months; everyone else is a non-resident. How taxes work depends on citizenship, resident status, and the source and type of income. More: [taxes for foreigners](/tax-foreigners-kyrgyzstan)."
+      }
+    },
+    {
+      "note": {
+        "ru": "Что дальше: [ИП иностранцу](/open-sole-proprietor-foreigner-kyrgyzstan-2026), [ОсОО иностранцу](/open-osoo-foreigner-kyrgyzstan-2026) или [счёт в банке](/open-bank-account-kyrgyzstan-step-by-step). Для любого из них ПИН понадобится раньше остальных документов.",
+        "en": "Next: a [sole proprietorship](/open-sole-proprietor-foreigner-kyrgyzstan-2026), an [LLC](/open-osoo-foreigner-kyrgyzstan-2026) or a [bank account](/open-bank-account-kyrgyzstan-step-by-step). For any of them the PIN comes before the other documents."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Налоговая служба КР: физическое лицо, регистрация иностранца и кабинет налогоплательщика",
+      "url": "https://sti.gov.kg/section/%D0%A4%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BB%D0%B8%D1%86%D0%B0?doc=01a07075-f713-78c9-84af-be9488a55780",
+      "note": "документы иностранца, порядок регистрации в кабинете, резидент и нерезидент"
+    },
+    {
+      "title": "24.kg: первая цифра ПИН для иностранцев (26.09.2025)",
+      "url": "https://24.kg/english/345042_Kyrgyzstan_changes_rules_for_assigning_PINs_New_code_introduced_for_foreigners",
+      "note": "пересказ решения кабмина, не текст постановления"
+    },
+    {
+      "title": "Kaktus.media: резидент-карта и порядок присвоения ПИН (01.07.2025)",
+      "url": "https://kaktus.media/doc/526785_v_kyrgyzstane_vvedena_rezident_karta_dlia_inostrancev._oni_bydyt_polychat_pin.html",
+      "note": "цифры 3 и 4 для иностранцев; расходится с 24.kg"
+    },
+    {
+      "title": "Economist.kg: иностранцам начнут присваивать ПИН на границе (29.01.2026)",
+      "url": "https://economist.kg/society/2026/01/29/inostrantsam-nachnut-prisvaivat-pin-priamo-na-ghranitsie/",
+      "note": "проект постановления; принятие не подтверждено"
+    },
+    {
+      "title": "Economist.kg: иностранные студенты получают ПИН в вузах (08.11.2026)",
+      "url": "https://economist.kg/en/foreign-students-can-obtain-pin-directly-at-universities/",
+      "note": "четыре вуза"
+    },
+    {
+      "title": "Economist.kg: как подать заявление на регистрацию ИП",
+      "url": "https://economist.kg/pravo-znat/2024/02/09/kak-podat-zaiavlieniie-na-rieghistratsiiu-ip-v-kyrghyzstanie-podrobnyi-ghaid/",
+      "note": "ПИН выдают в ЦОН; пересказ СМИ"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ]
+}

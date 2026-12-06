@@ -2021,6 +2021,76 @@ Sources:
 
 ---
 
+## PIN and tax number for a foreigner in Kyrgyzstan: where to get it and what it is for
+
+URL: https://xpat4.org/en/pin-inn-foreigner-kyrgyzstan-2026  
+Russian: https://xpat4.org/pin-inn-foreigner-kyrgyzstan-2026  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+A foreigner needs a PIN to register with the tax service, and it is issued at a public service centre (ЦОН). What the tax service asks for, how to open the taxpayer cabinet and what is changing in 2026.
+
+Situation: I need a PIN or tax number in Kyrgyzstan and I am a foreigner
+Who it is for: For anyone who wants to open a sole proprietorship or a company, pay taxes or sign in to the taxpayer cabinet.
+
+Short answer:
+- For tax registration a foreigner needs a document confirming the PIN. It is issued at a public service centre (ЦОН).
+- The tax service also asks for a passport with a notarised translation and a registration card showing the temporary stay address.
+- After tax registration you can open the taxpayer cabinet: enter the tax number on the site and set a password.
+- Students at four universities can get a PIN at the university. Issuing a PIN at the border is so far only a draft.
+
+### What a PIN is and why a foreigner needs one
+
+A PIN is a personal identification number of 14 digits. On its page for individuals the tax service writes that for tax registration a foreign citizen presents a document confirming the PIN. Without it the tax registration does not go through, so you cannot open a sole proprietorship or sign in to the taxpayer cabinet.
+
+The tax service uses both words: it asks for a PIN to register, and the cabinet is entered with an ИНН (the field on the site takes 14 digits). The page does not explain how the two numbers relate for a foreigner. Ask the tax office which number you will get and in which document it will appear.
+
+### Where to get a PIN
+
+According to Economist.kg, a foreigner receives the document confirming the PIN at a public service centre (ЦОН). The media describe the set of documents differently: Economist.kg names a passport and a copy with a notarised translation, Sputnik.kg adds an application. We did not find one official list, so ask the centre in advance what it will accept. The sources we checked give no fee.
+
+- Students. Foreign students at four universities can get a PIN at the university: the International School of Medicine of the International University of Kyrgyzstan, the Akhunbaev Kyrgyz State Medical Academy, the International Higher School of Medicine and the Institute of Clinical Medicine of the Kyrgyz-Russian Slavic University. The Center for Admission of Foreign Students reported this on 8 November 2026. More on the student visa (https://xpat4.org/study-in-kyrgyzstan-student-visa-registration-2026).
+- The border. In January 2026 the Cabinet put out a draft for public discussion: a foreigner would get a PIN at the first entry, with no visit to a ЦОН. We found no confirmation that the draft was adopted. For now assume that the PIN is issued at a ЦОН.
+
+### What the number looks like
+
+According to 24.kg, since 1 July 2025 the first digit of a PIN shows who it was issued to: 1 and 2 for citizens of Kyrgyzstan (woman and man), 4 for foreigners and stateless persons. On the day the resolution took effect Kaktus.media wrote about the digits 3 and 4 for foreigners. The sources differ and we did not open the text of resolution No. 207. So do not judge a document by its first digit: read what the certificate you receive says.
+
+### How to register with the tax service and open the cabinet
+
+The tax service lists the documents for a foreign citizen:
+
+- the original passport with a notarised translation into the state or official language;
+- the document confirming the PIN of the Kyrgyz Republic;
+- a registration card showing the temporary stay address.
+
+The application for tax registration is filed at the tax office where you live. If you have no registration at your address yet, start with that: how to register after renting a home (https://xpat4.org/register-after-renting-bishkek-2026).
+
+Once you have the tax number, the steps on cabinet.salyk.kg are:
+
+1. Open the Taxpayer Cabinet and choose "Registration".
+2. Select the type of person: "Individual".
+3. Enter the tax number and click "Search".
+4. Make up a password and repeat it.
+5. Click "Register".
+
+### Does a foreigner pay tax
+
+For the tax service a foreigner is also an individual. A resident is a person who is in the country 183 days or more in any period of 12 consecutive months; everyone else is a non-resident. How taxes work depends on citizenship, resident status, and the source and type of income. More: taxes for foreigners (https://xpat4.org/tax-foreigners-kyrgyzstan).
+
+Note: Next: a sole proprietorship (https://xpat4.org/open-sole-proprietor-foreigner-kyrgyzstan-2026), an LLC (https://xpat4.org/open-osoo-foreigner-kyrgyzstan-2026) or a bank account (https://xpat4.org/open-bank-account-kyrgyzstan-step-by-step). For any of them the PIN comes before the other documents.
+
+Sources:
+- Налоговая служба КР: физическое лицо, регистрация иностранца и кабинет налогоплательщика: https://sti.gov.kg/section/%D0%A4%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BB%D0%B8%D1%86%D0%B0?doc=01a07075-f713-78c9-84af-be9488a55780
+- 24.kg: первая цифра ПИН для иностранцев (26.09.2025): https://24.kg/english/345042_Kyrgyzstan_changes_rules_for_assigning_PINs_New_code_introduced_for_foreigners
+- Kaktus.media: резидент-карта и порядок присвоения ПИН (01.07.2025): https://kaktus.media/doc/526785_v_kyrgyzstane_vvedena_rezident_karta_dlia_inostrancev._oni_bydyt_polychat_pin.html
+- Economist.kg: иностранцам начнут присваивать ПИН на границе (29.01.2026): https://economist.kg/society/2026/01/29/inostrantsam-nachnut-prisvaivat-pin-priamo-na-ghranitsie/
+- Economist.kg: иностранные студенты получают ПИН в вузах (08.11.2026): https://economist.kg/en/foreign-students-can-obtain-pin-directly-at-universities/
+- Economist.kg: как подать заявление на регистрацию ИП: https://economist.kg/pravo-znat/2024/02/09/kak-podat-zaiavlieniie-na-rieghistratsiiu-ip-v-kyrghyzstanie-podrobnyi-ghaid/
+
+---
+
 ## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
 
 URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  
