@@ -1270,6 +1270,69 @@ Sources:
 
 ---
 
+## How to check your Kyrgyzstan visa online: application status and QR code
+
+URL: https://xpat4.org/en/check-kyrgyzstan-evisa-status-online  
+Russian: https://xpat4.org/check-kyrgyzstan-evisa-status-online  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+You check an e-visa on the Foreign Ministry portal with the reference number from your email, not with a passport number. How to do it, what to do if the email is lost, and what we could not find.
+
+Situation: I applied for an e-visa and want to know what is happening with it
+Who it is for: Anyone who has applied on evisa.e-gov.kg, and anyone who wants to check a visa before travelling.
+
+Short answer:
+- Check on evisa.e-gov.kg: Check status. You need the reference number, an 8-character code of letters and digits that was emailed to you.
+- We found no lookup by passport number on the portal. Only the reference number and the code from the picture.
+- Lost the number: check Spam and Junk, then write to the portal support desk. Do not file a new application until you know the old one is gone.
+- An issued visa can be printed. The printout carries a QR code that a phone can read.
+
+### Where to check the status
+
+Open the Foreign Ministry portal evisa.e-gov.kg (https://www.evisa.e-gov.kg/index.php?lng=en) and choose Check status. The direct page is check_status.php (https://www.evisa.e-gov.kg/check_status.php?lng=en). You need no other site. If a site asks you for money to "check a visa", it is not the ministry.
+
+The page has one field for the reference number. Next to it is a picture with a code that you retype. After you press Next you land on the Application Status page. We have not seen what it shows: you need a real reference number to open it, and we did not enter anyone else's.
+
+### What the reference number is
+
+The portal describes it as an 8-character code of letters and digits. It arrives in an email to the address you gave in the application. You must confirm that email within 72 hours, or the application is cancelled and you start again.
+
+The same entry page serves three things: checking the status, continuing an unfinished application and speeding up review. The menu items Continue your application and Speed up e-Visa application review lead to the same page.
+
+### If the email with the number is missing
+
+The portal first suggests checking the Spam and Junk folders. If the email is not there either, it suggests filing a new application with a different email address. Mind the price: fees are not refunded, so you do not want to pay twice for the same visa. Write to support first, through the contact page (https://www.evisa.e-gov.kg/contact_us.php?lng=en). For an accidentally deleted email the portal's own answer is the same: contact the support desk.
+
+### Checking by passport number and by QR code
+
+These are the most common searches, and the honest answer is short. The status page has no field for a passport number, and no QR scanner. The printed visa does carry a QR code, but the portal has nothing to check it against: the page takes only the reference number.
+
+What the QR code contains and what border officers use to read it is not written anywhere we could open. Do not send a photo of your visa or your reference number to strangers: the number opens your application.
+
+If you need to be sure a visa is genuine and you have no reference number, the simplest route is to ask a consulate or the ministry. We found no official way to check somebody else's visa by passport.
+
+### When the visa is ready
+
+Review takes 5 working days from the moment all documents are in; when applying you can choose review within 2 working days. When the visa is issued the portal gives a link to print it. Terms, prices and entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+
+A returned application is not a refusal and the money is not lost: you get an email saying what to fix or pay. After payment the data cannot be changed and you must file a new application. A mistake against your passport data makes the visa invalid, and that fee is not refunded either.
+
+### What we did not find
+
+- The list of application statuses and what each one means. Only someone with a real reference number can see that page.
+- A check by passport number or QR code on the portal itself.
+- How long a reference number stays valid in the system.
+
+Sources:
+- Портал электронной визы МИД КР: проверить статус (check_status.php): https://www.evisa.e-gov.kg/check_status.php?lng=ru
+- Портал электронной визы: вопросы и ответы (статус, письмо, потеря номера, оплата): https://www.evisa.e-gov.kg/get_information.php?lng=ru
+- Портал электронной визы МИД КР: главная: https://www.evisa.e-gov.kg/index.php?lng=ru
+- МИД КР, генконсульство в Екатеринбурге: визовые вопросы (копия от 12.07.2024): https://web.archive.org/web/20240712221819/https://mfa.gov.kg/ru/dm/generalnoe-konsulstvo-kyrgyzskoy-respubliki-v-g-ekaterinburg/menyu---inostrannoe/konsulskie-voprosy/vizovye-voprosy/izovye-voprosy-5c175d02e6a1c
+
+---
+
 ## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
 
 URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  
