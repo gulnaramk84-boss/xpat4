@@ -44,13 +44,30 @@ const attrs = (t) => `data-ru="${escAttr(toHtml(t.ru))}" data-en="${escAttr(toHt
 const zhAttr = (s) => (s ? ` data-zh="${escAttr(s)}"` : '');
 const el = (tag, t, cls) => `<${tag}${cls ? ` class="${cls}"` : ''} ${attrs(t)}>${toHtml(t.ru)}</${tag}>`;
 
+// Рекламные слоты (_content/promo.json): в каждом визовом гайде 2 вставки.
+const promoCfg = fs.existsSync(path.join(root, '_content', 'promo.json')) ? JSON.parse(read(path.join(root, '_content', 'promo.json'))) : null;
+let blocks = art.blocks;
+if (promoCfg && (art.category === 'visa' || (promoCfg.extraSlugs || []).includes(slug)) && art.guide && art.kind !== 'page' && !blocks.some((b) => b.promo)) {
+  const sp = (promoCfg.sponsors || {})[slug] || (promoCfg.sponsors || {}).default;
+  const proj = ((promoCfg.bySlug || {})[slug] || promoCfg.default || {}).project;
+  blocks = blocks.slice();
+  // карточка в середине: перед h2 ближе всего к половине текста (после первого экрана)
+  if (!blocks.some((b) => b.project) && (sp || proj)) {
+    const h2s = blocks.map((b, i) => (b.h2 ? i : -1)).filter((i) => i > 2);
+    const at = h2s.length ? h2s.reduce((best, i) => (Math.abs(i - blocks.length / 2) < Math.abs(best - blocks.length / 2) ? i : best), h2s[0]) : blocks.length;
+    blocks.splice(at, 0, sp ? { promo: 'sponsor', sponsor: sp } : { project: proj });
+  }
+  blocks.push({ promo: 'contact' });
+}
 let hN = 0;
 const heads = [];
-const body = art.blocks.map((b) => {
+const body = blocks.map((b) => {
   if (b.h2) { hN++; heads.push({ id: 'h-' + hN, t: b.h2 }); return '    ' + el('h2', b.h2).replace('<h2 ', '<h2 id="h-' + hN + '" '); }
   if (b.p) return '    ' + el('p', b.p);
   if (b.note) return '    ' + el('div', b.note, 'note');
   // {project: "magnit"} — карточка «Полезный сервис» из XPAT4.PROJECTS в xpat4.js
+  if (b.promo === 'contact') return '    <aside class="xp-proj xp-ad"><a class="xp-card" href="/contact"><span class="xp-tag" data-ru="Реклама на xpat4.org" data-en="Advertising on xpat4.org" data-zh="在 xpat4.org 投放广告">Реклама на xpat4.org</span><span class="xp-title" data-ru="Здесь может быть ваше объявление" data-en="Your ad can be here" data-zh="您的广告可以放在这里">Здесь может быть ваше объявление</span><span class="xp-desc" data-ru="Читатели гайда — иностранцы, которые переезжают в Кыргызстан или уже живут здесь. Напишите нам, и мы расскажем об условиях." data-en="Readers of this guide are foreigners moving to Kyrgyzstan or already living here. Write to us and we will tell you the terms." data-zh="本指南的读者是正在迁往或已居住在吉尔吉斯斯坦的外国人。请联系我们了解合作条件。">Читатели гайда — иностранцы, которые переезжают в Кыргызстан или уже живут здесь. Напишите нам, и мы расскажем об условиях.</span><span class="xp-go" data-ru="Написать →" data-en="Contact us →" data-zh="联系我们 →">Написать →</span></a></aside>';
+  if (b.promo === 'sponsor') { const x = b.sponsor; return '    <aside class="xp-proj xp-ad"><a class="xp-card" href="' + escAttr(x.url) + '" target="_blank" rel="sponsored noopener"><span class="xp-tag" data-ru="Реклама" data-en="Advertisement" data-zh="广告">Реклама</span><span class="xp-title" ' + attrs(x.title) + '>' + toHtml(x.title.ru) + '</span><span class="xp-desc" ' + attrs(x.desc) + '>' + toHtml(x.desc.ru) + '</span><span class="xp-go" data-ru="Открыть →" data-en="Open →" data-zh="打开 →">Открыть →</span></a></aside>'; }
   if (b.project) return '    <aside class="xp-proj" data-xp-project="' + escAttr(b.project) + '"></aside>';
   if (b.table) {
     // {table: {head: [{ru,en,zh}], rows: [[{ru,en,zh}, ...]]}}; the first cell of a row is its header
