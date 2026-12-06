@@ -421,6 +421,48 @@
     "sources": 6
   },
   {
+    "slug": "entry-ban-kyrgyzstan-foreigners-2026",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Запрет на въезд в Кыргызстан: после просрочки, выдворения и что в проекте ГКНБ",
+    "title_en": "Entry ban in Kyrgyzstan: after an overstay, expulsion, and what the security service proposes",
+    "summary_ru": "Что уже действует (отказ в безвизовом въезде после просрочки, постановление № 602) и что только предлагают (запрет на 2, 5 и 10 лет). Как узнать, есть ли ограничение, и что делать.",
+    "summary_en": "What already applies (refusal of visa-free entry after an overstay, resolution No. 602) and what is only proposed (bans of 2, 5 and 10 years). How to find out whether you have a restriction and what to do.",
+    "guide": {
+      "num": 22,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я просрочил пребывание или меня выдворяли, и хочу знать, пустят ли меня обратно",
+        "en": "I overstayed or was expelled and want to know whether I will be let back in"
+      },
+      "who": {
+        "ru": "Тем, кто когда-то превысил срок в Кыргызстане, получил предписание или опасается отказа на границе.",
+        "en": "For people who once exceeded their stay in Kyrgyzstan, received an order to leave, or fear being refused at the border."
+      },
+      "short": [
+        {
+          "ru": "С сентября 2026 года тем, кто превысил срок, откажут во въезде по безвизовому режиму (постановление № 602). Въехать можно по визе или другому документу.",
+          "en": "Since September 2026, people who exceeded their stay are refused visa-free entry (resolution No. 602). You can still enter on a visa or another document."
+        },
+        {
+          "ru": "Срок считает система ЕИСУМ: концом прошлого периода считается дата последнего выезда.",
+          "en": "The EISUM system counts the stay: the end of the previous period is the date of your last exit."
+        },
+        {
+          "ru": "Запреты на 2, 5 и 10 лет и выдворение без суда пока только в проекте ГКНБ, не в законе.",
+          "en": "Bans of 2, 5 and 10 years and expulsion without a court are so far only in a draft by the security service, not in law."
+        },
+        {
+          "ru": "Официального онлайн-сервиса проверки запрета на въезд мы не нашли.",
+          "en": "We found no official online service for checking an entry ban."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
     "slug": "learn-russian-kyrgyz-online-magnit-academy",
     "date": "2026-12-01",
     "category": "life",
