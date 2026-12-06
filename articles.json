@@ -790,6 +790,48 @@
     "sources": 6
   },
   {
+    "slug": "pin-inn-foreigner-kyrgyzstan-2026",
+    "date": "2026-12-06",
+    "category": "business",
+    "title_ru": "ПИН и ИНН иностранцу в Кыргызстане: где получить и для чего нужны",
+    "title_en": "PIN and tax number for a foreigner in Kyrgyzstan: where to get it and what it is for",
+    "summary_ru": "Иностранцу для налоговой регистрации нужен ПИН, его выдают в ЦОН. Что просит налоговая служба, как войти в кабинет налогоплательщика и что меняется в 2026 году.",
+    "summary_en": "A foreigner needs a PIN to register with the tax service, and it is issued at a public service centre (ЦОН). What the tax service asks for, how to open the taxpayer cabinet and what is changing in 2026.",
+    "guide": {
+      "num": 30,
+      "group": "work",
+      "status": "in_force",
+      "situation": {
+        "ru": "Мне нужен ПИН или ИНН в Кыргызстане, я иностранец",
+        "en": "I need a PIN or tax number in Kyrgyzstan and I am a foreigner"
+      },
+      "who": {
+        "ru": "Тем, кто хочет открыть ИП или компанию, платить налоги или войти в кабинет налогоплательщика.",
+        "en": "For anyone who wants to open a sole proprietorship or a company, pay taxes or sign in to the taxpayer cabinet."
+      },
+      "short": [
+        {
+          "ru": "Для налоговой регистрации иностранцу нужен документ о присвоении ПИН. Его выдают в ЦОН.",
+          "en": "For tax registration a foreigner needs a document confirming the PIN. It is issued at a public service centre (ЦОН)."
+        },
+        {
+          "ru": "Кроме него налоговая просит паспорт с нотариальным переводом и регистрационную карточку с адресом временного пребывания.",
+          "en": "The tax service also asks for a passport with a notarised translation and a registration card showing the temporary stay address."
+        },
+        {
+          "ru": "После налоговой регистрации можно открыть кабинет налогоплательщика: на сайте нужно ввести ИНН и придумать пароль.",
+          "en": "After tax registration you can open the taxpayer cabinet: enter the tax number on the site and set a password."
+        },
+        {
+          "ru": "Студентам четырёх вузов ПИН выдают прямо в вузе. Проект выдачи ПИН на границе пока только проект.",
+          "en": "Students at four universities can get a PIN at the university. Issuing a PIN at the border is so far only a draft."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 6
+  },
+  {
     "slug": "learn-russian-kyrgyz-online-magnit-academy",
     "date": "2026-12-01",
     "category": "life",
