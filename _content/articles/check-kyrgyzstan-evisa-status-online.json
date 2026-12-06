@@ -132,28 +132,6 @@
         "ru": "Если заявку вернули, это не отказ, и деньги не теряются: придёт письмо с тем, что исправить или доплатить. После оплаты данные изменить нельзя: придётся подавать новую заявку. Ошибка в данных паспорта делает визу недействительной, и деньги тоже не вернут.",
         "en": "A returned application is not a refusal and the money is not lost: you get an email saying what to fix or pay. After payment the data cannot be changed and you must file a new application. A mistake against your passport data makes the visa invalid, and that fee is not refunded either."
       }
-    },
-    {
-      "h2": {
-        "ru": "Чего мы не нашли",
-        "en": "What we did not find"
-      }
-    },
-    {
-      "ul": [
-        {
-          "ru": "Список статусов заявки и их значения. Страницу статуса видит только тот, у кого есть настоящий номер.",
-          "en": "The list of application statuses and what each one means. Only someone with a real reference number can see that page."
-        },
-        {
-          "ru": "Проверку визы по номеру паспорта или по QR-коду на самом портале.",
-          "en": "A check by passport number or QR code on the portal itself."
-        },
-        {
-          "ru": "Срок хранения номера заявки в системе.",
-          "en": "How long a reference number stays valid in the system."
-        }
-      ]
     }
   ],
   "sources": [

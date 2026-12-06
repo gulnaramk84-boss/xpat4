@@ -354,12 +354,6 @@ Note: We know this list from a single publication (Economist.kg, 16 December 202
 
 The status is first given for 60 days. Then it is extended for a year and renewed yearly, up to 10 years in total. For the extension, within 60 days you must submit a medical certificate of no HIV, a medical examination certificate and a certificate of registration as a sole proprietor or legal entity in Kyrgyzstan. This is also according to Economist.kg.
 
-### What we did not find
-
-- The fee amount: none of the publications we read states it.
-- Any tax-service explanation of how foreign-sourced income is taxed for a status holder. That is a question for an accountant, not something to guess from an unsourced article.
-- Changes after July 2025: the pages we read show no later amendments.
-
 Sources:
 - Постановление Кабмина КР от 30.04.2025 № 241 (prg.kz, преамбула и пп. 1–8): https://prg.kz/m/amp/document/38934010
 - Economist.kg: как получить статус «Цифровой кочевник» — пошаговый гайд (16.12.2025): https://economist.kg/society/2025/12/16/kak-poluchit-status-tsifrovoi-kochievnik-v-kyrghyzstanie-poshaghovyi-ghaid/
@@ -403,12 +397,6 @@ On 12 November 2026 Economist.kg reported that the rules for registering and liq
 ### The bank account
 
 Since 1 November 2026 a legal provision on a fee for accrediting accounts of foreign companies is in force; the government has not set the amount (see the news (https://xpat4.org/news)). A draft resolution proposes 200 thousand som and was put to public discussion on 28 October. The publication does not say the fee would apply to an LLC registered in Kyrgyzstan with a foreign founder: it concerns accounts of foreign companies. Ask your bank.
-
-### What we did not find
-
-- The state fee for registration.
-- Rules for a foreigner registering as a sole proprietor, and any residence-permit requirements.
-- Whether a foreign founder needs a visa or a residence permit: the sources we read give no direct requirement.
 
 Sources:
 - Национальное агентство инвестиций: регистрация бизнеса (данные на июнь 2026): https://invest.gov.kg/ru/invest-compass/business/setup
@@ -638,14 +626,6 @@ To stay longer you need a visa, a residence permit or another document. If your 
 
 On 18 November 2026 the State Tourism Development Agency put a draft up for discussion: visa-free entry for 18 more countries and 60 days in every 120 instead of 30 of 60. It is only a draft and not in force. We follow it in the news (https://xpat4.org/news).
 
-### What we did not find
-
-- The registration-free period for Uzbekistan, Serbia, Turkey, Ukraine, Mongolia, the Gulf states and 32 countries from the general list.
-- Periods for CIS countries with their own agreements with Kyrgyzstan, such as Tajikistan, Azerbaijan and Moldova.
-- What a tour group from China must look like (how many people, whether a tour programme is needed): the 2026 reports give no conditions.
-- The texts of resolutions No. 855 and No. 190 in the Justice Ministry database: we read them as reported by the media. The country lists match across outlets.
-- Whether Moldova has visa-free entry. The Foreign Ministry portal says "no" for an ordinary passport, while a 2024 ministry page lists visa-free travel under a CIS agreement. The sources disagree, so Moldova is not in the table.
-
 Sources:
 - Economist.kg: кабмин обновил сроки безвизового пребывания иностранцев (31.12.2025): https://economist.kg/vlast/2025/12/31/kabmin-obnovil-sroki-biezvizovogho-priebyvaniia-inostrantsiev-v-kr/
 - Kaktus.media: изменён порядок безвизового пребывания для граждан 55 стран (31.12.2025): https://kaktus.media/doc/538103_v_kyrgyzstane_izmenen_poriadok_bezvizovogo_prebyvaniia_dlia_grajdan_55_stran.html
@@ -732,12 +712,6 @@ A returned application is not a refusal, and the visa fee is not lost. If someth
 Portal support phones: +996 703 428 865 and +996 999 312 002.
 
 Note: If your stay has already run out, an exit visa (type L) for up to 10 days is issued so you can leave. See the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026).
-
-### What we did not find
-
-- A list of entry points newer than July 2024.
-- Whether an e-visa can be extended inside the country. The portal says nothing about it.
-- Whether you must show the visa on paper. The ministry says it can be printed, but not that this is required.
 
 Sources:
 - Портал электронной визы МИД КР: о системе: https://www.evisa.e-gov.kg/index.php?lng=ru
@@ -828,12 +802,6 @@ If you stay in a hotel, the hotel usually handles registration. If you rent a fl
 
 A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
 
-### What we did not find
-
-- Whether a visa is issued on arrival at Manas airport. The portal does not say.
-- The price of a study or work visa when applying from abroad.
-- Whether the 5-working-day registration rule on the portal reflects the registration procedure of 23 September 2026. If unsure, register in your first days.
-
 Sources:
 - Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна India): https://www.evisa.e-gov.kg/get_information.php?lng=en
 - Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
@@ -919,12 +887,6 @@ If you stay in a hotel, the hotel usually handles registration. If you rent a fl
 
 A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
 
-### What we did not find
-
-- Whether a visa is issued on arrival at Manas airport. The portal does not say.
-- The price of a study or work visa when applying from abroad.
-- Whether the 5-working-day registration rule on the portal reflects the registration procedure of 23 September 2026. If unsure, register in your first days.
-
 Sources:
 - Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Pakistan): https://www.evisa.e-gov.kg/get_information.php?lng=en
 - Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
@@ -1008,12 +970,6 @@ If you stay in a hotel, the hotel usually handles registration. If you rent a fl
 
 A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
 
-### What we did not find
-
-- Whether a visa is issued on arrival at Manas airport. The portal does not say.
-- The price of a study or work visa when applying from abroad.
-- Whether the 5-working-day registration rule on the portal reflects the registration procedure of 23 September 2026. If unsure, register in your first days.
-
 Sources:
 - Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Bangladesh): https://www.evisa.e-gov.kg/get_information.php?lng=en
 - Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
@@ -1094,13 +1050,6 @@ If you stay in a hotel, the hotel usually handles registration. If you rent a fl
 ### If you need to stay longer
 
 A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
-
-### What we did not find
-
-- What the "facilitated visa regime" means in practice. The portal does not explain it.
-- Whether a visa is issued on arrival at Manas airport. The portal does not say.
-- The price of a study or work visa when applying from abroad.
-- Whether the 5-working-day registration rule on the portal reflects the registration procedure of 23 September 2026. If unsure, register in your first days.
 
 Sources:
 - Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Philippines): https://www.evisa.e-gov.kg/get_information.php?lng=en
@@ -1191,12 +1140,6 @@ A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has ex
 
 If you are moving or starting a business, read our guide to moving from China (https://xpat4.org/relocate-kyrgyzstan-from-china) and the guide for Chinese investors (https://xpat4.org/kyrgyzstan-chinese-investors).
 
-### What we did not find
-
-- Whether a visa is issued on arrival at Manas airport. The portal does not say.
-- The price of a study or work visa when applying from abroad.
-- Whether the 5-working-day registration rule on the portal reflects the registration procedure of 23 September 2026. If unsure, register in your first days.
-
 Sources:
 - Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна China): https://www.evisa.e-gov.kg/get_information.php?lng=en
 - Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
@@ -1257,11 +1200,6 @@ Visas for Uzbek citizens on evisa.e-gov.kg cost much less than for other countri
 
 A tourist visa cannot be issued while you are in Kyrgyzstan. Which visa to choose and how to apply: see the e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
 
-### What we did not find
-
-- The registration-free period for Uzbek citizens specifically.
-- The text of resolution No. 855 in the Justice Ministry database: we read it as reported by the media, whose lists of countries match.
-
 Sources:
 - Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Uzbekistan): https://www.evisa.e-gov.kg/get_information.php?lng=en
 - Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
@@ -1318,12 +1256,6 @@ If you need to be sure a visa is genuine and you have no reference number, the s
 Review takes 5 working days from the moment all documents are in; when applying you can choose review within 2 working days. When the visa is issued the portal gives a link to print it. Terms, prices and entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
 
 A returned application is not a refusal and the money is not lost: you get an email saying what to fix or pay. After payment the data cannot be changed and you must file a new application. A mistake against your passport data makes the visa invalid, and that fee is not refunded either.
-
-### What we did not find
-
-- The list of application statuses and what each one means. Only someone with a real reference number can see that page.
-- A check by passport number or QR code on the portal itself.
-- How long a reference number stays valid in the system.
 
 Sources:
 - Портал электронной визы МИД КР: проверить статус (check_status.php): https://www.evisa.e-gov.kg/check_status.php?lng=ru
@@ -1396,15 +1328,6 @@ Family. The portal says family members of a foreigner living in Kyrgyzstan on an
 
 Check the university's licence and accreditation. The Department for the Development of Education Quality is responsible for that. Medical schools must pass state accreditation: the cabinet set the procedure in April 2026 and in late November gave students of those that failed 30 days to transfer. If a school tells you it will pass soon, that is its word, not a document.
 
-### What we did not find
-
-- The price of the S visa on the portal for applications from abroad.
-- The full text of resolution No. 663 and the procedure by which an applicant gets the center's invitation. We read the 24.kg and Economist.kg reports.
-- The official register of accredited agents.
-- A single validity for the student visa: the portal says up to 90 days, the university says a year.
-- Conditions at universities other than medical ones: we read in detail only the KSMA page.
-- Whether educate.gov.kg is live and whether it is mandatory for all universities, not only medical ones.
-
 Sources:
 - Портал электронной визы: информация о категориях и типах виз (визы S и FF): https://www.evisa.e-gov.kg/get_information.php?lng=en
 - 24.kg: Kyrgyzstan to register intermediaries recruiting foreign students (06.10.2026): https://24.kg/en/article/kyrgyzstan-to-register-intermediaries-recruiting-foreign-students
@@ -1475,14 +1398,6 @@ On a work permit. Sputnik.kg writes that exempting a foreign IP from the hiring 
 5. Apply at the tax office or in the taxpayer cabinet and choose a regime.
 6. Open an account and agree with the bank on how it accepts payments (see bank account (https://xpat4.org/en/open-bank-account-kyrgyzstan-step-by-step)).
 7. Pay tax and contributions on time. For a small IP on the single tax, Sputnik.kg gives 20 April, 20 July, 20 October and 20 January for tax and the quarterly report, and the 20th of the next month for contributions.
-
-### What we did not find
-
-- The text of the rule on a one-year document for a foreign IP. There is one source and no second.
-- The state fee for a foreigner's IP registration. It is not in the publications we opened.
-- Whether a non-EAEU citizen needs a separate single permit when working only for themself as an IP. The sources do not say directly.
-- Whether a foreigner on visa-free entry without a residence permit can register an IP on the single tax.
-- The single tax rates under article 423. The rates table is missing from the text we read.
 
 Sources:
 - Economist.kg: как подать заявление на регистрацию ИП (обновлено 27.08.2026): https://economist.kg/pravo-znat/2024/02/09/kak-podat-zaiavlieniie-na-rieghistratsiiu-ip-v-kyrghyzstanie-podrobnyi-ghaid/
