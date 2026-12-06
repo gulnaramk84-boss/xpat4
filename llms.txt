@@ -67,10 +67,10 @@
 
 <!-- lang-sections -->
 ## English version (same content, own URLs)
-- [Banking in Kyrgyzstan for Foreigners 2026: How to Open an Account](https://xpat4.org/en/banking-kyrgyzstan-foreigners): Which banks in Kyrgyzstan accept foreigners? Documents needed, best banks for expats, cards and online banking options.
 - [Best Coworking Spaces in Bishkek: Prices, Locations and Reviews](https://xpat4.org/en/bishkek-coworking-spaces): Complete guide to coworking spaces in Bishkek for digital nomads and remote workers. Prices, internet speed and amenities.
 - [Bishkek Expat Guide: Everything You Need to Know Before Moving](https://xpat4.org/en/bishkek-expat-guide): Complete guide to living in Bishkek: neighborhoods, safety, weather, language and expat community.
 - [Bishkek vs Osh for Expats: Which City to Choose?](https://xpat4.org/en/bishkek-vs-osh-expats): Comparing Bishkek and Osh for expats: cost of living, infrastructure, international community and quality of life.
+- [Business, banking and taxes for foreigners in Kyrgyzstan](https://xpat4.org/en/business): Company registration, housing, banking and daily life in Bishkek for expats.
 - [Bishkek cost of living calculator](https://xpat4.org/en/calculator): Compare your monthly expenses in Bishkek, Kyrgyzstan vs your home city. Free interactive calculator for expats.
 - [Key dates for foreigners in Kyrgyzstan: calendar](https://xpat4.org/en/calendar): Deadlines that affect visas, registration, work and taxes. Every date has a source. Drafts that have not been adopted are listed separately.
 - [Specialists for foreigners in Bishkek](https://xpat4.org/en/catalog): Find immigration lawyers, visa consultants and relocation agents in Kyrgyzstan.
