@@ -1366,6 +1366,8 @@ The rules are changing from autumn 2026. Cabinet resolution No. 663 of 5 October
 
 In practice: if an agent offers to handle your admission, ask whether the agent is in the center's register. The resolution says the center keeps it. We did not open the register and do not know where it is published.
 
+For medical applicants there is also a unified admission platform. In its advisory of 29 April 2026 the Indian embassy in Bishkek relays a Ministry of Health press conference: a portal, educate.gov.kg, with a list of universities, programmes, fees and a personal account for the applicant that shows every stage of admission. There are two payments: for document processing and for tuition. Tuition is said not to rise, with a minimum of US$3,000 and US$3,500 at KSMA. An insurance policy can also be arranged through the platform. We could not open educate.gov.kg, so this is the embassy relaying officials, not our own check.
+
 ### The application on the portal
 
 You apply at evisa.e-gov.kg (https://www.evisa.e-gov.kg/step_1.php?lng=en), in English. The general rules are the same as for any e-visa: review time, a fee that is not refunded, mistakes in the form. They are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan), and how to follow your application is in a separate guide (https://xpat4.org/check-kyrgyzstan-evisa-status-online).
@@ -1401,6 +1403,7 @@ Check the university's licence and accreditation. The Department for the Develop
 - The official register of accredited agents.
 - A single validity for the student visa: the portal says up to 90 days, the university says a year.
 - Conditions at universities other than medical ones: we read in detail only the KSMA page.
+- Whether educate.gov.kg is live and whether it is mandatory for all universities, not only medical ones.
 
 Sources:
 - Портал электронной визы: информация о категориях и типах виз (визы S и FF): https://www.evisa.e-gov.kg/get_information.php?lng=en
@@ -1408,6 +1411,7 @@ Sources:
 - Economist.kg: Foreign students can now obtain PIN directly at universities (08.11.2026): https://economist.kg/en/foreign-students-can-obtain-pin-directly-at-universities/
 - 24.kg: Иностранным студентам неаккредитованных медвузов дали 30 дней на перевод (27.11.2026): https://24.kg/article/inostrannym-studentam-neakkreditovannyh-medvuzov-dali-30-dnej-na-perevod
 - КГМА им. И. К. Ахунбаева: виза и регистрация иностранных студентов: https://www.kgma.kg/en/student/inostrannym-studentam/viza-i-registratsiya-inostrannykh-studentov
+- Посольство Индии в Бишкеке: памятка для индийских студентов-медиков (29.04.2026): https://indembbishkek.gov.in/docs/1777460393ADVISORY-29.04.2026.pdf
 
 ---
 

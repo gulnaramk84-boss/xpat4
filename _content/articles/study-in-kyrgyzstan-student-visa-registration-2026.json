@@ -86,6 +86,12 @@
       }
     },
     {
+      "p": {
+        "ru": "Для абитуриентов-медиков есть ещё единая платформа приёма. Посольство Индии в Бишкеке в памятке от 29 апреля 2026 года пересказывает пресс-конференцию Минздрава: портал educate.gov.kg со списком вузов, программами, ценами и личным кабинетом абитуриента, где виден каждый этап приёма. Платежа два: за обработку документов и за обучение. Заявлено, что цены на обучение не вырастут, минимум 3000 $, в КГМА 3500 $. Страховой полис тоже можно оформить через платформу. Сайт educate.gov.kg мы открыть не смогли, так что это слова посольства со слов чиновников, не наша проверка.",
+        "en": "For medical applicants there is also a unified admission platform. In its advisory of 29 April 2026 the Indian embassy in Bishkek relays a Ministry of Health press conference: a portal, educate.gov.kg, with a list of universities, programmes, fees and a personal account for the applicant that shows every stage of admission. There are two payments: for document processing and for tuition. Tuition is said not to rise, with a minimum of US$3,000 and US$3,500 at KSMA. An insurance policy can also be arranged through the platform. We could not open educate.gov.kg, so this is the embassy relaying officials, not our own check."
+      }
+    },
+    {
       "h2": {
         "ru": "Заявка на портале",
         "en": "The application on the portal"
@@ -196,6 +202,10 @@
         {
           "ru": "Условия для вузов, кроме медицинских: мы подробно читали страницу только КГМА.",
           "en": "Conditions at universities other than medical ones: we read in detail only the KSMA page."
+        },
+        {
+          "ru": "Работает ли educate.gov.kg и обязателен ли он для всех вузов, а не только для медицинских.",
+          "en": "Whether educate.gov.kg is live and whether it is mandatory for all universities, not only medical ones."
         }
       ]
     }
@@ -221,6 +231,11 @@
       "title": "КГМА им. И. К. Ахунбаева: виза и регистрация иностранных студентов",
       "url": "https://www.kgma.kg/en/student/inostrannym-studentam/viza-i-registratsiya-inostrannykh-studentov",
       "note": "описание порядка одного вуза"
+    },
+    {
+      "title": "Посольство Индии в Бишкеке: памятка для индийских студентов-медиков (29.04.2026)",
+      "url": "https://indembbishkek.gov.in/docs/1777460393ADVISORY-29.04.2026.pdf",
+      "note": "пересказ пресс-конференции Минздрава КР от 24.04.2026"
     }
   ],
   "changes": [
