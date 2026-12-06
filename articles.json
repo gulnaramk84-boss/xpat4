@@ -421,6 +421,291 @@
     "sources": 4
   },
   {
+    "slug": "kyrgyzstan-visa-for-sri-lankan-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Шри-Ланки: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Sri Lankan citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Шри-Ланки нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Sri Lanka need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "斯里兰卡公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "斯里兰卡公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 24,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Шри-Ланки, я еду в Кыргызстан",
+        "en": "I hold a passport of Sri Lanka and I am going to Kyrgyzstan",
+        "zh": "我持斯里兰卡护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Шри-Ланки: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Sri Lanka: tourists, business visitors, people in transit and remote workers.",
+        "zh": "斯里兰卡公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, с обычным паспортом Шри-Ланки нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Sri Lankan passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持斯里兰卡普通护照需要签证。没有免签，也没有简化签证制度。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        },
+        {
+          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
+          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
+          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-nepali-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Непала: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Nepali citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Непала нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Nepal need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "尼泊尔公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "尼泊尔公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 25,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Непала, я еду в Кыргызстан",
+        "en": "I hold a passport of Nepal and I am going to Kyrgyzstan",
+        "zh": "我持尼泊尔护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Непала: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Nepal: tourists, business visitors, people in transit and remote workers.",
+        "zh": "尼泊尔公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, с обычным паспортом Непала нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Nepali passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持尼泊尔普通护照需要签证。没有免签，也没有简化签证制度。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        },
+        {
+          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
+          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
+          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-indonesian-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Индонезии: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Indonesian citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Индонезии нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Indonesia need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "印度尼西亚公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "印度尼西亚公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 26,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Индонезии, я еду в Кыргызстан",
+        "en": "I hold a passport of Indonesia and I am going to Kyrgyzstan",
+        "zh": "我持印度尼西亚护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Индонезии: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Indonesia: tourists, business visitors, people in transit and remote workers.",
+        "zh": "印度尼西亚公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, гражданам Индонезии нужна виза. Портал называет режим «упрощённым визовым», но безвиза нет.",
+          "en": "Yes, citizens of Indonesia need a visa. The portal calls the regime \"facilitated\", but there is no visa-free entry.",
+          "zh": "需要，印度尼西亚公民需要签证。网站称其为“简化签证制度”，但没有免签。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-iranian-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Ирана: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Iranian citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Ирана нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Iran need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "伊朗公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "伊朗公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 27,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Ирана, я еду в Кыргызстан",
+        "en": "I hold a passport of Iran and I am going to Kyrgyzstan",
+        "zh": "我持伊朗护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Ирана: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Iran: tourists, business visitors, people in transit and remote workers.",
+        "zh": "伊朗公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, гражданам Ирана нужна виза. Портал называет режим «упрощённым визовым», но безвиза нет.",
+          "en": "Yes, citizens of Iran need a visa. The portal calls the regime \"facilitated\", but there is no visa-free entry.",
+          "zh": "需要，伊朗公民需要签证。网站称其为“简化签证制度”，但没有免签。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-egyptian-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Египта: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Egyptian citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Египта нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Egypt need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "埃及公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "埃及公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 28,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Египта, я еду в Кыргызстан",
+        "en": "I hold a passport of Egypt and I am going to Kyrgyzstan",
+        "zh": "我持埃及护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Египта: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Egypt: tourists, business visitors, people in transit and remote workers.",
+        "zh": "埃及公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, с обычным паспортом Египта нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Egyptian passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持埃及普通护照需要签证。没有免签，也没有简化签证制度。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        },
+        {
+          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
+          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
+          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-nigerian-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Нигерии: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Nigerian citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Нигерии нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Nigeria need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "尼日利亚公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "尼日利亚公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 29,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Нигерии, я еду в Кыргызстан",
+        "en": "I hold a passport of Nigeria and I am going to Kyrgyzstan",
+        "zh": "我持尼日利亚护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Нигерии: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Nigeria: tourists, business visitors, people in transit and remote workers.",
+        "zh": "尼日利亚公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, с обычным паспортом Нигерии нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Nigerian passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持尼日利亚普通护照需要签证。没有免签，也没有简化签证制度。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
     "slug": "kyrgyzstan-visa-for-uae-gulf-residents-2026",
     "date": "2026-12-06",
     "category": "visa",

@@ -1542,6 +1542,485 @@ Sources:
 
 ---
 
+## Kyrgyzstan visa for Sri Lankan citizens: price, length, how to apply
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-sri-lankan-citizens  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-sri-lankan-citizens  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+Citizens of Sri Lanka need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.
+
+Situation: I hold a passport of Sri Lanka and I am going to Kyrgyzstan
+Who it is for: Citizens of Sri Lanka: tourists, business visitors, people in transit and remote workers.
+
+Short answer:
+- Yes, with an ordinary Sri Lankan passport you need a visa. There is no visa-free entry and no facilitated visa regime.
+- Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.
+- Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.
+- If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.
+
+### Do you need a visa
+
+Yes. The Kyrgyz Foreign Ministry portal, under "Do I need visa?", says that for Sri Lankan citizens with an ordinary passport there is no visa-free regime and no facilitated visa regime. You need a visa before you travel.
+
+Note: If you only change planes and stay in the airport transit area, you do not need a visa.
+
+### How much the visa costs
+
+The prices below are what evisa.e-gov.kg showed on 6 December 2026 for passport country "Sri Lanka". The fee is charged in soms; the dollar figure is a guide.
+
+| Visa | Length and entries | Fee |
+|---|---|---|
+| Tourist (TS) | 1 month, single entry | 4,503.68 som (US$51.50) |
+| Tourist (TS) | 1 month, multiple entry | 5,404.41 som (US$61.80) |
+| Business (B) | 1 / 2 / 3 months, multiple entry | US$61.80 / 77.25 / 92.70 |
+| Digital Nomad (DN) | 1 to 12 months, multiple entry | from US$61.80 for 1 month to US$231.75 for 12 months |
+| Transit (TR) | 3 days, single entry | 2,251.84 som (US$25.75) |
+| Fast review | 1-month tourist visa reviewed within 2 working days | 13,511.03 som (US$154.50) |
+
+These amounts are the state fee on the official portal. Agencies charge more because they add their own service fee. You can apply yourself, without an agent.
+
+### Which visa to choose
+
+- Tourist (TS): a trip of up to 30 days. It cannot be issued while you are in Kyrgyzstan.
+- Business (B): up to 90 days for negotiations, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work.
+- Transit (TR): up to 3 days to travel through Kyrgyzstan to another country.
+- Digital Nomad (DN): for people working in IT and software development, up to 1 year (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)).
+- Study (S): the portal says a study visa of up to 1 year is issued inside Kyrgyzstan to people studying at an institution registered here. The portal shows no price for a study visa when applying from abroad: ask your university how to enter for study.
+- Work: to work you need a work permit, not a tourist or business visa. See the work guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+### If you live in the UAE or another Gulf country
+
+The portal says there is a simplified procedure and the opportunity to obtain a tourist visa for up to 1 month if you hold a resident card (residence permit) of one of these countries: UAE, Kuwait, Qatar, Brunei, Oman, Bahrain, Saudi Arabia.
+
+The portal does not explain what exactly is simplified, or whether this visa is issued on arrival. The safer route is to get the e-visa before you fly.
+
+### How to apply
+
+1. Open evisa.e-gov.kg → Apply for a visa. Choose passport country "Sri Lanka", passport type Ordinary, the visa type and the service level.
+2. Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 blank pages.
+3. Confirm the application with the code from the email within 72 hours.
+4. Check everything and pay by card. The card does not have to be in your name, but it must work for international payments.
+5. Print the approved visa from the portal link. It has a QR code.
+
+Step-by-step details, what to do if the application is sent back, and the entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+
+Note: Buy tickets after the visa is approved. A mistake in the form leads to refusal, and the fee is not refunded.
+
+### After arrival: registration
+
+On its Important information page the portal says foreigners, except citizens of countries on a special list, must register at their place of stay within 5 working days of entry. The portal does not show the list itself. Sri Lanka is not in our table of registration-free periods (https://xpat4.org/visa-free-and-registration-days-by-country-2026), so count on 5 working days.
+
+If you stay in a hotel, the hotel usually handles registration. If you rent a flat, read our guide to registering after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### If you need to stay longer
+
+A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Sri Lanka): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
+
+---
+
+## Kyrgyzstan visa for Nepali citizens: price, length, how to apply
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-nepali-citizens  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-nepali-citizens  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+Citizens of Nepal need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.
+
+Situation: I hold a passport of Nepal and I am going to Kyrgyzstan
+Who it is for: Citizens of Nepal: tourists, business visitors, people in transit and remote workers.
+
+Short answer:
+- Yes, with an ordinary Nepali passport you need a visa. There is no visa-free entry and no facilitated visa regime.
+- Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.
+- Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.
+- If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.
+
+### Do you need a visa
+
+Yes. The Kyrgyz Foreign Ministry portal, under "Do I need visa?", says that for Nepali citizens with an ordinary passport there is no visa-free regime and no facilitated visa regime. You need a visa before you travel.
+
+Note: If you only change planes and stay in the airport transit area, you do not need a visa.
+
+### How much the visa costs
+
+The prices below are what evisa.e-gov.kg showed on 6 December 2026 for passport country "Nepal". The fee is charged in soms; the dollar figure is a guide.
+
+| Visa | Length and entries | Fee |
+|---|---|---|
+| Tourist (TS) | 1 month, single entry | 4,503.68 som (US$51.50) |
+| Tourist (TS) | 1 month, multiple entry | 5,404.41 som (US$61.80) |
+| Business (B) | 1 / 2 / 3 months, multiple entry | US$61.80 / 77.25 / 92.70 |
+| Digital Nomad (DN) | 1 to 12 months, multiple entry | from US$61.80 for 1 month to US$231.75 for 12 months |
+| Transit (TR) | 3 days, single entry | 2,251.84 som (US$25.75) |
+| Fast review | 1-month tourist visa reviewed within 2 working days | 13,511.03 som (US$154.50) |
+
+These amounts are the state fee on the official portal. Agencies charge more because they add their own service fee. You can apply yourself, without an agent.
+
+### Which visa to choose
+
+- Tourist (TS): a trip of up to 30 days. It cannot be issued while you are in Kyrgyzstan.
+- Business (B): up to 90 days for negotiations, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work.
+- Transit (TR): up to 3 days to travel through Kyrgyzstan to another country.
+- Digital Nomad (DN): for people working in IT and software development, up to 1 year (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)).
+- Study (S): the portal says a study visa of up to 1 year is issued inside Kyrgyzstan to people studying at an institution registered here. The portal shows no price for a study visa when applying from abroad: ask your university how to enter for study.
+- Work: to work you need a work permit, not a tourist or business visa. See the work guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+### If you live in the UAE or another Gulf country
+
+The portal says there is a simplified procedure and the opportunity to obtain a tourist visa for up to 1 month if you hold a resident card (residence permit) of one of these countries: UAE, Kuwait, Qatar, Brunei, Oman, Bahrain, Saudi Arabia.
+
+The portal does not explain what exactly is simplified, or whether this visa is issued on arrival. The safer route is to get the e-visa before you fly.
+
+### How to apply
+
+1. Open evisa.e-gov.kg → Apply for a visa. Choose passport country "Nepal", passport type Ordinary, the visa type and the service level.
+2. Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 blank pages.
+3. Confirm the application with the code from the email within 72 hours.
+4. Check everything and pay by card. The card does not have to be in your name, but it must work for international payments.
+5. Print the approved visa from the portal link. It has a QR code.
+
+Step-by-step details, what to do if the application is sent back, and the entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+
+Note: Buy tickets after the visa is approved. A mistake in the form leads to refusal, and the fee is not refunded.
+
+### After arrival: registration
+
+On its Important information page the portal says foreigners, except citizens of countries on a special list, must register at their place of stay within 5 working days of entry. The portal does not show the list itself. Nepal is not in our table of registration-free periods (https://xpat4.org/visa-free-and-registration-days-by-country-2026), so count on 5 working days.
+
+If you stay in a hotel, the hotel usually handles registration. If you rent a flat, read our guide to registering after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### If you need to stay longer
+
+A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Nepal): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
+
+---
+
+## Kyrgyzstan visa for Indonesian citizens: price, length, how to apply
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-indonesian-citizens  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-indonesian-citizens  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+Citizens of Indonesia need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.
+
+Situation: I hold a passport of Indonesia and I am going to Kyrgyzstan
+Who it is for: Citizens of Indonesia: tourists, business visitors, people in transit and remote workers.
+
+Short answer:
+- Yes, citizens of Indonesia need a visa. The portal calls the regime "facilitated", but there is no visa-free entry.
+- Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.
+- Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.
+
+### Do you need a visa
+
+Yes. The Kyrgyz Foreign Ministry portal, under "Do I need visa?", says that for citizens of Indonesia there is no visa-free regime, but a facilitated visa regime applies (for ordinary, service and diplomatic passports). The portal does not explain what exactly is facilitated. The reliable route is to get an e-visa before you travel.
+
+Note: If you only change planes and stay in the airport transit area, you do not need a visa.
+
+### How much the visa costs
+
+The prices below are what evisa.e-gov.kg showed on 6 December 2026 for passport country "Indonesia". The fee is charged in soms; the dollar figure is a guide.
+
+| Visa | Length and entries | Fee |
+|---|---|---|
+| Tourist (TS) | 1 month, single entry | 4,503.68 som (US$51.50) |
+| Tourist (TS) | 1 month, multiple entry | 5,404.41 som (US$61.80) |
+| Business (B) | 1 / 2 / 3 months, multiple entry | US$61.80 / 77.25 / 92.70 |
+| Digital Nomad (DN) | 1 to 12 months, multiple entry | from US$61.80 for 1 month to US$231.75 for 12 months |
+| Transit (TR) | 3 days, single entry | 2,251.84 som (US$25.75) |
+| Fast review | 1-month tourist visa reviewed within 2 working days | 13,511.03 som (US$154.50) |
+
+These amounts are the state fee on the official portal. Agencies charge more because they add their own service fee. You can apply yourself, without an agent.
+
+### Which visa to choose
+
+- Tourist (TS): a trip of up to 30 days. It cannot be issued while you are in Kyrgyzstan.
+- Business (B): up to 90 days for negotiations, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work.
+- Transit (TR): up to 3 days to travel through Kyrgyzstan to another country.
+- Digital Nomad (DN): for people working in IT and software development, up to 1 year (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)).
+- Study (S): the portal says a study visa of up to 1 year is issued inside Kyrgyzstan to people studying at an institution registered here. The portal shows no price for a study visa when applying from abroad: ask your university how to enter for study.
+- Work: to work you need a work permit, not a tourist or business visa. See the work guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+### How to apply
+
+1. Open evisa.e-gov.kg → Apply for a visa. Choose passport country "Indonesia", passport type Ordinary, the visa type and the service level.
+2. Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 blank pages.
+3. Confirm the application with the code from the email within 72 hours.
+4. Check everything and pay by card. The card does not have to be in your name, but it must work for international payments.
+5. Print the approved visa from the portal link. It has a QR code.
+
+Step-by-step details, what to do if the application is sent back, and the entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+
+Note: Buy tickets after the visa is approved. A mistake in the form leads to refusal, and the fee is not refunded.
+
+### After arrival: registration
+
+On its Important information page the portal says foreigners, except citizens of countries on a special list, must register at their place of stay within 5 working days of entry. The portal does not show the list itself. Indonesia is not in our table of registration-free periods (https://xpat4.org/visa-free-and-registration-days-by-country-2026), so count on 5 working days.
+
+If you stay in a hotel, the hotel usually handles registration. If you rent a flat, read our guide to registering after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### If you need to stay longer
+
+A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Indonesia): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
+
+---
+
+## Kyrgyzstan visa for Iranian citizens: price, length, how to apply
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-iranian-citizens  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-iranian-citizens  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+Citizens of Iran need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.
+
+Situation: I hold a passport of Iran and I am going to Kyrgyzstan
+Who it is for: Citizens of Iran: tourists, business visitors, people in transit and remote workers.
+
+Short answer:
+- Yes, citizens of Iran need a visa. The portal calls the regime "facilitated", but there is no visa-free entry.
+- Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.
+- Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.
+
+### Do you need a visa
+
+Yes. The Kyrgyz Foreign Ministry portal, under "Do I need visa?", says that for citizens of Iran there is no visa-free regime, but a facilitated visa regime applies (for ordinary, service and diplomatic passports). The portal does not explain what exactly is facilitated. The reliable route is to get an e-visa before you travel.
+
+Holders of Iranian service and diplomatic passports do not need a visa: they have visa-free entry for up to 30 days.
+
+Note: If you only change planes and stay in the airport transit area, you do not need a visa.
+
+### How much the visa costs
+
+The prices below are what evisa.e-gov.kg showed on 6 December 2026 for passport country "Iran". The fee is charged in soms; the dollar figure is a guide.
+
+| Visa | Length and entries | Fee |
+|---|---|---|
+| Tourist (TS) | 1 month, single entry | 4,503.68 som (US$51.50) |
+| Tourist (TS) | 1 month, multiple entry | 5,404.41 som (US$61.80) |
+| Business (B) | 1 / 2 / 3 months, multiple entry | US$61.80 / 77.25 / 92.70 |
+| Digital Nomad (DN) | 1 to 12 months, multiple entry | from US$61.80 for 1 month to US$231.75 for 12 months |
+| Transit (TR) | 3 days, single entry | 2,251.84 som (US$25.75) |
+| Fast review | 1-month tourist visa reviewed within 2 working days | 13,511.03 som (US$154.50) |
+
+These amounts are the state fee on the official portal. Agencies charge more because they add their own service fee. You can apply yourself, without an agent.
+
+### Which visa to choose
+
+- Tourist (TS): a trip of up to 30 days. It cannot be issued while you are in Kyrgyzstan.
+- Business (B): up to 90 days for negotiations, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work.
+- Transit (TR): up to 3 days to travel through Kyrgyzstan to another country.
+- Digital Nomad (DN): for people working in IT and software development, up to 1 year (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)).
+- Study (S): the portal says a study visa of up to 1 year is issued inside Kyrgyzstan to people studying at an institution registered here. The portal shows no price for a study visa when applying from abroad: ask your university how to enter for study.
+- Work: to work you need a work permit, not a tourist or business visa. See the work guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+### How to apply
+
+1. Open evisa.e-gov.kg → Apply for a visa. Choose passport country "Iran", passport type Ordinary, the visa type and the service level.
+2. Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 blank pages.
+3. Confirm the application with the code from the email within 72 hours.
+4. Check everything and pay by card. The card does not have to be in your name, but it must work for international payments.
+5. Print the approved visa from the portal link. It has a QR code.
+
+Step-by-step details, what to do if the application is sent back, and the entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+
+Note: Buy tickets after the visa is approved. A mistake in the form leads to refusal, and the fee is not refunded.
+
+### After arrival: registration
+
+On its Important information page the portal says foreigners, except citizens of countries on a special list, must register at their place of stay within 5 working days of entry. The portal does not show the list itself. Iran is not in our table of registration-free periods (https://xpat4.org/visa-free-and-registration-days-by-country-2026), so count on 5 working days.
+
+If you stay in a hotel, the hotel usually handles registration. If you rent a flat, read our guide to registering after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### If you need to stay longer
+
+A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Iran): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
+
+---
+
+## Kyrgyzstan visa for Egyptian citizens: price, length, how to apply
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-egyptian-citizens  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-egyptian-citizens  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+Citizens of Egypt need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.
+
+Situation: I hold a passport of Egypt and I am going to Kyrgyzstan
+Who it is for: Citizens of Egypt: tourists, business visitors, people in transit and remote workers.
+
+Short answer:
+- Yes, with an ordinary Egyptian passport you need a visa. There is no visa-free entry and no facilitated visa regime.
+- Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.
+- Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.
+- If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.
+
+### Do you need a visa
+
+Yes. The Kyrgyz Foreign Ministry portal, under "Do I need visa?", says that for Egyptian citizens with an ordinary passport there is no visa-free regime and no facilitated visa regime. You need a visa before you travel.
+
+Note: If you only change planes and stay in the airport transit area, you do not need a visa.
+
+### How much the visa costs
+
+The prices below are what evisa.e-gov.kg showed on 6 December 2026 for passport country "Egypt". The fee is charged in soms; the dollar figure is a guide.
+
+| Visa | Length and entries | Fee |
+|---|---|---|
+| Tourist (TS) | 1 month, single entry | 4,503.68 som (US$51.50) |
+| Tourist (TS) | 1 month, multiple entry | 5,404.41 som (US$61.80) |
+| Business (B) | 1 / 2 / 3 months, multiple entry | US$61.80 / 77.25 / 92.70 |
+| Digital Nomad (DN) | 1 to 12 months, multiple entry | from US$61.80 for 1 month to US$231.75 for 12 months |
+| Transit (TR) | 3 days, single entry | 2,251.84 som (US$25.75) |
+| Fast review | 1-month tourist visa reviewed within 2 working days | 13,511.03 som (US$154.50) |
+
+These amounts are the state fee on the official portal. Agencies charge more because they add their own service fee. You can apply yourself, without an agent.
+
+### Which visa to choose
+
+- Tourist (TS): a trip of up to 30 days. It cannot be issued while you are in Kyrgyzstan.
+- Business (B): up to 90 days for negotiations, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work.
+- Transit (TR): up to 3 days to travel through Kyrgyzstan to another country.
+- Digital Nomad (DN): for people working in IT and software development, up to 1 year (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)).
+- Study (S): the portal says a study visa of up to 1 year is issued inside Kyrgyzstan to people studying at an institution registered here. The portal shows no price for a study visa when applying from abroad: ask your university how to enter for study.
+- Work: to work you need a work permit, not a tourist or business visa. See the work guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+### If you live in the UAE or another Gulf country
+
+The portal says there is a simplified procedure and the opportunity to obtain a tourist visa for up to 1 month if you hold a resident card (residence permit) of one of these countries: UAE, Kuwait, Qatar, Brunei, Oman, Bahrain, Saudi Arabia.
+
+The portal does not explain what exactly is simplified, or whether this visa is issued on arrival. The safer route is to get the e-visa before you fly.
+
+### How to apply
+
+1. Open evisa.e-gov.kg → Apply for a visa. Choose passport country "Egypt", passport type Ordinary, the visa type and the service level.
+2. Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 blank pages.
+3. Confirm the application with the code from the email within 72 hours.
+4. Check everything and pay by card. The card does not have to be in your name, but it must work for international payments.
+5. Print the approved visa from the portal link. It has a QR code.
+
+Step-by-step details, what to do if the application is sent back, and the entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+
+Note: Buy tickets after the visa is approved. A mistake in the form leads to refusal, and the fee is not refunded.
+
+### After arrival: registration
+
+On its Important information page the portal says foreigners, except citizens of countries on a special list, must register at their place of stay within 5 working days of entry. The portal does not show the list itself. Egypt is not in our table of registration-free periods (https://xpat4.org/visa-free-and-registration-days-by-country-2026), so count on 5 working days.
+
+If you stay in a hotel, the hotel usually handles registration. If you rent a flat, read our guide to registering after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### If you need to stay longer
+
+A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Egypt): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
+
+---
+
+## Kyrgyzstan visa for Nigerian citizens: price, length, how to apply
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-nigerian-citizens  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-nigerian-citizens  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+Citizens of Nigeria need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.
+
+Situation: I hold a passport of Nigeria and I am going to Kyrgyzstan
+Who it is for: Citizens of Nigeria: tourists, business visitors, people in transit and remote workers.
+
+Short answer:
+- Yes, with an ordinary Nigerian passport you need a visa. There is no visa-free entry and no facilitated visa regime.
+- Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.
+- Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.
+
+### Do you need a visa
+
+Yes. The Kyrgyz Foreign Ministry portal, under "Do I need visa?", says that for Nigerian citizens with an ordinary passport there is no visa-free regime and no facilitated visa regime. You need a visa before you travel.
+
+Note: If you only change planes and stay in the airport transit area, you do not need a visa.
+
+### How much the visa costs
+
+The prices below are what evisa.e-gov.kg showed on 6 December 2026 for passport country "Nigeria". The fee is charged in soms; the dollar figure is a guide.
+
+| Visa | Length and entries | Fee |
+|---|---|---|
+| Tourist (TS) | 1 month, single entry | 4,503.68 som (US$51.50) |
+| Tourist (TS) | 1 month, multiple entry | 5,404.41 som (US$61.80) |
+| Business (B) | 1 / 2 / 3 months, multiple entry | US$61.80 / 77.25 / 92.70 |
+| Digital Nomad (DN) | 1 to 12 months, multiple entry | from US$61.80 for 1 month to US$231.75 for 12 months |
+| Transit (TR) | 3 days, single entry | 2,251.84 som (US$25.75) |
+| Fast review | 1-month tourist visa reviewed within 2 working days | 13,511.03 som (US$154.50) |
+
+These amounts are the state fee on the official portal. Agencies charge more because they add their own service fee. You can apply yourself, without an agent.
+
+### Which visa to choose
+
+- Tourist (TS): a trip of up to 30 days. It cannot be issued while you are in Kyrgyzstan.
+- Business (B): up to 90 days for negotiations, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work.
+- Transit (TR): up to 3 days to travel through Kyrgyzstan to another country.
+- Digital Nomad (DN): for people working in IT and software development, up to 1 year (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)).
+- Study (S): the portal says a study visa of up to 1 year is issued inside Kyrgyzstan to people studying at an institution registered here. The portal shows no price for a study visa when applying from abroad: ask your university how to enter for study.
+- Work: to work you need a work permit, not a tourist or business visa. See the work guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+### How to apply
+
+1. Open evisa.e-gov.kg → Apply for a visa. Choose passport country "Nigeria", passport type Ordinary, the visa type and the service level.
+2. Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 blank pages.
+3. Confirm the application with the code from the email within 72 hours.
+4. Check everything and pay by card. The card does not have to be in your name, but it must work for international payments.
+5. Print the approved visa from the portal link. It has a QR code.
+
+Step-by-step details, what to do if the application is sent back, and the entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+
+Note: Buy tickets after the visa is approved. A mistake in the form leads to refusal, and the fee is not refunded.
+
+### After arrival: registration
+
+On its Important information page the portal says foreigners, except citizens of countries on a special list, must register at their place of stay within 5 working days of entry. The portal does not show the list itself. Nigeria is not in our table of registration-free periods (https://xpat4.org/visa-free-and-registration-days-by-country-2026), so count on 5 working days.
+
+If you stay in a hotel, the hotel usually handles registration. If you rent a flat, read our guide to registering after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### If you need to stay longer
+
+A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Nigeria): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
+
+---
+
 ## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
 
 URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  
