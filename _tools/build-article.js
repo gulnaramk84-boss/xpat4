@@ -57,7 +57,6 @@ if (promoCfg && (art.category === 'visa' || (promoCfg.extraSlugs || []).includes
     const at = h2s.length ? h2s.reduce((best, i) => (Math.abs(i - blocks.length / 2) < Math.abs(best - blocks.length / 2) ? i : best), h2s[0]) : blocks.length;
     blocks.splice(at, 0, sp ? { promo: 'sponsor', sponsor: sp } : { project: proj });
   }
-  blocks.push({ promo: 'contact' });
 }
 let hN = 0;
 const heads = [];
