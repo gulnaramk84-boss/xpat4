@@ -1333,6 +1333,84 @@ Sources:
 
 ---
 
+## Studying in Kyrgyzstan: the S student visa and student registration
+
+URL: https://xpat4.org/en/study-in-kyrgyzstan-student-visa-registration-2026  
+Russian: https://xpat4.org/study-in-kyrgyzstan-student-visa-registration-2026  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign Ministry portal, registration after arrival. What changed in autumn 2026 and what we could not find.
+
+Situation: I am enrolling at a university in Kyrgyzstan and need a student visa
+Who it is for: Applicants and foreign students who need a visa, and their parents.
+
+Short answer:
+- The study visa is type S. You apply on evisa.e-gov.kg, but first you need an invitation: from the university, and since autumn 2026 also from the Center for Admission of Foreign Students.
+- After arrival the student must be registered. The university's international office usually does it. Leaving for 30 days or more cancels the registration.
+- The university page we read says you may not work on a student visa. You also cannot change the visa type inside the country.
+- Before you pay, check that the university is licensed and accredited. Students of non-accredited medical schools were given 30 days to transfer.
+
+### Which visa you need
+
+Study corresponds to the type S visa. The Foreign Ministry portal says it is issued for studies and is valid for up to 90 calendar days. The Kyrgyz State Medical Academy (KSMA) says on its page for international students that everyone needs the S visa except those from visa-free countries. Yet it also says such students are registered for the term of the student visa. The page does not explain how those fit together: ask the university.
+
+Validity differs between sources. KSMA says its students get a visa for a year and must apply to renew it a month before it ends. That does not match the portal, and the sources do not explain why. Ask your own university how long your visa will be.
+
+### The invitation: where it all starts
+
+You cannot apply for the visa without an invitation. The university used to issue it on the applicant's request. KSMA describes exactly that: you apply, the office issues an official invitation, and the application then goes through the portal. You need a valid passport, a digital 3×4 photo on a white background and the invitation.
+
+The rules are changing from autumn 2026. Cabinet resolution No. 663 of 5 October 2026 gave the Center for Admission of Foreign Students, under the Ministry of Science, Higher Education and Innovation, the right to accredit recruitment agents, keep their register and issue invitations for S visas after checking documents. The Foreign Ministry considers the visa application once it has a request from the university and the center's invitation. 24.kg reports that the resolution takes effect in 10 days. We did not find a detailed procedure for applicants.
+
+In practice: if an agent offers to handle your admission, ask whether the agent is in the center's register. The resolution says the center keeps it. We did not open the register and do not know where it is published.
+
+### The application on the portal
+
+You apply at evisa.e-gov.kg (https://www.evisa.e-gov.kg/step_1.php?lng=en), in English. The general rules are the same as for any e-visa: review time, a fee that is not refunded, mistakes in the form. They are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan), and how to follow your application is in a separate guide (https://xpat4.org/check-kyrgyzstan-evisa-status-online).
+
+We did not find a price for the S visa on the portal: the fee list did not show it for applications from abroad. Do not trust sums quoted on agents' sites until you see them on the portal itself.
+
+### Registration after arrival
+
+A foreign student must be registered at the place of stay. KSMA says the deadline depends on citizenship, from 5 to 90 days after crossing the border, and that a breach can bring a fine, deportation and an entry ban. Our guide to visa-free periods (https://xpat4.org/visa-free-and-registration-days-by-country-2026) has a table by country.
+
+If you live in a university dormitory, the university's visa office usually registers you: you need a certificate from the dormitory, a passport with the visa and a receipt for the state fee. If you rent privately, registration follows the general procedure, see rented a flat: registration (https://xpat4.org/register-after-renting-bishkek-2026). For visa renewal KSMA asks for the landlord's notarized consent.
+
+A student's registration is valid for the visa's term and is extended when the visa is renewed. KSMA asks you to come to the visa office within three working days after renewal. If a student leaves the country for 30 consecutive days or more, the registration is cancelled. The same page gives that rule with a reference to the registration regulation.
+
+Students of four universities can now get a PIN (personal identification number) at the university itself, without going to a public service center. These are the International School of Medicine of the International University of Kyrgyzstan, KSMA, the International Higher School of Medicine and the Institute of Clinical Medicine of the Kyrgyz-Russian Slavic University. The list is to be expanded.
+
+### Work and changing universities
+
+KSMA says students on an S visa may not work, full time or part time, and that unauthorized work can bring a fine and administrative measures. By the university's account you also cannot change the visa type without leaving: a graduate must leave, get a work visa and re-enter. That is one university's description, citing resolution No. 175. Compare it with our work permit guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+If you transfer to another university, KSMA says you need a new student visa based on the new university's invitation. An exception was made for students of non-accredited medical schools: the cabinet gave them a transition period of 30 calendar days and told the Foreign Ministry and the national security committee to handle the change of inviting party without leaving the country.
+
+Family. The portal says family members of a foreigner living in Kyrgyzstan on an S visa can get an FF family visa: a spouse, children under 18, parents of minor children, children with disabilities and dependent parents.
+
+### Before you pay
+
+Check the university's licence and accreditation. The Department for the Development of Education Quality is responsible for that. Medical schools must pass state accreditation: the cabinet set the procedure in April 2026 and in late November gave students of those that failed 30 days to transfer. If a school tells you it will pass soon, that is its word, not a document.
+
+### What we did not find
+
+- The price of the S visa on the portal for applications from abroad.
+- The full text of resolution No. 663 and the procedure by which an applicant gets the center's invitation. We read the 24.kg and Economist.kg reports.
+- The official register of accredited agents.
+- A single validity for the student visa: the portal says up to 90 days, the university says a year.
+- Conditions at universities other than medical ones: we read in detail only the KSMA page.
+
+Sources:
+- Портал электронной визы: информация о категориях и типах виз (визы S и FF): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- 24.kg: Kyrgyzstan to register intermediaries recruiting foreign students (06.10.2026): https://24.kg/en/article/kyrgyzstan-to-register-intermediaries-recruiting-foreign-students
+- Economist.kg: Foreign students can now obtain PIN directly at universities (08.11.2026): https://economist.kg/en/foreign-students-can-obtain-pin-directly-at-universities/
+- 24.kg: Иностранным студентам неаккредитованных медвузов дали 30 дней на перевод (27.11.2026): https://24.kg/article/inostrannym-studentam-neakkreditovannyh-medvuzov-dali-30-dnej-na-perevod
+- КГМА им. И. К. Ахунбаева: виза и регистрация иностранных студентов: https://www.kgma.kg/en/student/inostrannym-studentam/viza-i-registratsiya-inostrannykh-studentov
+
+---
+
 ## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
 
 URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  

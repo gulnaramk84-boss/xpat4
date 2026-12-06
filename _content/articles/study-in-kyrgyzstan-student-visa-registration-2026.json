@@ -1,0 +1,233 @@
+{
+  "slug": "study-in-kyrgyzstan-student-visa-registration-2026",
+  "date": "2026-12-06",
+  "checked": "2026-12-06",
+  "category": "work",
+  "title": {
+    "ru": "Учёба в Кыргызстане: студенческая виза S и регистрация студента",
+    "en": "Studying in Kyrgyzstan: the S student visa and student registration"
+  },
+  "summary": {
+    "ru": "Как иностранцу получить студенческую визу S: приглашение от вуза или Центра приёма иностранных студентов, заявка на портале МИД, регистрация после приезда. Что изменилось осенью 2026 и чего мы не нашли.",
+    "en": "How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign Ministry portal, registration after arrival. What changed in autumn 2026 and what we could not find."
+  },
+  "guide": {
+    "num": 20,
+    "group": "stay",
+    "status": "in_force",
+    "situation": {
+      "ru": "Я поступаю в вуз в Кыргызстане и мне нужна студенческая виза",
+      "en": "I am enrolling at a university in Kyrgyzstan and need a student visa"
+    },
+    "who": {
+      "ru": "Абитуриентам и студентам-иностранцам, которым нужна виза, и их родителям.",
+      "en": "Applicants and foreign students who need a visa, and their parents."
+    },
+    "short": [
+      {
+        "ru": "Учебная виза называется S. Подают на портале evisa.e-gov.kg, но сначала нужно приглашение: от вуза, а с осени 2026 его выдаёт и Центр приёма иностранных студентов.",
+        "en": "The study visa is type S. You apply on evisa.e-gov.kg, but first you need an invitation: from the university, and since autumn 2026 also from the Center for Admission of Foreign Students."
+      },
+      {
+        "ru": "После приезда студента нужно зарегистрировать. Обычно это делает международный отдел вуза. Выезд на 30 дней и больше аннулирует регистрацию.",
+        "en": "After arrival the student must be registered. The university's international office usually does it. Leaving for 30 days or more cancels the registration."
+      },
+      {
+        "ru": "Работать по студенческой визе нельзя, пишет вуз, чью страницу мы читали. Сменить тип визы внутри страны тоже нельзя.",
+        "en": "The university page we read says you may not work on a student visa. You also cannot change the visa type inside the country."
+      },
+      {
+        "ru": "Прежде чем платить, проверьте, что у вуза есть лицензия и госаккредитация. Студентам неаккредитованных медвузов дали 30 дней на перевод.",
+        "en": "Before you pay, check that the university is licensed and accredited. Students of non-accredited medical schools were given 30 days to transfer."
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Какая виза нужна",
+        "en": "Which visa you need"
+      }
+    },
+    {
+      "p": {
+        "ru": "Учёбе соответствует виза типа S. Портал МИД пишет, что она выдаётся «для обучения» и действует до 90 календарных дней. Кыргызская государственная медицинская академия (КГМА) пишет на странице для иностранных студентов, что виза S нужна всем, кроме приехавших из безвизовых стран. Но тут же говорит, что и таким студентам регистрация выдаётся на срок «студенческой визы». Как это совмещается, страница не объясняет: уточняйте у вуза.",
+        "en": "Study corresponds to the type S visa. The Foreign Ministry portal says it is issued for studies and is valid for up to 90 calendar days. The Kyrgyz State Medical Academy (KSMA) says on its page for international students that everyone needs the S visa except those from visa-free countries. Yet it also says such students are registered for the term of the student visa. The page does not explain how those fit together: ask the university."
+      }
+    },
+    {
+      "p": {
+        "ru": "Срок виз у разных вузов разный. КГМА пишет, что студенту выдают визу на год и за месяц до окончания нужно подавать на продление. С порталом это не совпадает, и объяснения в источниках нет. Поэтому срок вашей визы узнавайте у своего вуза.",
+        "en": "Validity differs between sources. KSMA says its students get a visa for a year and must apply to renew it a month before it ends. That does not match the portal, and the sources do not explain why. Ask your own university how long your visa will be."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Приглашение: с чего всё начинается",
+        "en": "The invitation: where it all starts"
+      }
+    },
+    {
+      "p": {
+        "ru": "Подать заявку на визу без приглашения нельзя. Раньше его выдавал вуз по заявлению абитуриента. КГМА описывает именно так: вы подаёте заявление, офис выдаёт официальное приглашение, и дальше заявка идёт на портале. Нужны действующий паспорт, цифровое фото 3×4 на белом фоне и приглашение.",
+        "en": "You cannot apply for the visa without an invitation. The university used to issue it on the applicant's request. KSMA describes exactly that: you apply, the office issues an official invitation, and the application then goes through the portal. You need a valid passport, a digital 3×4 photo on a white background and the invitation."
+      }
+    },
+    {
+      "p": {
+        "ru": "С осени 2026 порядок меняется. Постановление Кабинета министров № 663 от 5 октября 2026 года наделило Центр приёма иностранных студентов при Минобрнауки правом аккредитовать посредников, вести их реестр и выдавать приглашения для виз S после проверки документов. МИД рассматривает визовое заявление, когда получит запрос от вуза и приглашение центра. По сообщению 24.kg, постановление вступает в силу через 10 дней. Подробный порядок для абитуриентов мы не нашли.",
+        "en": "The rules are changing from autumn 2026. Cabinet resolution No. 663 of 5 October 2026 gave the Center for Admission of Foreign Students, under the Ministry of Science, Higher Education and Innovation, the right to accredit recruitment agents, keep their register and issue invitations for S visas after checking documents. The Foreign Ministry considers the visa application once it has a request from the university and the center's invitation. 24.kg reports that the resolution takes effect in 10 days. We did not find a detailed procedure for applicants."
+      }
+    },
+    {
+      "p": {
+        "ru": "Что это значит на деле: если вам предлагают «оформить поступление» через агента, спросите, есть ли он в реестре центра. Реестр по постановлению ведёт центр. Мы не открывали сам реестр и не знаем, где он опубликован.",
+        "en": "In practice: if an agent offers to handle your admission, ask whether the agent is in the center's register. The resolution says the center keeps it. We did not open the register and do not know where it is published."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Заявка на портале",
+        "en": "The application on the portal"
+      }
+    },
+    {
+      "p": {
+        "ru": "Заявку подают на [evisa.e-gov.kg](https://www.evisa.e-gov.kg/step_1.php?lng=en) на английском. Общие правила те же, что у любой электронной визы: срок рассмотрения, оплата без возврата, ошибки в анкете. Всё это описано в [гайде об электронной визе](/evisa-kyrgyzstan), а как смотреть статус заявки, в [отдельном гайде](/check-kyrgyzstan-evisa-status-online).",
+        "en": "You apply at [evisa.e-gov.kg](https://www.evisa.e-gov.kg/step_1.php?lng=en), in English. The general rules are the same as for any e-visa: review time, a fee that is not refunded, mistakes in the form. They are in our [e-visa guide](/evisa-kyrgyzstan), and how to follow your application is in [a separate guide](/check-kyrgyzstan-evisa-status-online)."
+      }
+    },
+    {
+      "p": {
+        "ru": "Цену визы S мы на портале не нашли: при подаче из-за рубежа справочник цен её не показал. Не верьте суммам с сайтов агентов, пока не увидите их на самом портале.",
+        "en": "We did not find a price for the S visa on the portal: the fee list did not show it for applications from abroad. Do not trust sums quoted on agents' sites until you see them on the portal itself."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Регистрация после приезда",
+        "en": "Registration after arrival"
+      }
+    },
+    {
+      "p": {
+        "ru": "Студента-иностранца нужно зарегистрировать по месту проживания. КГМА пишет, что срок зависит от гражданства и составляет от 5 до 90 дней с пересечения границы, а нарушение грозит штрафом, выдворением и ограничением на въезд. В гайде о [безвизовых сроках](/visa-free-and-registration-days-by-country-2026) есть таблица по странам.",
+        "en": "A foreign student must be registered at the place of stay. KSMA says the deadline depends on citizenship, from 5 to 90 days after crossing the border, and that a breach can bring a fine, deportation and an entry ban. Our guide to [visa-free periods](/visa-free-and-registration-days-by-country-2026) has a table by country."
+      }
+    },
+    {
+      "p": {
+        "ru": "Если вы живёте в общежитии вуза, регистрацию обычно делает его визовый офис: нужны справка из общежития, паспорт с визой и квитанция об уплате госпошлины. Если снимаете жильё сами, регистрация идёт по общему порядку, подробности в гайде [«Снял квартиру: регистрация»](/register-after-renting-bishkek-2026). Для продления визы КГМА просит согласие владельца жилья, заверенное нотариусом.",
+        "en": "If you live in a university dormitory, the university's visa office usually registers you: you need a certificate from the dormitory, a passport with the visa and a receipt for the state fee. If you rent privately, registration follows the general procedure, see [rented a flat: registration](/register-after-renting-bishkek-2026). For visa renewal KSMA asks for the landlord's notarized consent."
+      }
+    },
+    {
+      "p": {
+        "ru": "Регистрация студента действует на срок визы, а при продлении визы её тоже продлевают. КГМА просит прийти в визовый офис в течение трёх рабочих дней после продления. Если студент выехал из страны на 30 дней подряд и больше, регистрация аннулируется. Это условие приводит та же страница со ссылкой на положение о регистрации.",
+        "en": "A student's registration is valid for the visa's term and is extended when the visa is renewed. KSMA asks you to come to the visa office within three working days after renewal. If a student leaves the country for 30 consecutive days or more, the registration is cancelled. The same page gives that rule with a reference to the registration regulation."
+      }
+    },
+    {
+      "p": {
+        "ru": "ПИН (персональный идентификационный номер) студентам четырёх вузов теперь выдают прямо в вузе, без поездки в центр госуслуг. Это Международная школа медицины МУК, КГМА, Международная высшая школа медицины и Институт клинической медицины КРСУ. Список обещают расширить.",
+        "en": "Students of four universities can now get a PIN (personal identification number) at the university itself, without going to a public service center. These are the International School of Medicine of the International University of Kyrgyzstan, KSMA, the International Higher School of Medicine and the Institute of Clinical Medicine of the Kyrgyz-Russian Slavic University. The list is to be expanded."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Работа и смена вуза",
+        "en": "Work and changing universities"
+      }
+    },
+    {
+      "p": {
+        "ru": "КГМА пишет, что студентам с визой S работать нельзя ни полный, ни неполный день, а за работу без разрешения грозят штраф и административные меры. Сменить тип визы, не выезжая, по словам вуза, тоже нельзя: выпускнику нужно выехать, получить рабочую визу и въехать заново. Это одно описание одного вуза со ссылкой на постановление № 175. Сверяйте условия с [гайдом о разрешении на работу](/work-permit-foreigners-kyrgyzstan-2026).",
+        "en": "KSMA says students on an S visa may not work, full time or part time, and that unauthorized work can bring a fine and administrative measures. By the university's account you also cannot change the visa type without leaving: a graduate must leave, get a work visa and re-enter. That is one university's description, citing resolution No. 175. Compare it with our [work permit guide](/work-permit-foreigners-kyrgyzstan-2026)."
+      }
+    },
+    {
+      "p": {
+        "ru": "Если вы переводитесь в другой вуз, по словам КГМА, нужна новая студенческая виза по приглашению нового вуза. Исключение сделали для студентов неаккредитованных медвузов: кабмин дал им переходный период 30 календарных дней и поручил МИД и ГКНБ оформлять смену приглашающей стороны без выезда из страны.",
+        "en": "If you transfer to another university, KSMA says you need a new student visa based on the new university's invitation. An exception was made for students of non-accredited medical schools: the cabinet gave them a transition period of 30 calendar days and told the Foreign Ministry and the national security committee to handle the change of inviting party without leaving the country."
+      }
+    },
+    {
+      "p": {
+        "ru": "Семья. Портал пишет, что членам семьи иностранца, который живёт в КР по визе S, выдают семейную визу FF: супругу, детям до 18 лет, родителям несовершеннолетних детей, детям с инвалидностью и иждивенцам-родителям.",
+        "en": "Family. The portal says family members of a foreigner living in Kyrgyzstan on an S visa can get an FF family visa: a spouse, children under 18, parents of minor children, children with disabilities and dependent parents."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Перед оплатой",
+        "en": "Before you pay"
+      }
+    },
+    {
+      "p": {
+        "ru": "Проверьте лицензию и аккредитацию вуза. За это в системе отвечает Департамент развития качества образования. Государственную аккредитацию обязаны проходить медицинские вузы: кабмин установил порядок в апреле 2026 года, а в конце ноября дал 30 дней на перевод студентам тех, кто её не прошёл. Если вуз вам обещает «скоро пройдёт», это его слова, не документ.",
+        "en": "Check the university's licence and accreditation. The Department for the Development of Education Quality is responsible for that. Medical schools must pass state accreditation: the cabinet set the procedure in April 2026 and in late November gave students of those that failed 30 days to transfer. If a school tells you it will pass soon, that is its word, not a document."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Чего мы не нашли",
+        "en": "What we did not find"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Цену визы S на портале при подаче из-за рубежа.",
+          "en": "The price of the S visa on the portal for applications from abroad."
+        },
+        {
+          "ru": "Текст постановления № 663 целиком и порядок, по которому абитуриент получает приглашение от Центра. Мы читали пересказы 24.kg и Economist.kg.",
+          "en": "The full text of resolution No. 663 and the procedure by which an applicant gets the center's invitation. We read the 24.kg and Economist.kg reports."
+        },
+        {
+          "ru": "Официальный реестр аккредитованных посредников.",
+          "en": "The official register of accredited agents."
+        },
+        {
+          "ru": "Единый срок студенческой визы: портал пишет до 90 дней, вуз пишет год.",
+          "en": "A single validity for the student visa: the portal says up to 90 days, the university says a year."
+        },
+        {
+          "ru": "Условия для вузов, кроме медицинских: мы подробно читали страницу только КГМА.",
+          "en": "Conditions at universities other than medical ones: we read in detail only the KSMA page."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Портал электронной визы: информация о категориях и типах виз (визы S и FF)",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en"
+    },
+    {
+      "title": "24.kg: Kyrgyzstan to register intermediaries recruiting foreign students (06.10.2026)",
+      "url": "https://24.kg/en/article/kyrgyzstan-to-register-intermediaries-recruiting-foreign-students"
+    },
+    {
+      "title": "Economist.kg: Foreign students can now obtain PIN directly at universities (08.11.2026)",
+      "url": "https://economist.kg/en/foreign-students-can-obtain-pin-directly-at-universities/"
+    },
+    {
+      "title": "24.kg: Иностранным студентам неаккредитованных медвузов дали 30 дней на перевод (27.11.2026)",
+      "url": "https://24.kg/article/inostrannym-studentam-neakkreditovannyh-medvuzov-dali-30-dnej-na-perevod"
+    },
+    {
+      "title": "КГМА им. И. К. Ахунбаева: виза и регистрация иностранных студентов",
+      "url": "https://www.kgma.kg/en/student/inostrannym-studentam/viza-i-registratsiya-inostrannykh-studentov",
+      "note": "описание порядка одного вуза"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "ru": "Гайд опубликован.",
+      "en": "Guide published."
+    }
+  ]
+}
