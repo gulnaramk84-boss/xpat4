@@ -1,0 +1,212 @@
+{
+  "slug": "find-company-kyrgyzstan-minjust-register-2026",
+  "date": "2026-12-06",
+  "checked": "2026-12-06",
+  "category": "business",
+  "title": {
+    "ru": "Как найти компанию в реестре Минюста Кыргызстана: поиск по названию, ИНН и ОКПО",
+    "en": "How to find a company in the Kyrgyz Ministry of Justice register: search by name, tax number and OKPO"
+  },
+  "summary": {
+    "ru": "Поиск юридического лица на портале Минюста: какие поля есть в форме, что показывает таблица результатов и как сверить ИНН и ОКПО перед сделкой.",
+    "en": "Searching for a legal entity on the Ministry of Justice portal: which fields the form has, what the results table shows and how to check the tax number and OKPO before a deal."
+  },
+  "guide": {
+    "num": 31,
+    "group": "work",
+    "status": "in_force",
+    "situation": {
+      "ru": "Я хочу проверить, существует ли компания в Кыргызстане",
+      "en": "I want to check whether a company exists in Kyrgyzstan"
+    },
+    "who": {
+      "ru": "Тем, кто собирается заключить договор, внести предоплату или устроиться в местную компанию.",
+      "en": "For anyone about to sign a contract, pay in advance or take a job with a local company."
+    },
+    "short": [
+      {
+        "ru": "Юридические лица ищут на официальном портале Минюста, в разделе «Поиск». Вошли ли мы в личный кабинет перед поиском, на снимках не видно.",
+        "en": "Legal entities are searched on the official Ministry of Justice portal, in the \"Search\" section. The screenshots do not show whether a sign-in was needed."
+      },
+      {
+        "ru": "В форме есть поля для полного и сокращённого названия на официальном и государственном языках.",
+        "en": "The form has fields for the full and short name in the official and the state language."
+      },
+      {
+        "ru": "В таблице результатов видны полное название, регистрационный номер, статус, ИНН, код ОКПО и дата.",
+        "en": "The results table shows the full name, registration number, status, tax number, OKPO code and date."
+      },
+      {
+        "ru": "По короткому названию находится много записей. Сверяйте ИНН и ОКПО с теми, что назвала компания.",
+        "en": "A short name returns many records. Compare the tax number and OKPO with the ones the company gave you."
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Где искать",
+        "en": "Where to search"
+      }
+    },
+    {
+      "p": {
+        "ru": "Реестр юридических лиц и филиалов ведёт Министерство юстиции. Страница портала называется «Электронная база данных юридических лиц, филиалов (представительств)». В меню есть «Подать заявление», «Поиск» и «Контакты». Поиск открывается кнопкой «Просмотр реестра» на главной странице портала.",
+        "en": "The register of legal entities and branches is kept by the Ministry of Justice. The portal page is called \"Electronic database of legal entities, branches (representative offices)\". The menu has \"Submit an application\", \"Search\" and \"Contacts\". Search opens with the \"View register\" button on the portal home page."
+      }
+    },
+    {
+      "p": {
+        "ru": "Ссылка: [online.minjust.gov.kg](https://online.minjust.gov.kg/user). Язык переключается в правом верхнем углу (кыргызский и русский).",
+        "en": "Link: [online.minjust.gov.kg](https://online.minjust.gov.kg/user). The language is switched in the top right corner (Kyrgyz and Russian)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что есть в форме поиска",
+        "en": "What the search form has"
+      }
+    },
+    {
+      "p": {
+        "ru": "Слева находится список полей, справа таблица. В начале экрана видны четыре поля:",
+        "en": "The fields are listed on the left and the table is on the right. Four fields are visible at the top:"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "полное фирменное наименование на официальном языке;",
+          "en": "full company name in the official language;"
+        },
+        {
+          "ru": "полное фирменное наименование на государственном языке;",
+          "en": "full company name in the state language;"
+        },
+        {
+          "ru": "сокращённое фирменное наименование на официальном языке;",
+          "en": "short company name in the official language;"
+        },
+        {
+          "ru": "сокращённое фирменное наименование на государственном языке.",
+          "en": "short company name in the state language."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Ниже, судя по полосе прокрутки, есть другие поля. Мы их не видели, поэтому не можем сказать, есть ли среди них поиск по ИНН или ОКПО. Внизу две кнопки: «Поиск» и «Очистить фильтр».",
+        "en": "Below them, judging by the scroll bar, there are more fields. We did not see them, so we cannot say whether they include a search by tax number or OKPO. At the bottom there are two buttons: \"Search\" and \"Clear filter\"."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что показывает таблица",
+        "en": "What the table shows"
+      }
+    },
+    {
+      "p": {
+        "ru": "Для каждой найденной организации в таблице есть колонки:",
+        "en": "For every organisation found the table has these columns:"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "полное наименование;",
+          "en": "full name;"
+        },
+        {
+          "ru": "регистрационный номер (в примерах на экране он оканчивается на форму собственности, например «-ООО»);",
+          "en": "registration number (in the examples on screen it ends with the legal form, for example \"-ООО\");"
+        },
+        {
+          "ru": "статус (в примерах встретилось «Перерегистрация»; других значений мы не видели);",
+          "en": "status (the examples showed \"Re-registration\"; we saw no other values);"
+        },
+        {
+          "ru": "ИНН из 14 цифр, у компаний в примерах он начинается с нуля;",
+          "en": "a 14-digit tax number, which starts with a zero for the companies in the examples;"
+        },
+        {
+          "ru": "код ОКПО из 8 цифр;",
+          "en": "an 8-digit OKPO code;"
+        },
+        {
+          "ru": "дата и колонка «Действие».",
+          "en": "a date and an \"Action\" column."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Что значит дата и что открывает кнопка в колонке «Действие», мы не проверяли.",
+        "en": "We did not check what the date means or what the button in the \"Action\" column opens."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Как проверить компанию",
+        "en": "How to check a company"
+      }
+    },
+    {
+      "ol": [
+        {
+          "ru": "Введите название так, как оно написано в договоре. Название лучше брать полное, с формой собственности.",
+          "en": "Enter the name as it is written in the contract. It is better to use the full name with the legal form."
+        },
+        {
+          "ru": "Посмотрите, сколько записей нашлось. Поиск по слову из названия дал на экране 101 запись, то есть много однофамильцев.",
+          "en": "See how many records were found. A search for one word from a name gave 101 records on screen, so there are many companies with similar names."
+        },
+        {
+          "ru": "Сверьте ИНН и код ОКПО с теми, что указаны в договоре или названы компанией. Совпали оба номера, значит это нужная организация.",
+          "en": "Compare the tax number and OKPO code with those in the contract or given by the company. If both numbers match, it is the organisation you need."
+        },
+        {
+          "ru": "Посмотрите статус. Если он вас удивил, спросите компанию и в Минюсте через раздел «Контакты».",
+          "en": "Look at the status. If it surprises you, ask the company and the Ministry of Justice through the \"Contacts\" section."
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Портал может показать проверку «подтвердите, что вы человек», если вы запрашиваете много справок подряд. Пройти её нужно самим. Мы её не обходим.",
+        "en": "The portal may show a \"confirm you are human\" check if you request many certificates in a row. You have to pass it yourself. We do not bypass it."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Чего реестр не решает",
+        "en": "What the register does not settle"
+      }
+    },
+    {
+      "p": {
+        "ru": "Запись в реестре показывает, что организация зарегистрирована. Она не доказывает, что компании можно доверять. Предоплату по договору это не заменяет: просите договор, проверяйте, кто его подписывает, и сверяйте адрес. Индивидуальных предпринимателей в этой базе мы не искали. Если вам нужна компания для себя, смотрите [ОсОО иностранцу](/open-osoo-foreigner-kyrgyzstan-2026) и [ПИН и ИНН иностранцу](/pin-inn-foreigner-kyrgyzstan-2026).",
+        "en": "An entry in the register shows that an organisation is registered. It does not prove the company can be trusted. It does not replace caution with prepayment: ask for a contract, check who signs it and compare the address. We did not look for sole proprietors in this database. If you need a company of your own, see [an LLC for a foreigner](/open-osoo-foreigner-kyrgyzstan-2026) and [a PIN and tax number for a foreigner](/pin-inn-foreigner-kyrgyzstan-2026)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Минюст КР: электронная база данных юридических лиц",
+      "url": "https://online.minjust.gov.kg/user",
+      "note": "главная страница портала, меню и кнопка «Просмотр реестра»"
+    },
+    {
+      "title": "Минюст КР: поиск по реестру",
+      "url": "https://online.minjust.gov.kg/user/search",
+      "note": "форма и таблица результатов, по снимкам экрана от 06.12.2026; часть полей не видна"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ]
+}
