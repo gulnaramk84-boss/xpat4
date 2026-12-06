@@ -1415,6 +1415,83 @@ Sources:
 
 ---
 
+## Sole proprietor (IP) in Kyrgyzstan for a foreigner: documents, patent and migration conditions
+
+URL: https://xpat4.org/en/open-sole-proprietor-foreigner-kyrgyzstan-2026  
+Russian: https://xpat4.org/open-sole-proprietor-foreigner-kyrgyzstan-2026  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+How a foreigner registers as a sole proprietor: PIN, documents, tax office or the taxpayer cabinet, patent or IP, and the new 2026 migration condition. What is confirmed and what is not.
+
+Situation: I am a foreigner and want to work for myself in Kyrgyzstan as a sole proprietor
+Who it is for: For freelancers, craftspeople and small traders who do not need a company (LLC).
+
+Short answer:
+- A foreigner can register as a sole proprietor. You need a PIN (from a public service centre), a passport with a notarised translation and a stay address.
+- You apply at the tax office or online in the taxpayer cabinet. The certificate is issued within 3 working days (per Economist.kg).
+- If your activity is on the patent list and you serve individuals, you can take a patent. Otherwise you need an IP.
+- Per a Sputnik.kg piece, from 2026 an IP outside the patent regime needs a migration-authority document giving the right to stay at least a year. That is one source: check with the tax service.
+
+### What a foreigner needs to register
+
+For citizens of Kyrgyzstan a passport is enough. For foreigners Economist.kg lists three documents: a passport with a notarised translation into the state or official language, a document confirming the PIN (issued at a public service centre, ЦОН) and a registration slip with the temporary stay address. Sputnik.kg describes the PIN set a little differently: an application, an ID document and a copy with a notarised translation. The lists do not match word for word, so ask the service centre and the tax office what they will accept from you.
+
+You need a real address for the stay registration: since 23 September 2026 people are registered at the address where they actually live, and if you are not the owner you need the owner's notarised consent. Details are in the guide on registration after renting (https://xpat4.org/en/register-after-renting-bishkek-2026).
+
+### Where and how to apply
+
+Offline, you go to the tax office where you live, are registered or will work. The tax office fills in the application (form STI-163) and you add your details and sign. The IP certificate and the taxpayer registration card are issued within three working days. Sputnik.kg says registration is done by the next working day: the two sources differ, so plan for the longer period.
+
+Online, you apply in the taxpayer cabinet (cabinet.salyk.kg), section «Registration». You can log in with an electronic signature (token), Smart-ID KG or the unified identification system (Tunduk). Whether a foreigner can log in online without a Tunduk account, we did not find out.
+
+### Patent or IP
+
+A patent is allowed only for activities on the approved list, and only when you work with individuals. According to the tax service via Economist.kg, the list includes tutors and language teachers giving individual lessons, manicurists, hairdressers, photographers, translators, freight carriers and repair workers. Selling goods through social networks, software development, UX/UI design and SMM are not on the list: you need an IP for those. If you serve companies, a patent does not fit either.
+
+For a patent Sputnik.kg gives a ceiling of 8 million som of revenue over 12 months for services; other limits are in article 416 of the Tax Code, whose text we did not open. The patent is paid before you start work. The service name must match the State Tax Service list: a patent for a similar service does not count.
+
+### Taxes and contributions
+
+You choose the tax regime at registration: general or special (patent, single tax and others). An IP that meets the conditions and earns up to 15 million som a year may have a zero rate of single tax. By Sputnik.kg the conditions are: services to individuals, a cash register, no hired staff for the services, and paid contributions. A small income or a foreign client does not give the relief by itself. An IP always pays contributions for themself: at least 6% of the set average monthly wage for your district or city for the previous year.
+
+A tax resident is a person who spent at least 183 days in the country over 12 consecutive months. A foreign client does not cancel the taxes. If you have ties to two countries, check the double-taxation agreement. More: taxes for foreigners (https://xpat4.org/en/tax-foreigners-kyrgyzstan).
+
+### The migration side: the hardest question
+
+Sputnik.kg (a piece dated 23.10.2026) writes that to register a foreign IP on regimes other than the patent and the special-regime trade zone, you need a migration-authority document giving the right to stay for at least a year for business. It does not have to be a residence permit. Citizens of EAEU states should confirm the accepted document with the tax service beforehand. We found this rule in only one source and have not seen the text of the norm.
+
+A separate rule in the foreigner-registration resolution applies to citizens of Russia, Kazakhstan, Armenia and Belarus (Economist.kg, 21.09.2026): an IP certificate or a patent is grounds to extend the stay. If you are from another country, extending your registration needs a document giving the right to stay: a visa, residence permit, resident card, single permit and others.
+
+On a work permit. Sputnik.kg writes that exempting a foreign IP from the hiring quota does not replace the permit documents, and in its description of the single permit it says a foreign IP must apply in person. The takeaway: being an IP does not automatically settle whether you are allowed to work. The temporary rules (resolution No. 312) run until 31.12.2026, and from September 2026 issuing permits moved from the Foreign Ministry to the Ministry of Labour. Check the current procedure on 1966. See the work permit guide (https://xpat4.org/en/work-permit-foreigners-kyrgyzstan-2026).
+
+### Steps in order
+
+1. Find out on what basis you are in the country and whether it allows business (visa, residence permit, resident card, single permit; EAEU citizens have separate rules).
+2. Get a PIN at a service centre if you do not have one.
+3. Register your stay at the address where you live.
+4. Decide whether a patent fits: an activity from the list and only individual clients. Otherwise prepare an IP.
+5. Apply at the tax office or in the taxpayer cabinet and choose a regime.
+6. Open an account and agree with the bank on how it accepts payments (see bank account (https://xpat4.org/en/open-bank-account-kyrgyzstan-step-by-step)).
+7. Pay tax and contributions on time. For a small IP on the single tax, Sputnik.kg gives 20 April, 20 July, 20 October and 20 January for tax and the quarterly report, and the 20th of the next month for contributions.
+
+### What we did not find
+
+- The text of the rule on a one-year document for a foreign IP. There is one source and no second.
+- The state fee for a foreigner's IP registration. It is not in the publications we opened.
+- Whether a non-EAEU citizen needs a separate single permit when working only for themself as an IP. The sources do not say directly.
+- Whether a foreigner on visa-free entry without a residence permit can register an IP on the single tax.
+- The single tax rates under article 423. The rates table is missing from the text we read.
+
+Sources:
+- Economist.kg: как подать заявление на регистрацию ИП (обновлено 27.08.2026): https://economist.kg/pravo-znat/2024/02/09/kak-podat-zaiavlieniie-na-rieghistratsiiu-ip-v-kyrghyzstanie-podrobnyi-ghaid/
+- Economist.kg: патент или ИП (26.08.2026), со слов налоговой службы: https://economist.kg/biznes/2026/08/26/patent-ili-ip-kyrgyzstan/
+- For.kg (по материалу Sputnik.kg, 23.10.2026): работа и фриланс, налоги и правила для иностранцев: https://www.for.kg/news-930720-ru.html
+- Economist.kg: новый порядок регистрации иностранных граждан (21.09.2026): https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/
+
+---
+
 ## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
 
 URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  
