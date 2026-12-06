@@ -4,7 +4,7 @@
     {
       "id": "visa", "hub": "/visa",
       "ru": "Виза и въезд", "en": "Visa and entry", "zh": "签证与入境",
-      "pages": ["visa-free-and-registration-days-by-country-2026", "evisa-kyrgyzstan", "stay-longer-than-30-days-kyrgyzstan", "overstay-kyrgyzstan-2026", "register-after-renting-bishkek-2026", "ovpg-registration-kyrgyzstan", "temporary-rules-foreigners-kyrgyzstan-2026", "eaeu-citizens-kyrgyzstan", "stay-counter"]
+      "pages": ["visa-free-and-registration-days-by-country-2026", "evisa-kyrgyzstan", "kyrgyzstan-visa-for-indian-citizens", "kyrgyzstan-visa-for-pakistani-citizens", "stay-longer-than-30-days-kyrgyzstan", "overstay-kyrgyzstan-2026", "register-after-renting-bishkek-2026", "ovpg-registration-kyrgyzstan", "temporary-rules-foreigners-kyrgyzstan-2026", "eaeu-citizens-kyrgyzstan", "stay-counter"]
     },
     {
       "id": "residence", "hub": "/residence",

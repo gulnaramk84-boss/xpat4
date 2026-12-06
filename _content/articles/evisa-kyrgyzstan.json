@@ -1,7 +1,7 @@
 {
   "slug": "evisa-kyrgyzstan",
   "date": "2026-11-24",
-  "checked": "2026-11-24",
+  "checked": "2026-12-06",
   "category": "visa",
   "title": {
     "ru": "Моей стране нужна виза: как получить электронную визу в Кыргызстан",
@@ -37,8 +37,8 @@
         "en": "The fee is not refunded after a refusal or if you never use the visa. Buy tickets after approval."
       },
       {
-        "ru": "Сумму сбора мы на открытых страницах портала не нашли. Въезжать можно только через определённые пункты пропуска.",
-        "en": "We did not find the fee on the portal's open pages. You can enter only through certain border crossings."
+        "ru": "Туристическая виза на 1 месяц стоит 51,50 $ (цена портала на 6 декабря 2026). Въезжать можно только через определённые пункты пропуска.",
+        "en": "A 1-month tourist e-visa costs US$51.50 (portal price on 6 December 2026). You can enter only through certain border crossings."
       }
     ]
   },
@@ -149,8 +149,8 @@
     },
     {
       "p": {
-        "ru": "Заявку рассматривают 5 рабочих дней. Отсчёт идёт с момента, когда поданы все нужные документы. Сколько стоит виза, на портале сказано так: «зависит от категории, сроков и кратности». Сумму видно при подаче заявки.",
-        "en": "Review takes 5 working days, counted from the moment all required documents are in. On the price the portal says only that it depends on the category, length and number of entries; you see the amount when you apply."
+        "ru": "Рассмотрение — 5 рабочих дней с момента, когда поданы все нужные документы. Цену портал показывает при подаче, после выбора страны паспорта и вида визы. 6 декабря 2026 года для граждан Индии, Пакистана и Китая она была такой: туристическая на 1 месяц — 51,50 $ (однократная) или 61,80 $ (многократная), транзитная на 3 дня — 25,75 $, рассмотрение за 2 рабочих дня — 154,50 $. Все цены по видам виз — на страницах [для граждан Индии](/kyrgyzstan-visa-for-indian-citizens) и [Пакистана](/kyrgyzstan-visa-for-pakistani-citizens).",
+        "en": "Review takes 5 working days from the moment all required documents are in. The portal shows the price while you apply, after you choose the passport country and visa type. On 6 December 2026 for citizens of India, Pakistan and China it was: 1-month tourist visa US$51.50 (single entry) or US$61.80 (multiple entry), 3-day transit US$25.75, review within 2 working days US$154.50. Full price lists by visa type are on our pages [for Indian](/kyrgyzstan-visa-for-indian-citizens) and [Pakistani citizens](/kyrgyzstan-visa-for-pakistani-citizens)."
       }
     },
     {
@@ -222,10 +222,6 @@
     {
       "ul": [
         {
-          "ru": "Сумму сбора. На открытых страницах портала её нет. Цифры на сайтах посредников расходятся, и это цены их услуг, а не госсбор.",
-          "en": "The fee. It is not on the portal's open pages. Figures on agency sites differ, and they are the agencies' prices, not the state fee."
-        },
-        {
           "ru": "Список пунктов въезда новее июля 2024 года.",
           "en": "A list of entry points newer than July 2024."
         },
@@ -265,6 +261,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "ru": "Добавили цены виз: их показывает портал при подаче заявки.",
+      "en": "Added visa prices, as shown by the portal during the application."
+    },
     {
       "date": "2026-11-24",
       "ru": "Добавили список пунктов въезда по странице МИД (июль 2024) и про распечатку визы.",

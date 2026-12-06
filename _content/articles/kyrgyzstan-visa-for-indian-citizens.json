@@ -1,0 +1,389 @@
+{
+  "slug": "kyrgyzstan-visa-for-indian-citizens",
+  "date": "2026-12-06",
+  "checked": "2026-12-06",
+  "category": "visa",
+  "title": {
+    "ru": "Виза в Кыргызстан для граждан Индии: цена, сроки, как подать",
+    "en": "Kyrgyzstan visa for Indian citizens: price, length, how to apply"
+  },
+  "summary": {
+    "ru": "Гражданам Индии с обычным паспортом нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "en": "Indian citizens with an ordinary passport need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal."
+  },
+  "guide": {
+    "num": 13,
+    "group": "stay",
+    "status": "in_force",
+    "situation": {
+      "ru": "У меня паспорт Индии, я еду в Кыргызстан",
+      "en": "I hold a passport of India and I am going to Kyrgyzstan"
+    },
+    "who": {
+      "ru": "Гражданам Индии: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+      "en": "Indian citizens: tourists, business visitors, people in transit and remote workers."
+    },
+    "short": [
+      {
+        "ru": "Да, с обычным паспортом Индии нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+        "en": "Yes, with an ordinary Indian passport you need a visa. There is no visa-free entry and no facilitated visa regime."
+      },
+      {
+        "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+        "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry."
+      },
+      {
+        "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+        "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal."
+      },
+      {
+        "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
+        "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month."
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Нужна ли виза",
+        "en": "Do you need a visa"
+      }
+    },
+    {
+      "p": {
+        "ru": "Да. Портал МИД Кыргызстана в разделе «Нужна ли мне виза?» для граждан Индии с обычным паспортом отвечает: безвизового режима нет, упрощённого визового режима нет. Значит, визу нужно получить до поездки.",
+        "en": "Yes. The Kyrgyz Foreign Ministry portal, under \"Do I need visa?\", says that for Indian citizens with an ordinary passport there is no visa-free regime and no facilitated visa regime. You need a visa before you travel."
+      }
+    },
+    {
+      "p": {
+        "ru": "Владельцам служебного и дипломатического паспорта Индии виза не нужна: безвиз до 90 дней.",
+        "en": "Holders of Indian service and diplomatic passports do not need a visa: they have visa-free entry for up to 90 days."
+      }
+    },
+    {
+      "note": {
+        "ru": "Если вы только пересаживаетесь в аэропорту и не выходите из транзитной зоны, виза не нужна.",
+        "en": "If you only change planes and stay in the airport transit area, you do not need a visa."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Сколько стоит виза",
+        "en": "How much the visa costs"
+      }
+    },
+    {
+      "p": {
+        "ru": "Цены ниже показал портал evisa.e-gov.kg 6 декабря 2026 при выборе паспорта Индии. Сбор берут в сомах, в долларах указан ориентир.",
+        "en": "The prices below are what evisa.e-gov.kg showed on 6 December 2026 for a passport of India. The fee is charged in soms; the dollar figure is a guide."
+      }
+    },
+    {
+      "table": {
+        "head": [
+          {
+            "ru": "Виза",
+            "en": "Visa",
+            "zh": "签证"
+          },
+          {
+            "ru": "Срок и въезды",
+            "en": "Length and entries",
+            "zh": "期限与入境次数"
+          },
+          {
+            "ru": "Сбор",
+            "en": "Fee",
+            "zh": "费用"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "ru": "Туристическая (TS)",
+              "en": "Tourist (TS)"
+            },
+            {
+              "ru": "1 месяц, однократная",
+              "en": "1 month, single entry"
+            },
+            {
+              "ru": "4 503,68 сома (51,50 $)",
+              "en": "4,503.68 som (US$51.50)"
+            }
+          ],
+          [
+            {
+              "ru": "Туристическая (TS)",
+              "en": "Tourist (TS)"
+            },
+            {
+              "ru": "1 месяц, многократная",
+              "en": "1 month, multiple entry"
+            },
+            {
+              "ru": "5 404,41 сома (61,80 $)",
+              "en": "5,404.41 som (US$61.80)"
+            }
+          ],
+          [
+            {
+              "ru": "Туристическая (TS)",
+              "en": "Tourist (TS)"
+            },
+            {
+              "ru": "7 дней, однократная, по запросу игорного заведения",
+              "en": "7 days, single entry, at the request of a gambling establishment"
+            },
+            {
+              "ru": "4 503,68 сома (51,50 $)",
+              "en": "4,503.68 som (US$51.50)"
+            }
+          ],
+          [
+            {
+              "ru": "Деловая (B)",
+              "en": "Business (B)"
+            },
+            {
+              "ru": "1 месяц, однократная",
+              "en": "1 month, single entry"
+            },
+            {
+              "ru": "4 503,68 сома (51,50 $)",
+              "en": "4,503.68 som (US$51.50)"
+            }
+          ],
+          [
+            {
+              "ru": "Деловая (B)",
+              "en": "Business (B)"
+            },
+            {
+              "ru": "1 / 2 / 3 месяца, многократная",
+              "en": "1 / 2 / 3 months, multiple entry"
+            },
+            {
+              "ru": "61,80 $ / 77,25 $ / 92,70 $",
+              "en": "US$61.80 / 77.25 / 92.70"
+            }
+          ],
+          [
+            {
+              "ru": "Цифровой кочевник (DN)",
+              "en": "Digital Nomad (DN)"
+            },
+            {
+              "ru": "от 1 до 12 месяцев, многократная",
+              "en": "1 to 12 months, multiple entry"
+            },
+            {
+              "ru": "от 61,80 $ за 1 месяц до 231,75 $ за 12 месяцев",
+              "en": "from US$61.80 for 1 month to US$231.75 for 12 months"
+            }
+          ],
+          [
+            {
+              "ru": "Транзитная (TR)",
+              "en": "Transit (TR)"
+            },
+            {
+              "ru": "3 дня, однократная",
+              "en": "3 days, single entry"
+            },
+            {
+              "ru": "2 251,84 сома (25,75 $)",
+              "en": "2,251.84 som (US$25.75)"
+            }
+          ],
+          [
+            {
+              "ru": "Срочное рассмотрение",
+              "en": "Fast review"
+            },
+            {
+              "ru": "туристическая на 1 месяц за 2 рабочих дня",
+              "en": "1-month tourist visa reviewed within 2 working days"
+            },
+            {
+              "ru": "13 511,03 сома (154,50 $)",
+              "en": "13,511.03 som (US$154.50)"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "p": {
+        "ru": "Эти суммы — государственный сбор на официальном портале. Агентства берут больше: к сбору они добавляют свою плату за услугу. Подать заявку можно самостоятельно, без посредника.",
+        "en": "These amounts are the state fee on the official portal. Agencies charge more because they add their own service fee. You can apply yourself, without an agent."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Какую визу выбрать",
+        "en": "Which visa to choose"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Туристическая (TS): поездка до 30 дней. Её нельзя получить, находясь в Кыргызстане.",
+          "en": "Tourist (TS): a trip of up to 30 days. It cannot be issued while you are in Kyrgyzstan."
+        },
+        {
+          "ru": "Деловая (B): до 90 дней для переговоров, конференций, спортивных событий и лечения по приглашению организации. Работать по ней нельзя.",
+          "en": "Business (B): up to 90 days for negotiations, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work."
+        },
+        {
+          "ru": "Транзитная (TR): до 3 дней, чтобы проехать через Кыргызстан в другую страну.",
+          "en": "Transit (TR): up to 3 days to travel through Kyrgyzstan to another country."
+        },
+        {
+          "ru": "Цифровой кочевник (DN): для специалистов в сфере IT и разработки программ, до 1 года ([гайд](/digital-nomad-status-kyrgyzstan-2026)).",
+          "en": "Digital Nomad (DN): for people working in IT and software development, up to 1 year ([guide](/digital-nomad-status-kyrgyzstan-2026))."
+        },
+        {
+          "ru": "Учёба (S): для студентов. Портал пишет, что учебную визу на срок до 1 года выдают уже на территории Кыргызстана тем, кто учится в зарегистрированном здесь учебном заведении. Цены учебной визы на портале при подаче из-за рубежа нет: как въехать на учёбу, уточняйте в своём вузе.",
+          "en": "Study (S): for students. The portal says a study visa of up to 1 year is issued inside Kyrgyzstan to people studying at an institution registered here. The portal shows no price for a study visa when applying from abroad: ask your university how to enter for study."
+        },
+        {
+          "ru": "Работа: для работы нужна не туристическая или деловая виза, а разрешение на работу. Как его получают, читайте в [гайде о работе](/work-permit-foreigners-kyrgyzstan-2026).",
+          "en": "Work: to work you need a work permit, not a tourist or business visa. See the [work guide](/work-permit-foreigners-kyrgyzstan-2026)."
+        }
+      ]
+    },
+    {
+      "h2": {
+        "ru": "Если вы живёте в ОАЭ или другой стране Залива",
+        "en": "If you live in the UAE or another Gulf country"
+      }
+    },
+    {
+      "p": {
+        "ru": "Портал пишет: есть упрощённая процедура и возможность получить туристическую визу до 1 месяца, если у вас есть карта резидента (вид на жительство) одной из стран: ОАЭ, Кувейт, Катар, Бруней, Оман, Бахрейн, Саудовская Аравия.",
+        "en": "The portal says there is a simplified procedure and the opportunity to obtain a tourist visa for up to 1 month if you hold a resident card (residence permit) of one of these countries: UAE, Kuwait, Qatar, Brunei, Oman, Bahrain, Saudi Arabia."
+      }
+    },
+    {
+      "p": {
+        "ru": "Что именно упрощено и выдают ли такую визу по прилёте, портал не объясняет. Безопаснее оформить электронную визу заранее.",
+        "en": "The portal does not explain what exactly is simplified, or whether this visa is issued on arrival. The safer route is to get the e-visa before you fly."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Как подать заявку",
+        "en": "How to apply"
+      }
+    },
+    {
+      "ol": [
+        {
+          "ru": "Откройте evisa.e-gov.kg → Apply for a visa. Выберите страну паспорта «India», тип паспорта Ordinary, вид визы и тип рассмотрения.",
+          "en": "Open evisa.e-gov.kg → Apply for a visa. Choose passport country \"India\", passport type Ordinary, the visa type and the service level."
+        },
+        {
+          "ru": "Заполните анкету на английском. Нужны паспорт, фото и банковская карта. Паспорт должен действовать ещё минимум 6 месяцев после окончания визы, в нём должно быть не меньше 2 чистых страниц.",
+          "en": "Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 blank pages."
+        },
+        {
+          "ru": "Подтвердите заявку кодом из письма в течение 72 часов.",
+          "en": "Confirm the application with the code from the email within 72 hours."
+        },
+        {
+          "ru": "Проверьте всё и оплатите картой. Карта может быть не на ваше имя, но должна работать для международных платежей.",
+          "en": "Check everything and pay by card. The card does not have to be in your name, but it must work for international payments."
+        },
+        {
+          "ru": "Распечатайте одобренную визу по ссылке с портала. На ней есть QR-код.",
+          "en": "Print the approved visa from the portal link. It has a QR code."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Подробно о шагах, возврате заявки и пунктах въезда — в [гайде об электронной визе](/evisa-kyrgyzstan).",
+        "en": "Step-by-step details, what to do if the application is sent back, and the entry points are in our [e-visa guide](/evisa-kyrgyzstan)."
+      }
+    },
+    {
+      "note": {
+        "ru": "Покупайте билеты после одобрения визы. При ошибке в анкете визу отклоняют, а сбор не возвращают.",
+        "en": "Buy tickets after the visa is approved. A mistake in the form leads to refusal, and the fee is not refunded."
+      }
+    },
+    {
+      "h2": {
+        "ru": "После приезда: регистрация",
+        "en": "After arrival: registration"
+      }
+    },
+    {
+      "p": {
+        "ru": "На странице «Важная информация» портал пишет, что иностранцы, кроме граждан стран из особого списка, должны зарегистрироваться по месту пребывания в течение 5 рабочих дней после въезда. Индии в списке освобождённых стран в наших источниках нет.",
+        "en": "On its Important information page the portal says foreigners, except citizens of countries on a special list, must register at their place of stay within 5 working days of entry. India is not on the exempt list in the sources we checked."
+      }
+    },
+    {
+      "p": {
+        "ru": "Если вы живёте в гостинице, регистрацией обычно занимается она. Если снимаете квартиру, читайте [гайд о регистрации после аренды](/register-after-renting-bishkek-2026).",
+        "en": "If you stay in a hotel, the hotel usually handles registration. If you rent a flat, read our [guide to registering after renting](/register-after-renting-bishkek-2026)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Если нужно остаться дольше",
+        "en": "If you need to stay longer"
+      }
+    },
+    {
+      "p": {
+        "ru": "Туристическую визу нельзя получить, находясь в Кыргызстане. Если срок визы закончился, а вы ещё в стране, это нарушение: читайте [гайд о просрочке](/overstay-kyrgyzstan-2026). Для долгого пребывания нужен другой документ: деловая или учебная виза, разрешение на работу или [вид на жительство](/residence-permit-kyrgyzstan).",
+        "en": "A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the [overstay guide](/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a [residence permit](/residence-permit-kyrgyzstan)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Чего мы не нашли",
+        "en": "What we did not find"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Выдают ли визу по прилёте в аэропорту Манас. На портале об этом не сказано.",
+          "en": "Whether a visa is issued on arrival at Manas airport. The portal does not say."
+        },
+        {
+          "ru": "Цену учебной визы и визы для работы при подаче из-за рубежа.",
+          "en": "The price of a study or work visa when applying from abroad."
+        },
+        {
+          "ru": "Новее ли правило о регистрации за 5 рабочих дней, чем порядок регистрации от 23.09.2026. Если сомневаетесь, регистрируйтесь в первые дни.",
+          "en": "Whether the 5-working-day registration rule on the portal reflects the registration procedure of 23 September 2026. If unsure, register in your first days."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Портал электронной визы МИД КР: «Нужна ли мне виза?» (выбор страны India)",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "note": "режим для обычного, служебного и дипломатического паспорта; упрощённая процедура для резидентов стран Залива; регистрация"
+    },
+    {
+      "title": "Портал электронной визы МИД КР: подача заявки (виды виз и цены)",
+      "url": "https://www.evisa.e-gov.kg/step_1.php?lng=en",
+      "note": "цены показаны при выборе страны паспорта, 06.12.2026"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "ru": "Гайд опубликован. Цены и условия сверены с порталом evisa.e-gov.kg.",
+      "en": "Guide published. Prices and rules checked on the evisa.e-gov.kg portal."
+    }
+  ]
+}
