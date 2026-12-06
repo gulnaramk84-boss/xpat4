@@ -1407,6 +1407,60 @@ Sources:
 
 ---
 
+## Entry ban in Kyrgyzstan: after an overstay, expulsion, and what the security service proposes
+
+URL: https://xpat4.org/en/entry-ban-kyrgyzstan-foreigners-2026  
+Russian: https://xpat4.org/entry-ban-kyrgyzstan-foreigners-2026  
+Last checked: 2026-12-06
+  
+Status of the rules described: in_force
+
+What already applies (refusal of visa-free entry after an overstay, resolution No. 602) and what is only proposed (bans of 2, 5 and 10 years). How to find out whether you have a restriction and what to do.
+
+Situation: I overstayed or was expelled and want to know whether I will be let back in
+Who it is for: For people who once exceeded their stay in Kyrgyzstan, received an order to leave, or fear being refused at the border.
+
+Short answer:
+- Since September 2026, people who exceeded their stay are refused visa-free entry (resolution No. 602). You can still enter on a visa or another document.
+- The EISUM system counts the stay: the end of the previous period is the date of your last exit.
+- Bans of 2, 5 and 10 years and expulsion without a court are so far only in a draft by the security service, not in law.
+- We found no official online service for checking an entry ban.
+
+### What applies now
+
+Cabinet resolution No. 602 of 7 September 2026 amended the rules on the stay of foreigners. If a foreigner exceeded the permitted stay, at the next entry they will be refused border crossing under the visa-free regime. To enter you need documents that give the right to enter and stay, such as a visa. Economist.kg reports this citing the publication of the resolution in Erkin-Too on 8 September. The resolution takes effect 10 days after official publication.
+
+The stay is now calculated by the automated EISUM system. The end of the previous period is the date of your last exit from Kyrgyzstan. So the system keeps the count, not the stamp in your passport: check your dates with the stay counter (https://xpat4.org/en/stay-counter).
+
+A separate exception covers spouses and minor children of citizens of Kyrgyzstan. If they exceeded their stay, they may enter once with documents proving the relationship. After entry they have 30 working days to legalise their status. Foreigners who stayed beyond the limit can also apply for a residence permit in the general procedure.
+
+### What is still only a draft
+
+On 30 November 2026 24.kg reported that the State Committee for National Security put amendments to the law «On external migration» up for public discussion. It is a draft, not a rule in force. It proposes the following. An entry ban of 10 years on national security grounds and of 5 years on public order grounds. After a violation of the stay rules, the foreigner gets an order to fix the violation. If they do not comply within 30 days of receiving it, they can be expelled by a court decision. For such an offence the entry ban would be two years.
+
+Separately, the draft proposes expelling a foreigner without a court when their stay threatens national security. The person is told to leave, but the information behind the decision is not disclosed. The decision can be appealed, but an appeal does not suspend it. The authorities could review earlier bans if circumstances change. Whether the draft has been adopted, and in what form, we do not know as of 6 December.
+
+### What already applies to an overstay
+
+Under the Code of Offences, violating the stay terms and rules carries a fine, and if the order is not carried out within 30 days the foreigner is expelled. The amounts and procedure are in the guide on overstaying (https://xpat4.org/en/overstay-kyrgyzstan-2026). Under resolution No. 602 the refusal of visa-free entry follows from the overstay itself: the publication names no separate ban decision for it.
+
+### How to find out whether you have a restriction
+
+We found no official online service where a foreigner can check an entry ban for Kyrgyzstan. Do not confuse it with the exit-ban checks for debtors or with entry-ban lists for Russia: those are different systems. Our advice, not a legal rule: if you exceeded your stay before or received an order, do not buy a ticket blindly. Send a written request to the migration service, and ask the body that issued any expulsion decision for a copy. The hotline the media quote for permits and the single permit is 1966.
+
+### What to do if you fear a refusal
+
+- If you exceeded the period, arrange a document that gives the right to enter in advance: a visa via the portal (https://xpat4.org/en/evisa-kyrgyzstan) or another permit document.
+- Keep copies of documents about the earlier stay: the protocol, the fine receipt, the order to fix the violation.
+- If you are the spouse or child of a citizen of Kyrgyzstan, take the marriage or birth certificate: it is the basis for a single entry.
+- Follow the fate of the security service draft: if adopted, ban periods and expulsion procedure will change. We will update this guide.
+
+Sources:
+- Economist.kg: просрочившим срок иностранцам ограничат въезд (08.09.2026): https://economist.kg/society/2026/09/08/inostrantsy-prosrochka-ogranichenie-vezda/
+- 24.kg: ГКНБ предложил выдворять иностранцев без решения суда (30.11.2026): https://24.kg/article/gknb-predlozhil-vydvoryat-inostrancev-iz-kyrgyzstana-bez-resheniya-suda
+
+---
+
 ## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
 
 URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  
