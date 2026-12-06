@@ -104,9 +104,13 @@ for (const s of sections) {
   const slug = s.hub.slice(1);
   if (!fs.existsSync(file(slug))) { console.warn('No section page yet: ' + s.hub); continue; }
   const before = read(file(slug));
-  const pages = s.pages.filter(exists);
+  // optional "countries": shown first as "Visa by citizenship", then left out of the main list
+  const countries = (s.countries || []).filter(exists);
+  const pages = s.pages.filter(exists).filter((p) => !countries.includes(p));
   const H = { ru: 'Гайды раздела', en: 'Guides in this section', zh: '本栏目指南' };
-  const block = `<section class="xs-sec xs-sec-hub-list" aria-label="${esc(s.ru)}">${STYLE}<h2${dataAttrs(H)}>${H.ru}</h2>${list(pages)}</section>`;
+  const HC = { ru: 'Виза по гражданству', en: 'Visa by citizenship', zh: '按国籍查签证' };
+  const byCountry = countries.length ? `<h2${dataAttrs(HC)}>${HC.ru}</h2>${list(countries)}<h2 style="margin-top:40px"${dataAttrs(H)}>${H.ru}</h2>` : `<h2${dataAttrs(H)}>${H.ru}</h2>`;
+  const block = `<section class="xs-sec xs-sec-hub-list" aria-label="${esc(s.ru)}">${STYLE}${byCountry}${list(pages)}</section>`;
   const html = put(before, 'section-guides', block, (h, b) => {
     const hero = h.indexOf('class="page-hero"');
     const at = hero >= 0 ? endOf(h, h.lastIndexOf('<div', hero), 'div') : h.indexOf('<main id="main">') + '<main id="main">'.length;
