@@ -1,0 +1,15 @@
+{
+  "_readme": "Два рекламных слота в каждом визовом гайде (category=visa). Слот 1: карточка проекта (magnit|resumelink|fundan|ratekit) перед h2 ближе к середине текста; проект выбирается в bySlug или default. Слот 2: приглашение рекламодателю со ссылкой на /contact в конце текста. Когда появится рекламодатель: в sponsors добавить для slug (или default) объект {url, title:{ru,en,zh}, desc:{ru,en,zh}}; карточка проекта заменится его карточкой с пометкой Реклама (rel=sponsored). После правки пересобрать визовые гайды.",
+  "default": {
+    "project": "magnit"
+  },
+  "bySlug": {
+    "study-in-kyrgyzstan-student-visa-registration-2026": {
+      "project": "magnit"
+    }
+  },
+  "sponsors": {},
+  "extraSlugs": [
+    "study-in-kyrgyzstan-student-visa-registration-2026"
+  ]
+}

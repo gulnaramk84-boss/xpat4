@@ -42,48 +42,6 @@
     "sources": 4
   },
   {
-    "slug": "study-in-kyrgyzstan-student-visa-registration-2026",
-    "date": "2026-12-06",
-    "category": "work",
-    "title_ru": "Учёба в Кыргызстане: студенческая виза S и регистрация студента",
-    "title_en": "Studying in Kyrgyzstan: the S student visa and student registration",
-    "summary_ru": "Как иностранцу получить студенческую визу S: приглашение от вуза или Центра приёма иностранных студентов, заявка на портале МИД, регистрация после приезда. Что изменилось осенью 2026 и чего мы не нашли.",
-    "summary_en": "How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign Ministry portal, registration after arrival. What changed in autumn 2026 and what we could not find.",
-    "guide": {
-      "num": 20,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "Я поступаю в вуз в Кыргызстане и мне нужна студенческая виза",
-        "en": "I am enrolling at a university in Kyrgyzstan and need a student visa"
-      },
-      "who": {
-        "ru": "Абитуриентам и студентам-иностранцам, которым нужна виза, и их родителям.",
-        "en": "Applicants and foreign students who need a visa, and their parents."
-      },
-      "short": [
-        {
-          "ru": "Учебная виза называется S. Подают на портале evisa.e-gov.kg, но сначала нужно приглашение: от вуза, а с осени 2026 его выдаёт и Центр приёма иностранных студентов.",
-          "en": "The study visa is type S. You apply on evisa.e-gov.kg, but first you need an invitation: from the university, and since autumn 2026 also from the Center for Admission of Foreign Students."
-        },
-        {
-          "ru": "После приезда студента нужно зарегистрировать. Обычно это делает международный отдел вуза. Выезд на 30 дней и больше аннулирует регистрацию.",
-          "en": "After arrival the student must be registered. The university's international office usually does it. Leaving for 30 days or more cancels the registration."
-        },
-        {
-          "ru": "Работать по студенческой визе нельзя, пишет вуз, чью страницу мы читали. Сменить тип визы внутри страны тоже нельзя.",
-          "en": "The university page we read says you may not work on a student visa. You also cannot change the visa type inside the country."
-        },
-        {
-          "ru": "Прежде чем платить, проверьте, что у вуза есть лицензия и госаккредитация. Студентам неаккредитованных медвузов дали 30 дней на перевод.",
-          "en": "Before you pay, check that the university is licensed and accredited. Students of non-accredited medical schools were given 30 days to transfer."
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 6
-  },
-  {
     "slug": "check-kyrgyzstan-evisa-status-online",
     "date": "2026-12-06",
     "category": "visa",
@@ -126,99 +84,41 @@
     "sources": 4
   },
   {
-    "slug": "kyrgyzstan-visa-for-indian-citizens",
+    "slug": "entry-ban-kyrgyzstan-foreigners-2026",
     "date": "2026-12-06",
     "category": "visa",
-    "title_ru": "Виза в Кыргызстан для граждан Индии: цена, сроки, как подать",
-    "title_en": "Kyrgyzstan visa for Indian citizens: price, length, how to apply",
-    "summary_ru": "Гражданам Индии нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
-    "summary_en": "Citizens of India need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
-    "title_zh": "印度公民吉尔吉斯斯坦签证：费用、期限与申请方法",
-    "summary_zh": "印度公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "title_ru": "Запрет на въезд в Кыргызстан: после просрочки, выдворения и что в проекте ГКНБ",
+    "title_en": "Entry ban in Kyrgyzstan: after an overstay, expulsion, and what the security service proposes",
+    "summary_ru": "Что уже действует (отказ в безвизовом въезде после просрочки, постановление № 602) и что только предлагают (запрет на 2, 5 и 10 лет). Как узнать, есть ли ограничение, и что делать.",
+    "summary_en": "What already applies (refusal of visa-free entry after an overstay, resolution No. 602) and what is only proposed (bans of 2, 5 and 10 years). How to find out whether you have a restriction and what to do.",
     "guide": {
-      "num": 13,
+      "num": 22,
       "group": "stay",
       "status": "in_force",
       "situation": {
-        "ru": "У меня паспорт Индии, я еду в Кыргызстан",
-        "en": "I hold a passport of India and I am going to Kyrgyzstan",
-        "zh": "我持印度护照，要去吉尔吉斯斯坦"
+        "ru": "Я просрочил пребывание или меня выдворяли, и хочу знать, пустят ли меня обратно",
+        "en": "I overstayed or was expelled and want to know whether I will be let back in"
       },
       "who": {
-        "ru": "Гражданам Индии: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
-        "en": "Citizens of India: tourists, business visitors, people in transit and remote workers.",
-        "zh": "印度公民：游客、商务访客、过境旅客和远程工作者。"
+        "ru": "Тем, кто когда-то превысил срок в Кыргызстане, получил предписание или опасается отказа на границе.",
+        "en": "For people who once exceeded their stay in Kyrgyzstan, received an order to leave, or fear being refused at the border."
       },
       "short": [
         {
-          "ru": "Да, с обычным паспортом Индии нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
-          "en": "Yes, with an ordinary Indian passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
-          "zh": "需要，持印度普通护照需要签证。没有免签，也没有简化签证制度。"
+          "ru": "С сентября 2026 года тем, кто превысил срок, откажут во въезде по безвизовому режиму (постановление № 602). Въехать можно по визе или другому документу.",
+          "en": "Since September 2026, people who exceeded their stay are refused visa-free entry (resolution No. 602). You can still enter on a visa or another document."
         },
         {
-          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
-          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
-          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+          "ru": "Срок считает система ЕИСУМ: концом прошлого периода считается дата последнего выезда.",
+          "en": "The EISUM system counts the stay: the end of the previous period is the date of your last exit."
         },
         {
-          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
-          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
-          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+          "ru": "Запреты на 2, 5 и 10 лет и выдворение без суда пока только в проекте ГКНБ, не в законе.",
+          "en": "Bans of 2, 5 and 10 years and expulsion without a court are so far only in a draft by the security service, not in law."
         },
         {
-          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
-          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
-          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 2
-  },
-  {
-    "slug": "kyrgyzstan-visa-for-pakistani-citizens",
-    "date": "2026-12-06",
-    "category": "visa",
-    "title_ru": "Виза в Кыргызстан для граждан Пакистана: цена, сроки, как подать",
-    "title_en": "Kyrgyzstan visa for Pakistani citizens: price, length, how to apply",
-    "summary_ru": "Гражданам Пакистана нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
-    "summary_en": "Citizens of Pakistan need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
-    "title_zh": "巴基斯坦公民吉尔吉斯斯坦签证：费用、期限与申请方法",
-    "summary_zh": "巴基斯坦公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
-    "guide": {
-      "num": 14,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "У меня паспорт Пакистана, я еду в Кыргызстан",
-        "en": "I hold a passport of Pakistan and I am going to Kyrgyzstan",
-        "zh": "我持巴基斯坦护照，要去吉尔吉斯斯坦"
-      },
-      "who": {
-        "ru": "Гражданам Пакистана: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
-        "en": "Citizens of Pakistan: tourists, business visitors, people in transit and remote workers.",
-        "zh": "巴基斯坦公民：游客、商务访客、过境旅客和远程工作者。"
-      },
-      "short": [
-        {
-          "ru": "Да, с обычным паспортом Пакистана нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
-          "en": "Yes, with an ordinary Pakistani passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
-          "zh": "需要，持巴基斯坦普通护照需要签证。没有免签，也没有简化签证制度。"
-        },
-        {
-          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
-          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
-          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
-        },
-        {
-          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
-          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
-          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
-        },
-        {
-          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
-          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
-          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
+          "ru": "Официального онлайн-сервиса проверки запрета на въезд мы не нашли.",
+          "en": "We found no official online service for checking an entry ban."
         }
       ]
     },
@@ -254,6 +154,101 @@
           "ru": "Да, с обычным паспортом Бангладеш нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
           "en": "Yes, with an ordinary Bangladeshi passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
           "zh": "需要，持孟加拉国普通护照需要签证。没有免签，也没有简化签证制度。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        },
+        {
+          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
+          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
+          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-chinese-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Китая: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Chinese citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Китая с обычным паспортом нужна виза, без визы — только в тургруппе до 21 дня. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Chinese citizens with an ordinary passport need a visa; visa-free entry is only for tour groups, up to 21 days. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "中国公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "持普通护照的中国公民需要签证，只有旅游团可免签最长21天。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 17,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Китая, я еду в Кыргызстан",
+        "en": "I hold a passport of China and I am going to Kyrgyzstan",
+        "zh": "我持中国护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Китая: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of China: tourists, business visitors, people in transit and remote workers.",
+        "zh": "中国公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "С обычным паспортом Китая нужна виза. Без визы можно приехать только в организованной туристической группе — до 21 дня.",
+          "en": "With an ordinary Chinese passport you need a visa. Without a visa you can come only in an organised tour group, for up to 21 days.",
+          "zh": "持中国普通护照需要签证。只有参加有组织的旅游团才能免签入境，最长21天。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 4
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-egyptian-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Египта: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Egyptian citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Египта нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Egypt need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "埃及公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "埃及公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 28,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Египта, я еду в Кыргызстан",
+        "en": "I hold a passport of Egypt and I am going to Kyrgyzstan",
+        "zh": "我持埃及护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Египта: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Egypt: tourists, business visitors, people in transit and remote workers.",
+        "zh": "埃及公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, с обычным паспортом Египта нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Egyptian passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持埃及普通护照需要签证。没有免签，也没有简化签证制度。"
         },
         {
           "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
@@ -326,179 +321,34 @@
     "sources": 3
   },
   {
-    "slug": "kyrgyzstan-visa-for-chinese-citizens",
+    "slug": "kyrgyzstan-visa-for-indian-citizens",
     "date": "2026-12-06",
     "category": "visa",
-    "title_ru": "Виза в Кыргызстан для граждан Китая: цена, сроки, как подать",
-    "title_en": "Kyrgyzstan visa for Chinese citizens: price, length, how to apply",
-    "summary_ru": "Гражданам Китая с обычным паспортом нужна виза, без визы — только в тургруппе до 21 дня. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
-    "summary_en": "Chinese citizens with an ordinary passport need a visa; visa-free entry is only for tour groups, up to 21 days. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
-    "title_zh": "中国公民吉尔吉斯斯坦签证：费用、期限与申请方法",
-    "summary_zh": "持普通护照的中国公民需要签证，只有旅游团可免签最长21天。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "title_ru": "Виза в Кыргызстан для граждан Индии: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Indian citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Индии нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of India need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "印度公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "印度公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
     "guide": {
-      "num": 17,
+      "num": 13,
       "group": "stay",
       "status": "in_force",
       "situation": {
-        "ru": "У меня паспорт Китая, я еду в Кыргызстан",
-        "en": "I hold a passport of China and I am going to Kyrgyzstan",
-        "zh": "我持中国护照，要去吉尔吉斯斯坦"
+        "ru": "У меня паспорт Индии, я еду в Кыргызстан",
+        "en": "I hold a passport of India and I am going to Kyrgyzstan",
+        "zh": "我持印度护照，要去吉尔吉斯斯坦"
       },
       "who": {
-        "ru": "Гражданам Китая: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
-        "en": "Citizens of China: tourists, business visitors, people in transit and remote workers.",
-        "zh": "中国公民：游客、商务访客、过境旅客和远程工作者。"
+        "ru": "Гражданам Индии: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of India: tourists, business visitors, people in transit and remote workers.",
+        "zh": "印度公民：游客、商务访客、过境旅客和远程工作者。"
       },
       "short": [
         {
-          "ru": "С обычным паспортом Китая нужна виза. Без визы можно приехать только в организованной туристической группе — до 21 дня.",
-          "en": "With an ordinary Chinese passport you need a visa. Without a visa you can come only in an organised tour group, for up to 21 days.",
-          "zh": "持中国普通护照需要签证。只有参加有组织的旅游团才能免签入境，最长21天。"
-        },
-        {
-          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
-          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
-          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
-        },
-        {
-          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
-          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
-          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 4
-  },
-  {
-    "slug": "kyrgyzstan-visa-for-uzbek-citizens",
-    "date": "2026-12-06",
-    "category": "visa",
-    "title_ru": "Нужна ли виза в Кыргызстан гражданам Узбекистана: 60 дней без визы",
-    "title_en": "Do Uzbek citizens need a visa for Kyrgyzstan? 60 days visa-free",
-    "summary_ru": "Гражданам Узбекистана виза не нужна: до 60 дней в каждые 120 дней. Что делать, если нужно остаться дольше, сколько стоит виза и где проверить правила. По порталу МИД evisa.e-gov.kg и постановлению № 855.",
-    "summary_en": "Uzbek citizens do not need a visa: up to 60 days in every 120 days. What to do if you need to stay longer, what a visa costs and where to check the rules. Based on the evisa.e-gov.kg portal and resolution No. 855.",
-    "title_zh": "乌兹别克斯坦公民去吉尔吉斯斯坦需要签证吗？免签60天",
-    "summary_zh": "乌兹别克斯坦公民免签：每120天内最多60天。需要停留更久怎么办、签证多少钱、在哪里核实规定。依据 evisa.e-gov.kg 和第855号决议。",
-    "guide": {
-      "num": 18,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "У меня паспорт Узбекистана, я еду в Кыргызстан",
-        "en": "I hold an Uzbek passport and I am going to Kyrgyzstan",
-        "zh": "我持乌兹别克斯坦护照，要去吉尔吉斯斯坦"
-      },
-      "who": {
-        "ru": "Гражданам Узбекистана: тем, кто едет в гости, по делам, на учёбу или на работу.",
-        "en": "Uzbek citizens travelling to visit, on business, to study or to work.",
-        "zh": "前往探亲、出差、学习或工作的乌兹别克斯坦公民。"
-      },
-      "short": [
-        {
-          "ru": "Виза не нужна: можно находиться до 60 дней в каждые 120 дней.",
-          "en": "No visa needed: you may stay up to 60 days in every 120 days.",
-          "zh": "免签：每120天内最多停留60天。"
-        },
-        {
-          "ru": "Выезд и повторный въезд счёт не обнуляют: считаются все дни в стране за последние 120 дней.",
-          "en": "Leaving and coming back does not reset the count: all days in the country in the last 120 days are counted.",
-          "zh": "出境再入境不会清零：计算过去120天内在境内的所有天数。"
-        },
-        {
-          "ru": "Работать без разрешения нельзя: Узбекистан не входит в ЕАЭС.",
-          "en": "You cannot work without a permit: Uzbekistan is not in the EAEU.",
-          "zh": "没有许可不能工作：乌兹别克斯坦不是欧亚经济联盟成员。"
-        },
-        {
-          "ru": "Если 60 дней мало, нужен другой документ. Виза для граждан Узбекистана на портале стоит 10,30 $.",
-          "en": "If 60 days is not enough, you need another document. On the portal a visa for Uzbek citizens costs US$10.30.",
-          "zh": "如果60天不够，需要其他证件。网站上乌兹别克斯坦公民的签证费为10.30美元。"
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 4
-  },
-  {
-    "slug": "kyrgyzstan-visa-for-sri-lankan-citizens",
-    "date": "2026-12-06",
-    "category": "visa",
-    "title_ru": "Виза в Кыргызстан для граждан Шри-Ланки: цена, сроки, как подать",
-    "title_en": "Kyrgyzstan visa for Sri Lankan citizens: price, length, how to apply",
-    "summary_ru": "Гражданам Шри-Ланки нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
-    "summary_en": "Citizens of Sri Lanka need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
-    "title_zh": "斯里兰卡公民吉尔吉斯斯坦签证：费用、期限与申请方法",
-    "summary_zh": "斯里兰卡公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
-    "guide": {
-      "num": 24,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "У меня паспорт Шри-Ланки, я еду в Кыргызстан",
-        "en": "I hold a passport of Sri Lanka and I am going to Kyrgyzstan",
-        "zh": "我持斯里兰卡护照，要去吉尔吉斯斯坦"
-      },
-      "who": {
-        "ru": "Гражданам Шри-Ланки: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
-        "en": "Citizens of Sri Lanka: tourists, business visitors, people in transit and remote workers.",
-        "zh": "斯里兰卡公民：游客、商务访客、过境旅客和远程工作者。"
-      },
-      "short": [
-        {
-          "ru": "Да, с обычным паспортом Шри-Ланки нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
-          "en": "Yes, with an ordinary Sri Lankan passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
-          "zh": "需要，持斯里兰卡普通护照需要签证。没有免签，也没有简化签证制度。"
-        },
-        {
-          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
-          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
-          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
-        },
-        {
-          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
-          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
-          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
-        },
-        {
-          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
-          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
-          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 2
-  },
-  {
-    "slug": "kyrgyzstan-visa-for-nepali-citizens",
-    "date": "2026-12-06",
-    "category": "visa",
-    "title_ru": "Виза в Кыргызстан для граждан Непала: цена, сроки, как подать",
-    "title_en": "Kyrgyzstan visa for Nepali citizens: price, length, how to apply",
-    "summary_ru": "Гражданам Непала нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
-    "summary_en": "Citizens of Nepal need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
-    "title_zh": "尼泊尔公民吉尔吉斯斯坦签证：费用、期限与申请方法",
-    "summary_zh": "尼泊尔公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
-    "guide": {
-      "num": 25,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "У меня паспорт Непала, я еду в Кыргызстан",
-        "en": "I hold a passport of Nepal and I am going to Kyrgyzstan",
-        "zh": "我持尼泊尔护照，要去吉尔吉斯斯坦"
-      },
-      "who": {
-        "ru": "Гражданам Непала: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
-        "en": "Citizens of Nepal: tourists, business visitors, people in transit and remote workers.",
-        "zh": "尼泊尔公民：游客、商务访客、过境旅客和远程工作者。"
-      },
-      "short": [
-        {
-          "ru": "Да, с обычным паспортом Непала нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
-          "en": "Yes, with an ordinary Nepali passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
-          "zh": "需要，持尼泊尔普通护照需要签证。没有免签，也没有简化签证制度。"
+          "ru": "Да, с обычным паспортом Индии нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Indian passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持印度普通护照需要签证。没有免签，也没有简化签证制度。"
         },
         {
           "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
@@ -611,34 +461,34 @@
     "sources": 2
   },
   {
-    "slug": "kyrgyzstan-visa-for-egyptian-citizens",
+    "slug": "kyrgyzstan-visa-for-nepali-citizens",
     "date": "2026-12-06",
     "category": "visa",
-    "title_ru": "Виза в Кыргызстан для граждан Египта: цена, сроки, как подать",
-    "title_en": "Kyrgyzstan visa for Egyptian citizens: price, length, how to apply",
-    "summary_ru": "Гражданам Египта нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
-    "summary_en": "Citizens of Egypt need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
-    "title_zh": "埃及公民吉尔吉斯斯坦签证：费用、期限与申请方法",
-    "summary_zh": "埃及公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "title_ru": "Виза в Кыргызстан для граждан Непала: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Nepali citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Непала нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Nepal need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "尼泊尔公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "尼泊尔公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
     "guide": {
-      "num": 28,
+      "num": 25,
       "group": "stay",
       "status": "in_force",
       "situation": {
-        "ru": "У меня паспорт Египта, я еду в Кыргызстан",
-        "en": "I hold a passport of Egypt and I am going to Kyrgyzstan",
-        "zh": "我持埃及护照，要去吉尔吉斯斯坦"
+        "ru": "У меня паспорт Непала, я еду в Кыргызстан",
+        "en": "I hold a passport of Nepal and I am going to Kyrgyzstan",
+        "zh": "我持尼泊尔护照，要去吉尔吉斯斯坦"
       },
       "who": {
-        "ru": "Гражданам Египта: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
-        "en": "Citizens of Egypt: tourists, business visitors, people in transit and remote workers.",
-        "zh": "埃及公民：游客、商务访客、过境旅客和远程工作者。"
+        "ru": "Гражданам Непала: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Nepal: tourists, business visitors, people in transit and remote workers.",
+        "zh": "尼泊尔公民：游客、商务访客、过境旅客和远程工作者。"
       },
       "short": [
         {
-          "ru": "Да, с обычным паспортом Египта нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
-          "en": "Yes, with an ordinary Egyptian passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
-          "zh": "需要，持埃及普通护照需要签证。没有免签，也没有简化签证制度。"
+          "ru": "Да, с обычным паспортом Непала нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Nepali passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持尼泊尔普通护照需要签证。没有免签，也没有简化签证制度。"
         },
         {
           "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
@@ -706,6 +556,106 @@
     "sources": 2
   },
   {
+    "slug": "kyrgyzstan-visa-for-pakistani-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Пакистана: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Pakistani citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Пакистана нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Pakistan need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "巴基斯坦公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "巴基斯坦公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 14,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Пакистана, я еду в Кыргызстан",
+        "en": "I hold a passport of Pakistan and I am going to Kyrgyzstan",
+        "zh": "我持巴基斯坦护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Пакистана: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Pakistan: tourists, business visitors, people in transit and remote workers.",
+        "zh": "巴基斯坦公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, с обычным паспортом Пакистана нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Pakistani passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持巴基斯坦普通护照需要签证。没有免签，也没有简化签证制度。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        },
+        {
+          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
+          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
+          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
+    "slug": "kyrgyzstan-visa-for-sri-lankan-citizens",
+    "date": "2026-12-06",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан Шри-Ланки: цена, сроки, как подать",
+    "title_en": "Kyrgyzstan visa for Sri Lankan citizens: price, length, how to apply",
+    "summary_ru": "Гражданам Шри-Ланки нужна виза. Её оформляют онлайн на портале МИД: туристическая на 1 месяц стоит 51,50 $, рассмотрение 5 рабочих дней. Цены и условия по официальному порталу evisa.e-gov.kg.",
+    "summary_en": "Citizens of Sri Lanka need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.",
+    "title_zh": "斯里兰卡公民吉尔吉斯斯坦签证：费用、期限与申请方法",
+    "summary_zh": "斯里兰卡公民需要签证。可在外交部网站在线办理：1个月旅游签证51.50美元，审理5个工作日。价格和规定来自官方网站 evisa.e-gov.kg。",
+    "guide": {
+      "num": 24,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт Шри-Ланки, я еду в Кыргызстан",
+        "en": "I hold a passport of Sri Lanka and I am going to Kyrgyzstan",
+        "zh": "我持斯里兰卡护照，要去吉尔吉斯斯坦"
+      },
+      "who": {
+        "ru": "Гражданам Шри-Ланки: туристам, участникам деловых встреч, тем, кто едет транзитом или работает удалённо.",
+        "en": "Citizens of Sri Lanka: tourists, business visitors, people in transit and remote workers.",
+        "zh": "斯里兰卡公民：游客、商务访客、过境旅客和远程工作者。"
+      },
+      "short": [
+        {
+          "ru": "Да, с обычным паспортом Шри-Ланки нужна виза. Безвиза нет, упрощённого визового режима тоже нет.",
+          "en": "Yes, with an ordinary Sri Lankan passport you need a visa. There is no visa-free entry and no facilitated visa regime.",
+          "zh": "需要，持斯里兰卡普通护照需要签证。没有免签，也没有简化签证制度。"
+        },
+        {
+          "ru": "Визу оформляют онлайн на evisa.e-gov.kg. Туристическая на 1 месяц: 51,50 $ за однократную и 61,80 $ за многократную.",
+          "en": "Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.",
+          "zh": "在 evisa.e-gov.kg 网上申请。1个月旅游签证单次入境51.50美元，多次入境61.80美元。"
+        },
+        {
+          "ru": "Обычное рассмотрение занимает 5 рабочих дней. Рассмотрение за 2 рабочих дня стоит 154,50 $. Деньги не возвращают даже при отказе.",
+          "en": "Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.",
+          "zh": "普通审理需5个工作日。2个工作日内加急审理费用为154.50美元。即使被拒签，费用也不退还。"
+        },
+        {
+          "ru": "Если у вас есть вид на жительство ОАЭ, Кувейта, Катара, Омана, Бахрейна, Саудовской Аравии или Брунея, туристическую визу до 1 месяца можно получить по упрощённой процедуре.",
+          "en": "If you hold a residence card of the UAE, Kuwait, Qatar, Oman, Bahrain, Saudi Arabia or Brunei, there is a simplified procedure for a tourist visa of up to 1 month.",
+          "zh": "如果您持有阿联酋、科威特、卡塔尔、阿曼、巴林、沙特阿拉伯或文莱的居留卡，可通过简化程序获得最长1个月的旅游签证。"
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 2
+  },
+  {
     "slug": "kyrgyzstan-visa-for-uae-gulf-residents-2026",
     "date": "2026-12-06",
     "category": "visa",
@@ -748,46 +698,96 @@
     "sources": 3
   },
   {
-    "slug": "entry-ban-kyrgyzstan-foreigners-2026",
+    "slug": "kyrgyzstan-visa-for-uzbek-citizens",
     "date": "2026-12-06",
     "category": "visa",
-    "title_ru": "Запрет на въезд в Кыргызстан: после просрочки, выдворения и что в проекте ГКНБ",
-    "title_en": "Entry ban in Kyrgyzstan: after an overstay, expulsion, and what the security service proposes",
-    "summary_ru": "Что уже действует (отказ в безвизовом въезде после просрочки, постановление № 602) и что только предлагают (запрет на 2, 5 и 10 лет). Как узнать, есть ли ограничение, и что делать.",
-    "summary_en": "What already applies (refusal of visa-free entry after an overstay, resolution No. 602) and what is only proposed (bans of 2, 5 and 10 years). How to find out whether you have a restriction and what to do.",
+    "title_ru": "Нужна ли виза в Кыргызстан гражданам Узбекистана: 60 дней без визы",
+    "title_en": "Do Uzbek citizens need a visa for Kyrgyzstan? 60 days visa-free",
+    "summary_ru": "Гражданам Узбекистана виза не нужна: до 60 дней в каждые 120 дней. Что делать, если нужно остаться дольше, сколько стоит виза и где проверить правила. По порталу МИД evisa.e-gov.kg и постановлению № 855.",
+    "summary_en": "Uzbek citizens do not need a visa: up to 60 days in every 120 days. What to do if you need to stay longer, what a visa costs and where to check the rules. Based on the evisa.e-gov.kg portal and resolution No. 855.",
+    "title_zh": "乌兹别克斯坦公民去吉尔吉斯斯坦需要签证吗？免签60天",
+    "summary_zh": "乌兹别克斯坦公民免签：每120天内最多60天。需要停留更久怎么办、签证多少钱、在哪里核实规定。依据 evisa.e-gov.kg 和第855号决议。",
     "guide": {
-      "num": 22,
+      "num": 18,
       "group": "stay",
       "status": "in_force",
       "situation": {
-        "ru": "Я просрочил пребывание или меня выдворяли, и хочу знать, пустят ли меня обратно",
-        "en": "I overstayed or was expelled and want to know whether I will be let back in"
+        "ru": "У меня паспорт Узбекистана, я еду в Кыргызстан",
+        "en": "I hold an Uzbek passport and I am going to Kyrgyzstan",
+        "zh": "我持乌兹别克斯坦护照，要去吉尔吉斯斯坦"
       },
       "who": {
-        "ru": "Тем, кто когда-то превысил срок в Кыргызстане, получил предписание или опасается отказа на границе.",
-        "en": "For people who once exceeded their stay in Kyrgyzstan, received an order to leave, or fear being refused at the border."
+        "ru": "Гражданам Узбекистана: тем, кто едет в гости, по делам, на учёбу или на работу.",
+        "en": "Uzbek citizens travelling to visit, on business, to study or to work.",
+        "zh": "前往探亲、出差、学习或工作的乌兹别克斯坦公民。"
       },
       "short": [
         {
-          "ru": "С сентября 2026 года тем, кто превысил срок, откажут во въезде по безвизовому режиму (постановление № 602). Въехать можно по визе или другому документу.",
-          "en": "Since September 2026, people who exceeded their stay are refused visa-free entry (resolution No. 602). You can still enter on a visa or another document."
+          "ru": "Виза не нужна: можно находиться до 60 дней в каждые 120 дней.",
+          "en": "No visa needed: you may stay up to 60 days in every 120 days.",
+          "zh": "免签：每120天内最多停留60天。"
         },
         {
-          "ru": "Срок считает система ЕИСУМ: концом прошлого периода считается дата последнего выезда.",
-          "en": "The EISUM system counts the stay: the end of the previous period is the date of your last exit."
+          "ru": "Выезд и повторный въезд счёт не обнуляют: считаются все дни в стране за последние 120 дней.",
+          "en": "Leaving and coming back does not reset the count: all days in the country in the last 120 days are counted.",
+          "zh": "出境再入境不会清零：计算过去120天内在境内的所有天数。"
         },
         {
-          "ru": "Запреты на 2, 5 и 10 лет и выдворение без суда пока только в проекте ГКНБ, не в законе.",
-          "en": "Bans of 2, 5 and 10 years and expulsion without a court are so far only in a draft by the security service, not in law."
+          "ru": "Работать без разрешения нельзя: Узбекистан не входит в ЕАЭС.",
+          "en": "You cannot work without a permit: Uzbekistan is not in the EAEU.",
+          "zh": "没有许可不能工作：乌兹别克斯坦不是欧亚经济联盟成员。"
         },
         {
-          "ru": "Официального онлайн-сервиса проверки запрета на въезд мы не нашли.",
-          "en": "We found no official online service for checking an entry ban."
+          "ru": "Если 60 дней мало, нужен другой документ. Виза для граждан Узбекистана на портале стоит 10,30 $.",
+          "en": "If 60 days is not enough, you need another document. On the portal a visa for Uzbek citizens costs US$10.30.",
+          "zh": "如果60天不够，需要其他证件。网站上乌兹别克斯坦公民的签证费为10.30美元。"
         }
       ]
     },
     "checked": "2026-12-06",
-    "sources": 2
+    "sources": 4
+  },
+  {
+    "slug": "study-in-kyrgyzstan-student-visa-registration-2026",
+    "date": "2026-12-06",
+    "category": "work",
+    "title_ru": "Учёба в Кыргызстане: студенческая виза S и регистрация студента",
+    "title_en": "Studying in Kyrgyzstan: the S student visa and student registration",
+    "summary_ru": "Как иностранцу получить студенческую визу S: приглашение от вуза или Центра приёма иностранных студентов, заявка на портале МИД, регистрация после приезда. Что изменилось осенью 2026 и чего мы не нашли.",
+    "summary_en": "How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign Ministry portal, registration after arrival. What changed in autumn 2026 and what we could not find.",
+    "guide": {
+      "num": 20,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я поступаю в вуз в Кыргызстане и мне нужна студенческая виза",
+        "en": "I am enrolling at a university in Kyrgyzstan and need a student visa"
+      },
+      "who": {
+        "ru": "Абитуриентам и студентам-иностранцам, которым нужна виза, и их родителям.",
+        "en": "Applicants and foreign students who need a visa, and their parents."
+      },
+      "short": [
+        {
+          "ru": "Учебная виза называется S. Подают на портале evisa.e-gov.kg, но сначала нужно приглашение: от вуза, а с осени 2026 его выдаёт и Центр приёма иностранных студентов.",
+          "en": "The study visa is type S. You apply on evisa.e-gov.kg, but first you need an invitation: from the university, and since autumn 2026 also from the Center for Admission of Foreign Students."
+        },
+        {
+          "ru": "После приезда студента нужно зарегистрировать. Обычно это делает международный отдел вуза. Выезд на 30 дней и больше аннулирует регистрацию.",
+          "en": "After arrival the student must be registered. The university's international office usually does it. Leaving for 30 days or more cancels the registration."
+        },
+        {
+          "ru": "Работать по студенческой визе нельзя, пишет вуз, чью страницу мы читали. Сменить тип визы внутри страны тоже нельзя.",
+          "en": "The university page we read says you may not work on a student visa. You also cannot change the visa type inside the country."
+        },
+        {
+          "ru": "Прежде чем платить, проверьте, что у вуза есть лицензия и госаккредитация. Студентам неаккредитованных медвузов дали 30 дней на перевод.",
+          "en": "Before you pay, check that the university is licensed and accredited. Students of non-accredited medical schools were given 30 days to transfer."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 6
   },
   {
     "slug": "learn-russian-kyrgyz-online-magnit-academy",
@@ -1244,48 +1244,6 @@
     "sources": 3
   },
   {
-    "slug": "overstay-kyrgyzstan-2026",
-    "date": "2026-10-14",
-    "category": "visa",
-    "title_ru": "Срок пребывания заканчивается: что делать до просрочки и после",
-    "title_en": "Your stay is running out: what to do before and after an overstay",
-    "summary_ru": "С сентября за просрочку можно не получить безвизовый въезд в следующий раз. Что известно о новом постановлении и куда обращаться.",
-    "summary_en": "Since September, an overstay can cost you visa-free entry next time. What the new resolution says and who to contact.",
-    "guide": {
-      "num": 3,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "Я просрочил срок пребывания или боюсь просрочить",
-        "en": "I overstayed, or I am afraid I will"
-      },
-      "who": {
-        "ru": "Тем, у кого срок пребывания заканчивается или уже закончился.",
-        "en": "For anyone whose permitted stay is ending or has ended."
-      },
-      "short": [
-        {
-          "ru": "По постановлению № 602 после просрочки вас не пустят в страну по безвизовому режиму в следующий раз.",
-          "en": "Under resolution No. 602, after an overstay you will be refused visa-free entry next time."
-        },
-        {
-          "ru": "Дни пребывания считает автоматическая система ЕИСУМ.",
-          "en": "Days of stay are counted by the automated EISUM system."
-        },
-        {
-          "ru": "Штраф по статье 431 — от 55 до 200 расчётных показателей, в зависимости от срока.",
-          "en": "The fine under Article 431 is 55 to 200 calculation indices, depending on how long."
-        },
-        {
-          "ru": "Не ждите выезда: свяжитесь с консульским департаментом МИД заранее.",
-          "en": "Do not wait until you leave: contact the MFA consular department in advance."
-        }
-      ]
-    },
-    "checked": "2026-11-19",
-    "sources": 3
-  },
-  {
     "slug": "register-after-renting-bishkek-2026",
     "date": "2026-10-14",
     "category": "residence",
@@ -1334,5 +1292,47 @@
     },
     "checked": "2026-10-14",
     "sources": 4
+  },
+  {
+    "slug": "overstay-kyrgyzstan-2026",
+    "date": "2026-10-14",
+    "category": "visa",
+    "title_ru": "Срок пребывания заканчивается: что делать до просрочки и после",
+    "title_en": "Your stay is running out: what to do before and after an overstay",
+    "summary_ru": "С сентября за просрочку можно не получить безвизовый въезд в следующий раз. Что известно о новом постановлении и куда обращаться.",
+    "summary_en": "Since September, an overstay can cost you visa-free entry next time. What the new resolution says and who to contact.",
+    "guide": {
+      "num": 3,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я просрочил срок пребывания или боюсь просрочить",
+        "en": "I overstayed, or I am afraid I will"
+      },
+      "who": {
+        "ru": "Тем, у кого срок пребывания заканчивается или уже закончился.",
+        "en": "For anyone whose permitted stay is ending or has ended."
+      },
+      "short": [
+        {
+          "ru": "По постановлению № 602 после просрочки вас не пустят в страну по безвизовому режиму в следующий раз.",
+          "en": "Under resolution No. 602, after an overstay you will be refused visa-free entry next time."
+        },
+        {
+          "ru": "Дни пребывания считает автоматическая система ЕИСУМ.",
+          "en": "Days of stay are counted by the automated EISUM system."
+        },
+        {
+          "ru": "Штраф по статье 431 — от 55 до 200 расчётных показателей, в зависимости от срока.",
+          "en": "The fine under Article 431 is 55 to 200 calculation indices, depending on how long."
+        },
+        {
+          "ru": "Не ждите выезда: свяжитесь с консульским департаментом МИД заранее.",
+          "en": "Do not wait until you leave: contact the MFA consular department in advance."
+        }
+      ]
+    },
+    "checked": "2026-11-19",
+    "sources": 3
   }
 ]
