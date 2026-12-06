@@ -1,20 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://xpat4.org/banking-kyrgyzstan-foreigners</loc>
-    <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/banking-kyrgyzstan-foreigners"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/banking-kyrgyzstan-foreigners"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/banking-kyrgyzstan-foreigners"/>
-  </url>
-  <url>
-    <loc>https://xpat4.org/en/banking-kyrgyzstan-foreigners</loc>
-    <lastmod>2026-12-06</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/banking-kyrgyzstan-foreigners"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/banking-kyrgyzstan-foreigners"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/banking-kyrgyzstan-foreigners"/>
-  </url>
-  <url>
     <loc>https://xpat4.org/bishkek-coworking-spaces</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/bishkek-coworking-spaces"/>
@@ -55,6 +41,20 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/bishkek-vs-osh-expats"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/bishkek-vs-osh-expats"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/bishkek-vs-osh-expats"/>
+  </url>
+  <url>
+    <loc>https://xpat4.org/business</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/business"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/business"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/business"/>
+  </url>
+  <url>
+    <loc>https://xpat4.org/en/business</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/business"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/business"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/business"/>
   </url>
   <url>
     <loc>https://xpat4.org/calculator</loc>

@@ -194,6 +194,9 @@ console.log(`Built ${slug}.html, updated articles.json, sitemap.xml, llms.txt`);
 
 if (art.guide) require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-guides.js')], { stdio: 'inherit' });
 
+// section menu, section page lists, 'More in this section' (_content/sections.json)
+require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-sections.js')], { stdio: 'inherit' });
+
 require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-search.js')], { stdio: 'inherit' });
 
 // language versions (/en/, /zh/), hreflang, sitemap.xml
