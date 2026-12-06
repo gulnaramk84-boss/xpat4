@@ -337,6 +337,48 @@
     "sources": 4
   },
   {
+    "slug": "study-in-kyrgyzstan-student-visa-registration-2026",
+    "date": "2026-12-06",
+    "category": "work",
+    "title_ru": "Учёба в Кыргызстане: студенческая виза S и регистрация студента",
+    "title_en": "Studying in Kyrgyzstan: the S student visa and student registration",
+    "summary_ru": "Как иностранцу получить студенческую визу S: приглашение от вуза или Центра приёма иностранных студентов, заявка на портале МИД, регистрация после приезда. Что изменилось осенью 2026 и чего мы не нашли.",
+    "summary_en": "How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign Ministry portal, registration after arrival. What changed in autumn 2026 and what we could not find.",
+    "guide": {
+      "num": 20,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я поступаю в вуз в Кыргызстане и мне нужна студенческая виза",
+        "en": "I am enrolling at a university in Kyrgyzstan and need a student visa"
+      },
+      "who": {
+        "ru": "Абитуриентам и студентам-иностранцам, которым нужна виза, и их родителям.",
+        "en": "Applicants and foreign students who need a visa, and their parents."
+      },
+      "short": [
+        {
+          "ru": "Учебная виза называется S. Подают на портале evisa.e-gov.kg, но сначала нужно приглашение: от вуза, а с осени 2026 его выдаёт и Центр приёма иностранных студентов.",
+          "en": "The study visa is type S. You apply on evisa.e-gov.kg, but first you need an invitation: from the university, and since autumn 2026 also from the Center for Admission of Foreign Students."
+        },
+        {
+          "ru": "После приезда студента нужно зарегистрировать. Обычно это делает международный отдел вуза. Выезд на 30 дней и больше аннулирует регистрацию.",
+          "en": "After arrival the student must be registered. The university's international office usually does it. Leaving for 30 days or more cancels the registration."
+        },
+        {
+          "ru": "Работать по студенческой визе нельзя, пишет вуз, чью страницу мы читали. Сменить тип визы внутри страны тоже нельзя.",
+          "en": "The university page we read says you may not work on a student visa. You also cannot change the visa type inside the country."
+        },
+        {
+          "ru": "Прежде чем платить, проверьте, что у вуза есть лицензия и госаккредитация. Студентам неаккредитованных медвузов дали 30 дней на перевод.",
+          "en": "Before you pay, check that the university is licensed and accredited. Students of non-accredited medical schools were given 30 days to transfer."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 5
+  },
+  {
     "slug": "learn-russian-kyrgyz-online-magnit-academy",
     "date": "2026-12-01",
     "category": "life",
