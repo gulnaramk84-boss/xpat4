@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://xpat4.org/ala-archa-by-bus-winter-2026</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/ala-archa-by-bus-winter-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/ala-archa-by-bus-winter-2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/ala-archa-by-bus-winter-2026"/>
+  </url>
+  <url>
+    <loc>https://xpat4.org/en/ala-archa-by-bus-winter-2026</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/ala-archa-by-bus-winter-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/ala-archa-by-bus-winter-2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/ala-archa-by-bus-winter-2026"/>
+  </url>
+  <url>
     <loc>https://xpat4.org/bishkek-coworking-spaces</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/bishkek-coworking-spaces"/>
@@ -264,14 +278,14 @@
   </url>
   <url>
     <loc>https://xpat4.org/guides</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/guides"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/guides"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/guides"/>
   </url>
   <url>
     <loc>https://xpat4.org/en/guides</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/guides"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/guides"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/guides"/>
@@ -770,14 +784,14 @@
   </url>
   <url>
     <loc>https://xpat4.org/news</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/news"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/news"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/news"/>
   </url>
   <url>
     <loc>https://xpat4.org/en/news</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/news"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/news"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/news"/>
