@@ -1,0 +1,101 @@
+{
+  "slug": "resumelink-resume-page-styles",
+  "date": "2026-12-07",
+  "checked": "2026-12-07",
+  "category": "work",
+  "title": {
+    "ru": "Резюме-страница, которую запоминают",
+    "en": "Your resume as a page people remember"
+  },
+  "summary": {
+    "ru": "ResumeLink превращает резюме в веб-страницу с личной ссылкой и QR-кодом. Теперь можно выбрать один из 8 стилей.",
+    "en": "ResumeLink turns a resume into a web page with your own link and QR code. You can now pick one of 8 styles."
+  },
+  "blocks": [
+    {
+      "p": {
+        "ru": "Ищете работу в Кыргызстане или удалённо? ResumeLink превращает резюме в PDF или Word в веб-страницу с личной ссылкой и QR-кодом примерно за 10 секунд. ResumeLink — наш проект.",
+        "en": "Looking for work in Kyrgyzstan or remotely? ResumeLink turns a PDF or DOCX resume into a web page with your own link and QR code in about 10 seconds. ResumeLink is our own project."
+      }
+    },
+    {
+      "img": {
+        "src": "/img/resumelink/1-all-styles.png",
+        "alt": "ResumeLink: 8 page styles",
+        "w": 1200,
+        "h": 1200
+      },
+      "cap": {
+        "ru": "Восемь стилей на одном примере. Имя и данные вымышленные.",
+        "en": "Eight styles on one sample. The name and details are made up."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Восемь стилей",
+        "en": "Eight styles"
+      }
+    },
+    {
+      "p": {
+        "ru": "Можно выбрать: Классика, Bento, Mono, Tech, Y2K, Скрапбук, Панк или Кавай. Стиль меняет только веб-страницу, скачанный PDF остаётся обычным деловым документом.",
+        "en": "You can pick Classic, Bento, Mono, Tech, Y2K, Scrapbook, Punk or Kawaii. The styles change only the web page, so your downloaded PDF stays a normal business document."
+      }
+    },
+    {
+      "img": {
+        "src": "/img/resumelink/2-punk.png",
+        "alt": "ResumeLink: Punk style sample",
+        "w": 1200,
+        "h": 900
+      },
+      "cap": {
+        "ru": "Стиль «Панк». Вымышленный пример.",
+        "en": "The Punk style. A made-up sample, interface in Russian."
+      }
+    },
+    {
+      "img": {
+        "src": "/img/resumelink/4-kawaii.png",
+        "alt": "ResumeLink: Kawaii style sample",
+        "w": 1200,
+        "h": 900
+      },
+      "cap": {
+        "ru": "Стиль «Кавай». Вымышленный пример.",
+        "en": "The Kawaii style. A made-up sample, interface in Russian."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что учесть",
+        "en": "Before you upload"
+      }
+    },
+    {
+      "p": {
+        "ru": "Бесплатно и без регистрации. Учтите: страницу увидит каждый, у кого есть ссылка, а текст резюме обрабатывает Google Gemini.",
+        "en": "It is free and needs no signup. Note that anyone with the link can see the page, and the resume text is processed by Google Gemini."
+      }
+    },
+    {
+      "p": {
+        "ru": "[Открыть ResumeLink](https://resumelink.cc/?utm_source=xpat4&utm_medium=site&utm_campaign=styles)",
+        "en": "[Open ResumeLink](https://resumelink.cc/?utm_source=xpat4&utm_medium=site&utm_campaign=styles)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "resumelink.cc",
+      "url": "https://resumelink.cc/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-07",
+      "ru": "Статья опубликована.",
+      "en": "Article published."
+    }
+  ]
+}

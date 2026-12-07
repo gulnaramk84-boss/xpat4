@@ -84,6 +84,7 @@
 - [ПИН и ИНН иностранцу в Кыргызстане: где получить и для чего нужны — xpat4.org](https://xpat4.org/pin-inn-foreigner-kyrgyzstan-2026): Иностранцу для налоговой регистрации нужен ПИН, его выдают в ЦОН. Что просит налоговая служба, как войти в кабинет налогоплательщика и что меняется в 2026 году.
 - [Как найти компанию в реестре Минюста Кыргызстана: поиск по названию, ИНН и ОКПО — xpat4.org](https://xpat4.org/find-company-kyrgyzstan-minjust-register-2026): Поиск юридического лица на портале Минюста: какие поля есть в форме, что показывает таблица результатов и как сверить ИНН и ОКПО перед сделкой.
 - [Ала-Арча зимой без машины: автобус №1, цены и как уехать обратно — xpat4.org](https://xpat4.org/ala-archa-by-bus-winter-2026): Из центра Бишкека до ворот парка «Ала-Арча» ходит городской автобус №1 за 40–50 сомов. Туда доехать просто. Труднее вечером в выходной уехать назад.
+- [Резюме-страница, которую запоминают — xpat4.org](https://xpat4.org/resumelink-resume-page-styles): ResumeLink превращает резюме в веб-страницу с личной ссылкой и QR-кодом. Теперь можно выбрать один из 8 стилей.
 
 <!-- lang-sections -->
 ## English version (same content, own URLs)
@@ -155,6 +156,7 @@
 - [Renting an Apartment in Bishkek: Expat Guide](https://xpat4.org/en/rent-apartment-bishkek): Everything about renting in Bishkek: best neighborhoods, average prices, how to find apartments, what to check in a contract.
 - [How to Get a Residence Permit (VNJ) in Kyrgyzstan](https://xpat4.org/en/residence-permit-kyrgyzstan): Full guide to residence permit (VNJ) in Kyrgyzstan: who qualifies, required documents, costs and processing time.
 - [Residence permits and registration in Kyrgyzstan](https://xpat4.org/en/residence): Residence permit (VNJ) and registration in Kyrgyzstan. Step-by-step guide for expats.
+- [Your resume as a page people remember](https://xpat4.org/en/resumelink-resume-page-styles): ResumeLink turns a resume into a web page with your own link and QR code. You can now pick one of 8 styles.
 - [Kyrgyzstan stay counter: visa-free days and registration](https://xpat4.org/en/stay-counter): Enter your citizenship and entry date. We show the last day you can stay without a visa and the last day to register. Gulnara Mambetaliyeva, a migration…
 - [Arrived visa-free and want to stay longer: what to do about registration](https://xpat4.org/en/stay-longer-than-30-days-kyrgyzstan): How many days you can live without registration, when it stops being valid and what a violation costs. Under the procedure in force since 23 September 2026.
 - [Studying in Kyrgyzstan: the S student visa and student registration](https://xpat4.org/en/study-in-kyrgyzstan-student-visa-registration-2026): How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign…
