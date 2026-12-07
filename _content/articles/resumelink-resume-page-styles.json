@@ -13,9 +13,15 @@
   },
   "blocks": [
     {
+      "note": {
+        "ru": "Полезный сервис",
+        "en": "Useful service"
+      }
+    },
+    {
       "p": {
-        "ru": "Ищете работу в Кыргызстане или удалённо? ResumeLink превращает резюме в PDF или Word в веб-страницу с личной ссылкой и QR-кодом примерно за 10 секунд. ResumeLink — наш проект.",
-        "en": "Looking for work in Kyrgyzstan or remotely? ResumeLink turns a PDF or DOCX resume into a web page with your own link and QR code in about 10 seconds. ResumeLink is our own project."
+        "ru": "Ищете работу в Кыргызстане или удалённо? ResumeLink превращает резюме в PDF или Word в веб-страницу с личной ссылкой и QR-кодом примерно за 10 секунд.",
+        "en": "Looking for work in Kyrgyzstan or remotely? ResumeLink turns a PDF or DOCX resume into a web page with your own link and QR code in about 10 seconds."
       }
     },
     {

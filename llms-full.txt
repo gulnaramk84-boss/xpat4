@@ -2223,7 +2223,9 @@ Last checked: 2026-12-07
 
 ResumeLink turns a resume into a web page with your own link and QR code. You can now pick one of 8 styles.
 
-Looking for work in Kyrgyzstan or remotely? ResumeLink turns a PDF or DOCX resume into a web page with your own link and QR code in about 10 seconds. ResumeLink is our own project.
+Note: Useful service
+
+Looking for work in Kyrgyzstan or remotely? ResumeLink turns a PDF or DOCX resume into a web page with your own link and QR code in about 10 seconds.
 
 ### Eight styles
 
@@ -2385,7 +2387,7 @@ Sources:
 
 ### 2026-12-07: ResumeLink adds 8 styles for your resume page
 
-Our project ResumeLink turns a PDF or DOCX resume into a web page with a link and QR code, now in 8 styles. The style changes only the web page, not the PDF. Free, no signup. Anyone with the link can see the page. Illustrated examples are in the article “Your resume as a page people remember” under Articles.
+Useful service: ResumeLink turns a PDF or DOCX resume into a web page with a link and QR code, now in 8 styles. The style changes only the web page, not the PDF. Free, no signup. Anyone with the link can see the page. Illustrated examples are in the article “Your resume as a page people remember” under Articles.
 
 Link: https://xpat4.org/en/news#n-40 · Source: resumelink.cc https://resumelink.cc/?utm_source=xpat4&utm_medium=site&utm_campaign=styles
 
