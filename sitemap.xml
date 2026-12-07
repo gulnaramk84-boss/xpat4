@@ -1055,6 +1055,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/residence"/>
   </url>
   <url>
+    <loc>https://xpat4.org/resumelink-resume-page-styles</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/resumelink-resume-page-styles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/resumelink-resume-page-styles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/resumelink-resume-page-styles"/>
+  </url>
+  <url>
+    <loc>https://xpat4.org/en/resumelink-resume-page-styles</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/resumelink-resume-page-styles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/resumelink-resume-page-styles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/resumelink-resume-page-styles"/>
+  </url>
+  <url>
     <loc>https://xpat4.org/stay-counter</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/stay-counter"/>
@@ -1216,14 +1230,14 @@
   </url>
   <url>
     <loc>https://xpat4.org/work</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/work"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/work"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/work"/>
   </url>
   <url>
     <loc>https://xpat4.org/en/work</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/work"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/work"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/work"/>

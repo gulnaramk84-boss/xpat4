@@ -2215,6 +2215,31 @@ Sources:
 
 ---
 
+## Your resume as a page people remember
+
+URL: https://xpat4.org/en/resumelink-resume-page-styles  
+Russian: https://xpat4.org/resumelink-resume-page-styles  
+Last checked: 2026-12-07
+
+ResumeLink turns a resume into a web page with your own link and QR code. You can now pick one of 8 styles.
+
+Looking for work in Kyrgyzstan or remotely? ResumeLink turns a PDF or DOCX resume into a web page with your own link and QR code in about 10 seconds. ResumeLink is our own project.
+
+### Eight styles
+
+You can pick Classic, Bento, Mono, Tech, Y2K, Scrapbook, Punk or Kawaii. The styles change only the web page, so your downloaded PDF stays a normal business document.
+
+### Before you upload
+
+It is free and needs no signup. Note that anyone with the link can see the page, and the resume text is processed by Google Gemini.
+
+Open ResumeLink (https://resumelink.cc/?utm_source=xpat4&utm_medium=site&utm_campaign=styles)
+
+Sources:
+- resumelink.cc: https://resumelink.cc/
+
+---
+
 ## Learn Russian and Kyrgyz online: the Magnit Academy course for expats
 
 URL: https://xpat4.org/en/learn-russian-kyrgyz-online-magnit-academy  
@@ -2357,6 +2382,12 @@ Sources:
 ---
 
 ## Latest news for foreigners in Kyrgyzstan
+
+### 2026-12-07: ResumeLink adds 8 styles for your resume page
+
+Our project ResumeLink turns a PDF or DOCX resume into a web page with a link and QR code, now in 8 styles. The style changes only the web page, not the PDF. Free, no signup. Anyone with the link can see the page. Illustrated examples are in the article “Your resume as a page people remember” under Articles.
+
+Link: https://xpat4.org/en/news#n-40 · Source: resumelink.cc https://resumelink.cc/?utm_source=xpat4&utm_medium=site&utm_campaign=styles
 
 ### 2026-12-07: Weather and avalanche risk now in the MeteoKG app
 
@@ -2501,9 +2532,3 @@ Link: https://xpat4.org/en/news#n-19 · Source: 24.kg https://24.kg/article/v-kr
 Since October 16, 2026, currency exchange offices in Kyrgyzstan must verify a customer's identity for every cash foreign-currency transaction, regardless of the amount. A passport isn't the only option — a Kyrgyz residence permit, driver's license or military ID also work. For deals of 100,000 som and up, the office logs the customer's details and the transaction; for 1 million som and up, the check goes deeper, including who actually owns the money. The National Bank says each exchange office stores this data itself for at least five years and is responsible for keeping it safe; customers can ask what data about them is held. If you exchange currency in Kyrgyzstan, bring your passport or residence permit even for a small amount.
 
 Link: https://xpat4.org/en/news#n-13 · Source: Economist.kg https://economist.kg/dengi/2026/11/02/obmen-valyut-pasport-dannye/
-
-### 2026-11-01: Kazakhstan phases in its QazETA entry permit — not mandatory yet [adopted, not yet in force]
-
-Starting November 1, 2026, Kazakhstan began phasing in QazETA, its electronic entry permit: the first stage covers Aktau airport and the Urlyutobe, Aukhatty, Atameken and Nurly Zhol border crossings. The rule applies to foreigners entering visa-free, including Kyrgyzstani citizens. Until July 1, 2027, it's only recommended — not having a QazETA isn't by itself grounds for refusal. You apply through the QazETA app up to 72 hours before travel; it's free and valid for 180 days. Astana and Almaty airports join on January 1, 2027, the remaining crossings on March 1, and it becomes mandatory on July 1. If you're planning a trip to Kazakhstan, getting a QazETA in advance doesn't hurt, even though it isn't required yet.
-
-Link: https://xpat4.org/en/news#n-16 · Source: Economist.kg https://economist.kg/exclusive/2026/10/30/izmeneniya-1-noyabrya-2026/#qazeta
