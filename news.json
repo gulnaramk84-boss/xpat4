@@ -1,5 +1,44 @@
 [
   {
+    "id": 39,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-07",
+    "category": "life",
+    "title_ru": "Прогноз погоды и лавинная опасность — в приложении MeteoKG",
+    "title_en": "Weather and avalanche risk now in the MeteoKG app",
+    "body_ru": "Гидрометслужба МЧС выпустила мобильное приложение MeteoKG. Оно показывает прогноз по регионам, температуру, ветер, качество воздуха и лавинную опасность, а также присылает экстренные предупреждения. Приложение есть в Google Play и App Store. Пригодится перед зимними поездками в горы.",
+    "body_en": "The hydrometeorological service of the Ministry of Emergency Situations has released the MeteoKG mobile app. It shows regional forecasts, temperature, wind, air quality and avalanche risk, and sends emergency alerts. The app is on Google Play and the App Store. Check it before winter trips to the mountains.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/en/article/weather-forecasts-now-available-through-mobile-app-in-kyrgyzstan"
+  },
+  {
+    "id": 38,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-07",
+    "category": "life",
+    "title_ru": "ОРВИ и грипп: за неделю заболеваемость выросла на треть",
+    "title_en": "Colds and flu: cases up by a third in a week",
+    "body_ru": "С 30 ноября по 6 декабря в Кыргызстане зарегистрировали 22 695 случаев ОРВИ и гриппа — на 33,5% больше, чем неделей раньше. Это в 1,9 раза меньше, чем за ту же неделю 2025 года. 68,7% заболевших — дети до 14 лет. Вакцинация против гриппа продолжается по всей стране.",
+    "body_en": "From 30 November to 6 December Kyrgyzstan recorded 22,695 cases of acute respiratory infections and flu, 33.5% more than the week before. That is 1.9 times fewer than in the same week of 2025. Children under 14 make up 68.7% of cases. Flu vaccination continues across the country.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/en/article/over-22000-cases-of-arvi-reported-in-kyrgyzstan-in-one-week"
+  },
+  {
+    "id": 37,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-07",
+    "category": "visa",
+    "title_ru": "Кыргызстан и Нигерия установили дипломатические отношения",
+    "title_en": "Kyrgyzstan and Nigeria establish diplomatic relations",
+    "body_ru": "5 декабря в Дохе министры иностранных дел двух стран подписали совместное коммюнике об установлении дипломатических отношений. Стороны заявили о заинтересованности в развитии связей и сотрудничества в международных организациях. Об изменении визовых правил для граждан Нигерии в сообщении ничего не сказано: виза по-прежнему нужна, порядок описан в нашем гайде для граждан Нигерии.",
+    "body_en": "On 5 December in Doha the foreign ministers of the two countries signed a joint communiqué establishing diplomatic relations. Both sides said they want to develop ties and cooperation in international organisations. The report says nothing about changes to visa rules for Nigerian citizens: a visa is still required, and our guide for Nigerian citizens explains how to get it.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/en/article/kyrgyzstan-and-nigeria-establish-diplomatic-relations"
+  },
+  {
     "id": 36,
     "title_zh": "",
     "body_zh": "",

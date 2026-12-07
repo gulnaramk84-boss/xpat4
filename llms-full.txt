@@ -2186,7 +2186,7 @@ In town, the bus starts at Usubaliev Square, on the corner of Erkindik Boulevard
 
 The bus drops you at the gate, but the trails start at the alplager, the old mountaineering camp 12 kilometres further up. You don't have to walk it: electric carts and buses run inside the park for free. A petrol, diesel or gas car of your own stops at the gate. The central-asia.guide travel site says this has been the rule since May 2025, and parking there costs 50 som.
 
-The same guide gives the ticket price: 250 som for an adult and 180 for a child aged six or older. Carry exact change. The ticket machines at the entrance take both cards and cash, but reportedly give nothing back.
+The same guide gives the ticket price: 250 som for an adult and 180 for a child aged six or older. Carry exact change. The ticket machines at the entrance take both cards and cash, but according to the Travelbelka site they give no change.
 
 ### Up there
 
@@ -2194,7 +2194,7 @@ Since February 2026, a cable car has run from the alplager to a rock called Brok
 
 If you want to walk, take the lower valley path in winter: it is passable on packed snow. The Ak-Sai waterfall is a pleasant two to three hours uphill in summer, but that is 700 metres of climbing. Above it, towards the Ratsek hut and Adygene lake, you are on proper winter routes with avalanche slopes. Those are for experienced people or guided groups. The sneakers you wear on Chuy Avenue are not friends with ice.
 
-The alplager has cafés, a shop and toilets, though not every café opens on a quiet weekday. A thermos earns its place. Phone signal in the gorge is patchy and best not counted on above the camp. Download your map first and tell someone in town where you are going.
+The alplager has cafés, a shop and toilets, though not all the cafés are always open. A thermos earns its place. Phone signal in the gorge is patchy and best not counted on above the camp. Download your map first and tell someone in town where you are going.
 
 ### Coming down
 
@@ -2358,6 +2358,24 @@ Sources:
 
 ## Latest news for foreigners in Kyrgyzstan
 
+### 2026-12-07: Weather and avalanche risk now in the MeteoKG app
+
+The hydrometeorological service of the Ministry of Emergency Situations has released the MeteoKG mobile app. It shows regional forecasts, temperature, wind, air quality and avalanche risk, and sends emergency alerts. The app is on Google Play and the App Store. Check it before winter trips to the mountains.
+
+Link: https://xpat4.org/en/news#n-39 · Source: 24.kg https://24.kg/en/article/weather-forecasts-now-available-through-mobile-app-in-kyrgyzstan
+
+### 2026-12-07: Colds and flu: cases up by a third in a week
+
+From 30 November to 6 December Kyrgyzstan recorded 22,695 cases of acute respiratory infections and flu, 33.5% more than the week before. That is 1.9 times fewer than in the same week of 2025. Children under 14 make up 68.7% of cases. Flu vaccination continues across the country.
+
+Link: https://xpat4.org/en/news#n-38 · Source: 24.kg https://24.kg/en/article/over-22000-cases-of-arvi-reported-in-kyrgyzstan-in-one-week
+
+### 2026-12-07: Kyrgyzstan and Nigeria establish diplomatic relations
+
+On 5 December in Doha the foreign ministers of the two countries signed a joint communiqué establishing diplomatic relations. Both sides said they want to develop ties and cooperation in international organisations. The report says nothing about changes to visa rules for Nigerian citizens: a visa is still required, and our guide for Nigerian citizens explains how to get it.
+
+Link: https://xpat4.org/en/news#n-37 · Source: 24.kg https://24.kg/en/article/kyrgyzstan-and-nigeria-establish-diplomatic-relations
+
 ### 2026-12-06: xpat4.org on social media: Telegram, Facebook and Instagram
 
 Short news and guides for foreigners in Kyrgyzstan are now available in three places: the Telegram channel @expat4kg, the Xpat4kg page on Facebook and Instagram @xpat4kg. Posts are in English, and each one links to the full page on xpat4.org with its sources and the date we checked it. If you have news or a question for expats, write to us at xpat4kg@gmail.com.
@@ -2489,21 +2507,3 @@ Link: https://xpat4.org/en/news#n-13 · Source: Economist.kg https://economist.k
 Starting November 1, 2026, Kazakhstan began phasing in QazETA, its electronic entry permit: the first stage covers Aktau airport and the Urlyutobe, Aukhatty, Atameken and Nurly Zhol border crossings. The rule applies to foreigners entering visa-free, including Kyrgyzstani citizens. Until July 1, 2027, it's only recommended — not having a QazETA isn't by itself grounds for refusal. You apply through the QazETA app up to 72 hours before travel; it's free and valid for 180 days. Astana and Almaty airports join on January 1, 2027, the remaining crossings on March 1, and it becomes mandatory on July 1. If you're planning a trip to Kazakhstan, getting a QazETA in advance doesn't hurt, even though it isn't required yet.
 
 Link: https://xpat4.org/en/news#n-16 · Source: Economist.kg https://economist.kg/exclusive/2026/10/30/izmeneniya-1-noyabrya-2026/#qazeta
-
-### 2026-11-01: The fee rule for foreign companies' bank-account accreditation is now in force — the amount isn't set yet [in force]
-
-As of November 1, 2026, provisions of Law No. 145 of August 6 are in force: non-resident companies that want to open or keep an account at a Kyrgyz bank will have to pay a fee for a permit or accreditation. The Cabinet of Ministers still has to set the fee amount and payment procedure in a separate resolution. The Ministry of Economy earlier proposed 200,000 som, but that draft is still under discussion, and the law taking effect doesn't mean the amount is approved. Under the draft, the accreditation and registry would be run by the state agency Kyrgyz Export. If your non-resident company uses accounts at Kyrgyz banks, watch for the resolution on the fee amount separately from the law provision already in force.
-
-Link: https://xpat4.org/en/news#n-15 · Source: Economist.kg https://economist.kg/exclusive/2026/10/30/izmeneniya-1-noyabrya-2026/
-
-### 2026-10-28: Economy Ministry proposes a 200,000-som accreditation fee for foreign companies' bank accounts [draft, not in force]
-
-Kyrgyzstan's Ministry of Economy has put out for public discussion a draft rule: foreign companies that want to open or keep a bank account in Kyrgyzstan would need accreditation and a 200,000-som fee. The fee is paid before submitting documents, and half of it goes to the regulator's development fund. The process: the company files with a bank, which checks the company and its beneficiaries, then forwards the file to the state body 'Kyrgyz Export' under the Ministry of Economy, which keeps the registry and issues an accreditation certificate within five working days. The certificate doesn't obligate the bank to open an account — each bank still decides on non-resident clients on its own, and if accreditation is refused, the fee is generally not returned. The draft hasn't been adopted yet and its terms could change — if your non-resident company uses accounts at Kyrgyz banks, watch for the final text of the resolution.
-
-Link: https://xpat4.org/en/news#n-12 · Source: Economist.kg https://economist.kg/banki/2026/10/28/akkreditatsiya-kompaniy-200k/
-
-### 2026-10-25: Overstayers can get an exit visa right at Manas airport — for triple the price [in force]
-
-The Consular Department of the Foreign Ministry clarified that citizens of 67 countries under the simplified stay regime who overstayed can get an exit visa right at Manas airport before their flight. This express service costs three times the normal fee. For citizens of other countries, the clarification does not cover getting a visa at the airport — they need to sort it out in advance. You can apply for an exit visa ahead of time, without the markup, through the e-Visa portal. The Foreign Ministry did not give the exact fee amount, so check it on the portal or with the Consular Department before you travel.
-
-Link: https://xpat4.org/en/news#n-11 · Source: Economist.kg https://economist.kg/pravo-znat/2026/10/25/manas-vyezdnaya-viza-troynoy-tarif/
