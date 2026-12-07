@@ -1,5 +1,47 @@
 [
   {
+    "slug": "ala-archa-by-bus-winter-2026",
+    "date": "2026-12-07",
+    "category": "living",
+    "title_ru": "Ала-Арча зимой без машины: автобус №1, цены и как уехать обратно",
+    "title_en": "Ala-Archa in winter without a car: bus No. 1, prices and getting back",
+    "summary_ru": "Из центра Бишкека до ворот парка «Ала-Арча» ходит городской автобус №1 за 40–50 сомов. Туда доехать просто. Труднее вечером в выходной уехать назад.",
+    "summary_en": "City bus No. 1 runs from central Bishkek to the Ala-Archa park gate for 40 to 50 som. Getting there is easy. Getting back on a weekend evening is the hard part.",
+    "guide": {
+      "num": 32,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "Хочу в горы на день, а машины нет",
+        "en": "I want a day in the mountains but have no car"
+      },
+      "who": {
+        "ru": "Тем, кто живёт в Бишкеке или приехал на несколько дней и собирается в Ала-Арчу зимой.",
+        "en": "For residents and short-stay visitors in Bishkek heading to Ala-Archa in winter."
+      },
+      "short": [
+        {
+          "ru": "Автобус №1 с площади Усубалиева до ворот парка: 50 сомов наличными, 40 по карте.",
+          "en": "Bus No. 1 from Usubaliev Square to the park gate: 50 som cash, 40 by card."
+        },
+        {
+          "ru": "Вход 250 сомов, от ворот до альплагеря 12 км на бесплатном транспорте парка.",
+          "en": "Entry is 250 som; free park transport covers the 12 km from the gate to the alplager."
+        },
+        {
+          "ru": "Канатная дорога: 600 сомов туда и обратно, только безналично.",
+          "en": "Cable car: 600 som return, cashless only."
+        },
+        {
+          "ru": "В выходные к 16:00–17:00 на обратный автобус очередь. Выезжайте раньше.",
+          "en": "On weekends the return bus gets crowded around 16:00 to 17:00. Leave earlier."
+        }
+      ]
+    },
+    "checked": "2026-12-07",
+    "sources": 7
+  },
+  {
     "slug": "open-sole-proprietor-foreigner-kyrgyzstan-2026",
     "date": "2026-12-06",
     "category": "business",
