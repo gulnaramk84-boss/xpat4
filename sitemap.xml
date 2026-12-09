@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/calendar</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/calendar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/calendar"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/calendar"/>
@@ -94,7 +94,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/en/calendar</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/calendar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/calendar"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/calendar"/>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/zh/calendar</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/calendar"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/calendar"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/calendar"/>
@@ -334,7 +334,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/"/>
@@ -342,7 +342,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/en/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/"/>
@@ -350,7 +350,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/zh/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/"/>
@@ -784,14 +784,14 @@
   </url>
   <url>
     <loc>https://xpat4.org/news</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/news"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/news"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/news"/>
   </url>
   <url>
     <loc>https://xpat4.org/en/news</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/news"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/news"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/news"/>

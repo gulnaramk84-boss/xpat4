@@ -1,6 +1,6 @@
 {
   "_readme": "Календарь важных дат (/calendar). Правила в _content/STYLE.md, раздел «Календарь». После правки: node _tools/build-calendar.js",
-  "checked": "2026-11-25",
+  "checked": "2026-12-09",
   "dated": [
     {
       "date": "2026-09-23",
@@ -210,6 +210,27 @@
       "source": {
         "name": "Налоговый кодекс КР, ст. 106",
         "url": "https://cbd.minjust.gov.kg/3-39/edition/57656/ru"
+      }
+    },
+    {
+      "date": "2027-05-31",
+      "kind": "last",
+      "status": "in_force",
+      "cat": "visa",
+      "title": {
+        "ru": "Круглосуточный режим на «Иркештаме» продлён до этого дня",
+        "en": "Round-the-clock operation at Irkeshtam is extended to this day",
+        "zh": "伊尔克什坦口岸24小时通关延长至这一天"
+      },
+      "body": {
+        "ru": "Пункт пропуска на границе с Китаем. Пускают ли ночью пассажиров, в сообщениях не сказано: уточните до поездки.",
+        "en": "A crossing on the border with China. The reports do not say whether passengers are let through at night, so check before you travel.",
+        "zh": "该口岸位于中吉边境。报道未说明旅客夜间能否通关，出行前请先核实。"
+      },
+      "link": "/evisa-kyrgyzstan",
+      "source": {
+        "name": "24.kg",
+        "url": "https://24.kg/article/punkt-propuska-irkeshtam-prodlil-kruglosutochnyj-rezhim-raboty-do-maya-2027-goda"
       }
     },
     {
