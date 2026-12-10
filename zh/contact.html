@@ -414,12 +414,19 @@
         <label data-ru="Сообщение" data-en="Message" data-zh="留言">留言</label>
         <textarea name="message" required></textarea>
       </div>
+      <div style="position:absolute;left:-9999px;height:0;overflow:hidden" aria-hidden="true">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" />
+      </div>
+      <div class="form-group">
+        <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;cursor:pointer">
+          <input type="checkbox" name="consent" required style="width:auto;margin-top:4px" />
+          <span data-ru="Я согласен(на) на обработку моих данных и принимаю <a href='/privacy'>политику конфиденциальности</a>."
+            data-en="I agree to the processing of my data and accept the <a href='/privacy'>privacy policy</a>."
+            data-zh="我同意处理我的个人数据，并接受<a href='/privacy'>隐私政策</a>。">我同意处理我的个人数据，并接受<a href='/privacy'>隐私政策</a>。</span>
+        </label>
+      </div>
       <button class="btn-submit" type="submit"
         data-ru="Отправить" data-en="Send" data-zh="发送">发送</button>
-      <p class="form-note"
-        data-ru="Нажимая «Отправить», вы соглашаетесь с нашей <a href='/privacy'>политикой конфиденциальности</a>."
-        data-en="By clicking Send, you agree to our <a href='/privacy'>privacy policy</a>."
-        data-zh="点击「发送」即表示您同意我们的<a href='/privacy'>隐私政策</a>。">点击「发送」即表示您同意我们的<a href='/privacy'>隐私政策</a>。</p>
     </form>
     <div class="success-msg" id="success-msg"
       data-ru="Сообщение отправлено. Мы свяжемся с вами в ближайшее время."
@@ -450,14 +457,37 @@
   function handleSubmit(e) {
     e.preventDefault();
     const lang = XPAT4.currentLang || 'ru';
-    const data = new FormData(e.target);
-    const subj = { ru: 'Вопрос с сайта xpat4.org', en: 'Question from xpat4.org', zh: '来自xpat4.org的问题' }[lang];
-    const body = `Name: ${data.get('name')}\nNationality: ${data.get('nationality')}\nTopic: ${data.get('topic')}\n\n${data.get('message')}`;
-    window.location.href = `mailto:xpat4kg@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
-    e.target.style.display = 'none';
-    const msg = document.getElementById('success-msg');
-    msg.style.display = 'block';
-    msg.textContent = msg.getAttribute('data-' + lang);
+    const form = e.target;
+    const data = new FormData(form);
+    const btn = form.querySelector('button[type=submit]');
+    if (btn) btn.disabled = true;
+    const done = () => {
+      form.style.display = 'none';
+      const msg = document.getElementById('success-msg');
+      msg.style.display = 'block';
+      msg.textContent = msg.getAttribute('data-' + lang);
+    };
+    const fallback = () => {
+      // CRM unavailable: keep the old way, open the mail client
+      const subj = { ru: 'Вопрос с сайта xpat4.org', en: 'Question from xpat4.org', zh: '来自xpat4.org的问题' }[lang];
+      const body = `Name: ${data.get('name')}
+Nationality: ${data.get('nationality')}
+Topic: ${data.get('topic')}
+
+${data.get('message')}`;
+      window.location.href = `mailto:xpat4kg@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+      done();
+    };
+    const payload = {
+      name: data.get('name') || '', email: data.get('email') || '',
+      nationality: data.get('nationality') || '', topic: data.get('topic') || '',
+      message: data.get('message') || '', lang: lang, website: data.get('website') || ''
+    };
+    fetch('https://bot.xpat4.org/crm/api/lead', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
+    }).then((r) => r.json().catch(() => ({}))).then((j) => {
+      if (j && j.ok) done(); else { if (btn) btn.disabled = false; fallback(); }
+    }).catch(() => { if (btn) btn.disabled = false; fallback(); });
   }
 </script>
 
