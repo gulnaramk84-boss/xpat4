@@ -175,5 +175,15 @@
       "ru": "Добавлена ссылка на таблицу сроков по странам.",
       "en": "Added a link to the table of periods by country."
     }
-  ]
+  ],
+  "cta": {
+    "h": {
+      "ru": "Нужно остаться дольше, а случай нестандартный?",
+      "en": "Need to stay longer and your case is unusual?"
+    },
+    "p": {
+      "ru": "Если ваш срок кончается, а выезжать нельзя или не хочется, вариант зависит от гражданства, цели и документов. Гульнара Мамбеталиева, миграционный консультант, подберёт законный путь. Напишите, пока срок не истёк.",
+      "en": "If your stay is ending and you cannot or do not want to leave, the option depends on citizenship, purpose and documents. Gulnara Mambetaliyeva, a migration consultant, will find a lawful route. Write before your stay expires."
+    }
+  }
 }

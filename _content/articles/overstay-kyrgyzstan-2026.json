@@ -179,5 +179,15 @@
       "ru": "Первая публикация.",
       "en": "First published."
     }
-  ]
+  ],
+  "cta": {
+    "h": {
+      "ru": "Уже просрочили или боитесь просрочить?",
+      "en": "Already overstayed, or afraid you will?"
+    },
+    "p": {
+      "ru": "Сроки и суммы зависят от вашего случая: от даты въезда, гражданства и документов. Гульнара Мамбеталиева, миграционный консультант, разберёт вашу ситуацию и подскажет порядок действий. Напишите сразу: чем раньше, тем больше вариантов.",
+      "en": "Deadlines and amounts depend on your case: entry date, citizenship and documents. Gulnara Mambetaliyeva, a migration consultant, will review your situation and suggest the order of steps. Write now: the earlier, the more options you have."
+    }
+  }
 }

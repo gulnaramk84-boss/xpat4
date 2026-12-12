@@ -166,6 +166,11 @@ const map = {
   JSONLD: jsonld, BODY: body, SOURCES: sources,
 };
 let html = read(path.join(__dirname, 'article-template.html'));
+if (art.cta) {
+  const c = art.cta;
+  html = html.replace(/(<div class="bottom-cta">\s*)<h3[^>]*>[^<]*<\/h3>\s*<p[^>]*>[^<]*<\/p>/, (_, pre) =>
+    pre + '<h3 ' + attrs(c.h) + '>' + toHtml(c.h.ru) + '</h3>\n  <p ' + attrs(c.p) + '>' + toHtml(c.p.ru) + '</p>');
+}
 html = html.replace(/\{\{([A-Z_]+)\}\}/g, (_, k) => {
   if (!(k in map)) throw new Error('Template placeholder without value: ' + k);
   return map[k];
