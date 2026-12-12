@@ -154,5 +154,15 @@
       "ru": "Первая публикация.",
       "en": "First published."
     }
-  ]
+  ],
+  "cta": {
+    "h": {
+      "ru": "Получили запрет на въезд или не уверены?",
+      "en": "Got an entry ban, or not sure?"
+    },
+    "p": {
+      "ru": "Основание запрета, срок и возможность его снять зависят от вашего дела. Гульнара Мамбеталиева, миграционный консультант, поможет понять, что у вас за случай и что делать дальше. Опишите ситуацию, мы ответим лично.",
+      "en": "The grounds, the length and the chance of lifting a ban depend on your case. Gulnara Mambetaliyeva, a migration consultant, will help you understand your case and the next steps. Describe your situation and we will answer personally."
+    }
+  }
 }
