@@ -1,0 +1,262 @@
+{
+  "slug": "kyrgyzstan-visa-for-us-uk-german-citizens-2026",
+  "date": "2026-12-13",
+  "checked": "2026-12-13",
+  "category": "visa",
+  "title": {
+    "ru": "Виза в Кыргызстан для граждан США, Великобритании и Германии: безвиз на 30 дней и что дальше",
+    "en": "Kyrgyzstan visa for US, UK and German citizens: 30 days visa-free and what comes next"
+  },
+  "summary": {
+    "ru": "Граждане США, Великобритании и Германии въезжают в Кыргызстан без визы: до 30 дней суммарно в каждом 60-дневном периоде. Что считается днями, когда нужна регистрация, чем грозит просрочка и как остаться дольше.",
+    "en": "Citizens of the United States, the United Kingdom and Germany enter Kyrgyzstan without a visa: up to 30 days in total in every 60-day period. What counts as a day, when registration is needed, what an overstay costs and how to stay longer."
+  },
+  "guide": {
+    "num": 33,
+    "group": "stay",
+    "status": "in_force",
+    "situation": {
+      "ru": "У меня паспорт США, Великобритании или Германии, и я хочу поехать в Кыргызстан",
+      "en": "I hold a US, UK or German passport and want to travel to Kyrgyzstan"
+    },
+    "who": {
+      "ru": "Тем, кто едет в Кыргызстан с паспортом США, Великобритании или Германии: туристам, удалённым работникам, тем, кто планирует пожить несколько недель или дольше.",
+      "en": "Anyone travelling to Kyrgyzstan on a US, UK or German passport: tourists, remote workers, and people planning to stay a few weeks or longer."
+    },
+    "short": [
+      {
+        "ru": "Виза для въезда не нужна. Портал электронной визы МИД показывает для этих трёх стран: безвизовый режим, до 30 дней.",
+        "en": "You do not need a visa to enter. The Foreign Ministry e-visa portal shows for all three countries: visa-free regime, up to 30 days."
+      },
+      {
+        "ru": "Эти 30 дней считаются суммарно в каждом 60-дневном периоде с момента въезда, а не как новые 30 дней после каждого выезда.",
+        "en": "The 30 days are counted in total within each 60-day period from entry. Leaving and coming back does not start a fresh 30 days."
+      },
+      {
+        "ru": "Срок без регистрации для граждан США, Великобритании и Германии сокращён с 60 до 30 дней. Если вы остаётесь дольше, регистрацию оформляет принимающая сторона.",
+        "en": "The period without registration for US, UK and German citizens was cut from 60 to 30 days. If you stay longer, your host arranges the registration."
+      },
+      {
+        "ru": "После 30 дней нужно выехать или оформить визу, вид на жительство или другое разрешение. За превышение срока могут отказать во въезде без визы в следующий раз.",
+        "en": "After 30 days you must leave or get a visa, a residence permit or another permit. An overstay can cost you visa-free entry next time."
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Что показывает портал МИД",
+        "en": "What the Foreign Ministry portal shows"
+      }
+    },
+    {
+      "p": {
+        "ru": "На портале электронной визы (evisa.e-gov.kg) в разделе «Нужна ли мне виза?» мы выбрали по очереди США, Великобританию и Германию. Для обычного паспорта у всех трёх стран портал показывает одно и то же: безвизовый режим, до 30 дней. Мы смотрели это 13 декабря 2026 года.",
+        "en": "On the e-visa portal (evisa.e-gov.kg), under \"Do I need visa?\", we selected the United States, the United Kingdom and Germany in turn. For an ordinary passport the portal shows the same for all three: visa-free regime, up to 30 days. We looked on 13 December 2026."
+      }
+    },
+    {
+      "table": {
+        "head": [
+          { "ru": "Паспорт", "en": "Passport" },
+          { "ru": "Безвизовый режим", "en": "Visa-free regime" },
+          { "ru": "Источник", "en": "Source" }
+        ],
+        "rows": [
+          [
+            { "ru": "США", "en": "United States" },
+            { "ru": "до 30 дней", "en": "up to 30 days" },
+            { "ru": "портал evisa.e-gov.kg", "en": "evisa.e-gov.kg portal" }
+          ],
+          [
+            { "ru": "Великобритания", "en": "United Kingdom" },
+            { "ru": "до 30 дней", "en": "up to 30 days" },
+            { "ru": "портал evisa.e-gov.kg", "en": "evisa.e-gov.kg portal" }
+          ],
+          [
+            { "ru": "Германия", "en": "Germany" },
+            { "ru": "до 30 дней", "en": "up to 30 days" },
+            { "ru": "портал evisa.e-gov.kg", "en": "evisa.e-gov.kg portal" }
+          ]
+        ]
+      }
+    },
+    {
+      "p": {
+        "ru": "Режим определяется паспортом, по которому вы пересекли границу. Если у вас два гражданства, въезжайте и выезжайте по одному и тому же паспорту.",
+        "en": "The regime depends on the passport you used to cross the border. If you hold two citizenships, enter and leave on the same passport."
+      }
+    },
+    {
+      "note": {
+        "ru": "Совет про один паспорт при двух гражданствах — наш. В официальных источниках, которые мы открыли, такого требования нет, но система считает дни по документу, указанному при въезде.",
+        "en": "The advice to use one passport if you hold two citizenships is ours. The official sources we opened state no such requirement, but the system counts your days by the document used at entry."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Как считаются 30 дней",
+        "en": "How the 30 days are counted"
+      }
+    },
+    {
+      "p": {
+        "ru": "Постановление кабинета министров № 855 от 31 декабря 2025 года установило: граждане ряда стран могут находиться в Кыргызстане без визы суммарно до 30 календарных дней в течение каждого 60-дневного периода с момента въезда. В перечне стран МИД назвало, в частности, США, Великобританию и Германию. Мы читали пересказ МИД в публикации Kaktus.media, самого постановления не открывали.",
+        "en": "Cabinet resolution No. 855 of 31 December 2025 set the rule: citizens of a number of countries may stay in Kyrgyzstan without a visa for up to 30 calendar days in total within each 60-day period from entry. The Foreign Ministry named the United States, the United Kingdom and Germany among the countries on the list. We read the Ministry's statement as reported by Kaktus.media; we did not open the resolution itself."
+      }
+    },
+    {
+      "p": {
+        "ru": "Короткий выезд и повторный въезд не обнуляют лимит. Дни пребывания считает Единая система учёта внешней миграции. Ориентируйтесь на штамп и электронную отметку о въезде, а не на дату приезда в отель.",
+        "en": "A short trip abroad and re-entry do not reset the limit. Days are counted by the Unified External Migration Accounting System. Go by your entry record, not by the date you checked into a hotel."
+      }
+    },
+    {
+      "p": {
+        "ru": "По тому же сообщению МИД, по истечении срока нужно либо выехать, либо оформить визу, вид на жительство, разрешение на временное пребывание или другой допустимый документ. Безвиз не распространяется на тех, кто приезжает работать или учиться: для этого нужны отдельные разрешения.",
+        "en": "According to the same Ministry statement, when the period ends you must either leave or get a visa, a residence permit, a temporary stay permit or another permitted document. The visa-free regime does not cover people coming to work or study: those need separate permits."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Регистрация: срок сократили с 60 до 30 дней",
+        "en": "Registration: the period was cut from 60 to 30 days"
+      }
+    },
+    {
+      "p": {
+        "ru": "С 23 сентября 2026 года действует новый порядок регистрации иностранцев (постановление № 600 от 4 сентября 2026 года). По публикации Economist.kg срок пребывания без регистрации для ряда стран сократили с 60 до 30 дней. Среди них названы Великобритания, Германия и США.",
+        "en": "A new registration procedure for foreigners has applied since 23 September 2026 (resolution No. 600 of 4 September 2026). According to Economist.kg, the period you can stay without registration was cut from 60 to 30 days for a number of countries. The United Kingdom, Germany and the United States are among them."
+      }
+    },
+    {
+      "p": {
+        "ru": "Если вы планируете остаться дольше, регистрацию подаёт принимающая сторона: хозяин жилья, работодатель, учебное заведение или гостиница. Это делается через портал ereg.e-gov.kg или лично. При проживании в гостинице регистрацию обычно оформляет сама гостиница. Регистрация не продлевает разрешённый срок пребывания: после 30 дней в 60-дневном периоде вам всё равно нужно законное основание остаться.",
+        "en": "If you plan to stay longer, the host registers you: the property owner, an employer, a school or a hotel. This is done through the ereg.e-gov.kg portal or in person. In a hotel, the hotel usually does it. Registration does not extend your permitted stay: after 30 days in a 60-day period you still need a legal ground to remain."
+      }
+    },
+    {
+      "p": {
+        "ru": "Два срока легко перепутать. Первый показывает, сколько можно жить без регистрации. Второй показывает, сколько вообще можно быть в стране без визы. Подробнее — в [таблице по странам](/visa-free-and-registration-days-by-country-2026) и в [гайде про регистрацию при аренде](/register-after-renting-bishkek-2026).",
+        "en": "The two periods are easy to mix up. The first is how long you can live without registration. The second is how long you can be in the country at all without a visa. More in our [country table](/visa-free-and-registration-days-by-country-2026) and in the [guide on registration after renting](/register-after-renting-bishkek-2026)."
+      }
+    },
+    {
+      "note": {
+        "ru": "Точный текст приложения к постановлению № 600 со сроками по странам мы не открывали. Сокращение до 30 дней для США, Великобритании и Германии взято из публикации Economist.kg. Перед длительной поездкой уточните срок в Министерстве цифрового развития или при регистрации.",
+        "en": "We did not open the annex to resolution No. 600 with the per-country periods. The reduction to 30 days for the United States, the United Kingdom and Germany comes from the Economist.kg report. Before a long stay, confirm the period with the Digital Development Ministry or when you register."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Чем грозит просрочка",
+        "en": "What an overstay can cost"
+      }
+    },
+    {
+      "p": {
+        "ru": "По постановлению № 602, которое действует с 18 сентября 2026 года, за превышение разрешённого срока возможен отказ в следующем безвизовом въезде на период, равный установленному безвизовому сроку. Для вас это 30 дней. Так сообщает For.kg со ссылкой на Sputnik.kg. Штрафы мы здесь не называем: сумму нужно брать из официального текста закона. Что делать, если срок уже вышел, — в [гайде про просрочку](/overstay-kyrgyzstan-2026).",
+        "en": "Under resolution No. 602, in force since 18 September 2026, exceeding the permitted stay can lead to a refusal of the next visa-free entry for a period equal to the visa-free period. For you that is 30 days. This is reported by For.kg citing Sputnik.kg. We do not quote fines here: the amount must come from the official text of the law. If your time has already run out, see our [overstay guide](/overstay-kyrgyzstan-2026)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Как остаться дольше 30 дней",
+        "en": "How to stay longer than 30 days"
+      }
+    },
+    {
+      "p": {
+        "ru": "Регистрация и безвиз не дают права на более долгий срок. Нужен документ, на основании которого вы остаётесь:",
+        "en": "Registration and the visa-free regime do not entitle you to a longer stay. You need a document that gives you the ground to remain:"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "электронная виза нужной категории: [как её оформить](/evisa-kyrgyzstan);",
+          "en": "an e-visa of the right category: [how to apply](/evisa-kyrgyzstan);"
+        },
+        {
+          "ru": "разрешение на работу, если вы собираетесь работать: [гайд](/work-permit-foreigners-kyrgyzstan-2026);",
+          "en": "a work permit, if you will be working: [guide](/work-permit-foreigners-kyrgyzstan-2026);"
+        },
+        {
+          "ru": "учебная виза или регистрация студента: [гайд](/study-in-kyrgyzstan-student-visa-registration-2026);",
+          "en": "a study visa or student registration: [guide](/study-in-kyrgyzstan-student-visa-registration-2026);"
+        },
+        {
+          "ru": "вид на жительство: [гайд](/residence-permit-kyrgyzstan).",
+          "en": "a residence permit: [guide](/residence-permit-kyrgyzstan)."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Подробно о том, что делать до окончания 30 дней, — в [гайде про пребывание дольше 30 дней](/stay-longer-than-30-days-kyrgyzstan).",
+        "en": "What to do before your 30 days run out is covered in the [guide on staying longer than 30 days](/stay-longer-than-30-days-kyrgyzstan)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Перед поездкой",
+        "en": "Before you go"
+      }
+    },
+    {
+      "ol": [
+        {
+          "ru": "Откройте портал электронной визы и выберите страну паспорта: правила для разных стран менялись в этом году несколько раз.",
+          "en": "Open the e-visa portal and choose your passport country: the rules for different countries changed several times this year."
+        },
+        {
+          "ru": "Запишите дату въезда и посчитайте 30 дней вперёд. Если планируете выезжать и возвращаться, считайте суммарно в 60-дневном окне.",
+          "en": "Write down your entry date and count 30 days ahead. If you plan to leave and come back, count the total within the 60-day window."
+        },
+        {
+          "ru": "Если вы остаётесь дольше, заранее договоритесь с принимающей стороной о регистрации и решите, на каком основании будете оставаться после 30 дней.",
+          "en": "If you stay longer, agree on the registration with your host in advance and decide on what ground you will remain after 30 days."
+        },
+        {
+          "ru": "Сохраните электронную отметку о въезде и регистрационный талон: они пригодятся, если возникнет спор о днях.",
+          "en": "Keep the entry record and the registration slip: they help if there is a dispute about your days."
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Пункты 2–4 — наши рекомендации, не требования закона.",
+        "en": "Items 2 to 4 are our recommendations, not legal requirements."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Портал электронной визы МИД КР: «Нужна ли мне виза?» (США, Великобритания, Германия)",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "note": "обычный паспорт: безвизовый режим до 30 дней, 13.12.2026"
+    },
+    {
+      "title": "Kaktus.media: изменён порядок безвизового пребывания для граждан 55 стран (31.12.2025)",
+      "url": "https://kaktus.media/doc/538103_v_kyrgyzstane_izmenen_poriadok_bezvizovogo_prebyvaniia_dlia_grajdan_55_stran.html",
+      "note": "постановление № 855, 30 из 60 дней, список стран, 13.12.2026"
+    },
+    {
+      "title": "Economist.kg: в Кыргызстане изменили порядок регистрации иностранных граждан (21.09.2026)",
+      "url": "https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/",
+      "note": "срок без регистрации сокращён с 60 до 30 дней, 13.12.2026"
+    },
+    {
+      "title": "For.kg (Sputnik.kg): регистрация иностранных граждан — сроки, документы, штрафы (23.09.2026)",
+      "url": "https://www.for.kg/news-929892-ru.html",
+      "note": "порядок регистрации, постановление № 602 и последствия просрочки, 13.12.2026"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-13",
+      "ru": "Гайд опубликован.",
+      "en": "Guide published."
+    }
+  ]
+}

@@ -1,5 +1,47 @@
 [
   {
+    "slug": "kyrgyzstan-visa-for-us-uk-german-citizens-2026",
+    "date": "2026-12-13",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстан для граждан США, Великобритании и Германии: безвиз на 30 дней и что дальше",
+    "title_en": "Kyrgyzstan visa for US, UK and German citizens: 30 days visa-free and what comes next",
+    "summary_ru": "Граждане США, Великобритании и Германии въезжают в Кыргызстан без визы: до 30 дней суммарно в каждом 60-дневном периоде. Что считается днями, когда нужна регистрация, чем грозит просрочка и как остаться дольше.",
+    "summary_en": "Citizens of the United States, the United Kingdom and Germany enter Kyrgyzstan without a visa: up to 30 days in total in every 60-day period. What counts as a day, when registration is needed, what an overstay costs and how to stay longer.",
+    "guide": {
+      "num": 33,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня паспорт США, Великобритании или Германии, и я хочу поехать в Кыргызстан",
+        "en": "I hold a US, UK or German passport and want to travel to Kyrgyzstan"
+      },
+      "who": {
+        "ru": "Тем, кто едет в Кыргызстан с паспортом США, Великобритании или Германии: туристам, удалённым работникам, тем, кто планирует пожить несколько недель или дольше.",
+        "en": "Anyone travelling to Kyrgyzstan on a US, UK or German passport: tourists, remote workers, and people planning to stay a few weeks or longer."
+      },
+      "short": [
+        {
+          "ru": "Виза для въезда не нужна. Портал электронной визы МИД показывает для этих трёх стран: безвизовый режим, до 30 дней.",
+          "en": "You do not need a visa to enter. The Foreign Ministry e-visa portal shows for all three countries: visa-free regime, up to 30 days."
+        },
+        {
+          "ru": "Эти 30 дней считаются суммарно в каждом 60-дневном периоде с момента въезда, а не как новые 30 дней после каждого выезда.",
+          "en": "The 30 days are counted in total within each 60-day period from entry. Leaving and coming back does not start a fresh 30 days."
+        },
+        {
+          "ru": "Срок без регистрации для граждан США, Великобритании и Германии сокращён с 60 до 30 дней. Если вы остаётесь дольше, регистрацию оформляет принимающая сторона.",
+          "en": "The period without registration for US, UK and German citizens was cut from 60 to 30 days. If you stay longer, your host arranges the registration."
+        },
+        {
+          "ru": "После 30 дней нужно выехать или оформить визу, вид на жительство или другое разрешение. За превышение срока могут отказать во въезде без визы в следующий раз.",
+          "en": "After 30 days you must leave or get a visa, a residence permit or another permit. An overstay can cost you visa-free entry next time."
+        }
+      ]
+    },
+    "checked": "2026-12-13",
+    "sources": 4
+  },
+  {
     "slug": "ala-archa-by-bus-winter-2026",
     "date": "2026-12-07",
     "category": "living",
