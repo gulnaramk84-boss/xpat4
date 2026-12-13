@@ -150,6 +150,7 @@ const map = {
   BACK_URL: g || isPage ? '/guides' : '/news', BACK_RU: g || isPage ? 'Все гайды' : 'Новости и статьи', BACK_EN: g || isPage ? 'All guides' : 'News and articles',
   SHORT: shortBox, NEXT: nextBox,
   SLUG: slug,
+  LEADFORM: (art.category === 'visa' && art.guide && !isPage) ? read(path.join(__dirname, 'leadform.html')).replace('{{SLUG}}', slug) : '',
   TITLE_RU_TEXT: escHtml(plain(title.ru)),
   TITLE_RU_ATTR: escAttr(toHtml(title.ru)),
   TITLE_EN_ATTR: escAttr(toHtml(title.en)),
