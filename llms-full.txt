@@ -2449,6 +2449,71 @@ Sources:
 
 ---
 
+## Visa on arrival in Kyrgyzstan: is there one for India, Pakistan and Gulf residents
+
+URL: https://xpat4.org/en/visa-on-arrival-kyrgyzstan-2026  
+Russian: https://xpat4.org/visa-on-arrival-kyrgyzstan-2026  
+Last checked: 2026-12-13
+  
+Status of the rules described: in_force
+
+Many people search for "visa on arrival Kyrgyzstan". In the official sources we opened there is no visa on arrival for Indian and Pakistani citizens: you need an e-visa before you fly. What the Foreign Ministry portal shows and why you should not count on a visa at the airport.
+
+Situation: I want to get a visa at the airport when I land in Kyrgyzstan
+Who it is for: Anyone flying to Kyrgyzstan on an Indian, Pakistani or other passport that needs a visa, including people living in the UAE or another Gulf country.
+
+Short answer:
+- The Foreign Ministry e-visa portal presents the e-visa as the way to get permission to enter. We found no visa on arrival for Indian and Pakistani citizens in the official sources.
+- For ordinary Indian and Pakistani passports the portal shows: no visa-free entry. Get the e-visa before you fly.
+- The portal asks you not to buy a ticket until you receive the e-visa approval, and the fee for a rejected application is not refunded.
+- A residence card of the UAE or another Gulf country gives a simplified procedure for a tourist visa of up to 1 month, not a visa on arrival.
+
+### What the official portal says
+
+On the Foreign Ministry e-visa portal (evisa.e-gov.kg) the FAQ section describes the e-visa as the easiest way to get permission to enter: you complete an online application and pay by card instead of applying at a consulate. After the confirmation you can enter during the validity of the e-visa. We read the portal on 13 December 2026. We found no mention of "visa on arrival" in these sections.
+
+A missing mention does not prove that no country can get a visa on arrival. So we say it carefully: in the official sources we opened there is none for India and Pakistan. Do not rely on it.
+
+### What the "Do I need visa?" section shows
+
+We selected the passport countries in turn. The data for an ordinary passport on 13 December 2026:
+
+| Passport | Visa-free regime | What next |
+|---|---|---|
+| India | no | e-visa; simplified procedure with a Gulf resident card |
+| Pakistan | no | e-visa; simplified procedure with a Gulf resident card |
+| UAE | up to 180 days | no visa, for UAE citizens only |
+| Saudi Arabia | up to 180 days | no visa, for Saudi citizens only |
+
+For Indian and Pakistani passports the portal adds: there is a simplified procedure and a chance to get a tourist visa of up to 1 month if you hold a resident card of the UAE, Kuwait, Qatar, Brunei, Oman, Bahrain or Saudi Arabia. This is also an e-visa, applied for in advance. Details: guide for Gulf residents (https://xpat4.org/kyrgyzstan-visa-for-uae-gulf-residents-2026), guide for Indian citizens (https://xpat4.org/kyrgyzstan-visa-for-indian-citizens), guide for Pakistani citizens (https://xpat4.org/kyrgyzstan-visa-for-pakistani-citizens).
+
+### How to avoid being refused at the airport
+
+1. Open the portal and choose your passport country in the "Do I need visa?" section.
+2. Apply for the e-visa in advance. The form is completed in English and mistakes lead to rejection. The steps are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+3. Do not buy a ticket until you receive the approval notice: the portal asks for this directly.
+4. Check the status of your application: how to do it (https://xpat4.org/check-kyrgyzstan-evisa-status-online).
+5. Print or save the approved visa and take it with you to the airport.
+
+Note: Item 5 is our advice, not a requirement of the portal.
+
+### A visa at Manas airport: exit visa only, and not for everyone
+
+A news item of 25 October 2026 causes confusion. According to the Consular Department of the Foreign Ministry as reported by Economist.kg, citizens of 67 countries who overstayed can get an exit visa right at Manas airport, at a triple tariff. This is an exit visa for people who have already overstayed, not an entry visa. The list of these 67 countries given by Economist.kg includes neither India nor Pakistan. The Ministry recommends everyone else to apply in advance through the e-visa portal.
+
+If your time has already run out, read our overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026) and the one on entry bans (https://xpat4.org/entry-ban-kyrgyzstan-foreigners-2026).
+
+### Why the internet says otherwise
+
+Search results show many travel sites claiming that some nationalities can get a visa on arrival at Manas. Their lists disagree. We did not open those sites and cannot cite them. The only reliable way is to check your passport country on the Foreign Ministry portal and not to fly without an approved e-visa if the portal says a visa is needed.
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (Индия, Пакистан, ОАЭ, Саудовская Аравия): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: часто задаваемые вопросы и важная информация: https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Economist.kg: иностранцы смогут оформить выездную визу в аэропорту «Манас», но втрое дороже (25.10.2026): https://economist.kg/pravo-znat/2026/10/25/manas-vyezdnaya-viza-troynoy-tarif/
+
+---
+
 ## Your resume as a page people remember
 
 URL: https://xpat4.org/en/resumelink-resume-page-styles  

@@ -126,6 +126,48 @@
     "sources": 4
   },
   {
+    "slug": "visa-on-arrival-kyrgyzstan-2026",
+    "date": "2026-12-13",
+    "category": "visa",
+    "title_ru": "Виза по прилёту в Кыргызстан: есть ли она для Индии, Пакистана и жителей стран Залива",
+    "title_en": "Visa on arrival in Kyrgyzstan: is there one for India, Pakistan and Gulf residents",
+    "summary_ru": "Многие ищут «visa on arrival Kyrgyzstan». В официальных источниках, которые мы открыли, визы по прилёту для граждан Индии и Пакистана нет: нужна электронная виза до вылета. Что показывает портал МИД и почему не стоит рассчитывать на визу в аэропорту.",
+    "summary_en": "Many people search for \"visa on arrival Kyrgyzstan\". In the official sources we opened there is no visa on arrival for Indian and Pakistani citizens: you need an e-visa before you fly. What the Foreign Ministry portal shows and why you should not count on a visa at the airport.",
+    "guide": {
+      "num": 36,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я хочу получить визу в аэропорту Кыргызстана по прилёту",
+        "en": "I want to get a visa at the airport when I land in Kyrgyzstan"
+      },
+      "who": {
+        "ru": "Тем, кто летит в Кыргызстан с паспортом Индии, Пакистана или другой страны, для которой нужна виза, в том числе живёт в ОАЭ или другой стране Залива.",
+        "en": "Anyone flying to Kyrgyzstan on an Indian, Pakistani or other passport that needs a visa, including people living in the UAE or another Gulf country."
+      },
+      "short": [
+        {
+          "ru": "Официальный портал электронной визы МИД называет e-visa способом получить разрешение на въезд. Визы по прилёту для граждан Индии и Пакистана мы в официальных источниках не нашли.",
+          "en": "The Foreign Ministry e-visa portal presents the e-visa as the way to get permission to enter. We found no visa on arrival for Indian and Pakistani citizens in the official sources."
+        },
+        {
+          "ru": "Для обычных паспортов Индии и Пакистана портал показывает: безвиза нет. Оформляйте электронную визу до вылета.",
+          "en": "For ordinary Indian and Pakistani passports the portal shows: no visa-free entry. Get the e-visa before you fly."
+        },
+        {
+          "ru": "Портал просит не покупать билет до уведомления об одобрении электронной визы, а плата за отклонённую заявку не возвращается.",
+          "en": "The portal asks you not to buy a ticket until you receive the e-visa approval, and the fee for a rejected application is not refunded."
+        },
+        {
+          "ru": "Вид на жительство в ОАЭ и других странах Залива даёт упрощённую процедуру на туристическую визу до 1 месяца, но не визу по прилёту.",
+          "en": "A residence card of the UAE or another Gulf country gives a simplified procedure for a tourist visa of up to 1 month, not a visa on arrival."
+        }
+      ]
+    },
+    "checked": "2026-12-13",
+    "sources": 3
+  },
+  {
     "slug": "ala-archa-by-bus-winter-2026",
     "date": "2026-12-07",
     "category": "living",

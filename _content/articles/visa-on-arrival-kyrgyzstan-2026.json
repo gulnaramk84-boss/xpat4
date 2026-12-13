@@ -1,0 +1,204 @@
+{
+  "slug": "visa-on-arrival-kyrgyzstan-2026",
+  "date": "2026-12-13",
+  "checked": "2026-12-13",
+  "category": "visa",
+  "title": {
+    "ru": "Виза по прилёту в Кыргызстан: есть ли она для Индии, Пакистана и жителей стран Залива",
+    "en": "Visa on arrival in Kyrgyzstan: is there one for India, Pakistan and Gulf residents"
+  },
+  "summary": {
+    "ru": "Многие ищут «visa on arrival Kyrgyzstan». В официальных источниках, которые мы открыли, визы по прилёту для граждан Индии и Пакистана нет: нужна электронная виза до вылета. Что показывает портал МИД и почему не стоит рассчитывать на визу в аэропорту.",
+    "en": "Many people search for \"visa on arrival Kyrgyzstan\". In the official sources we opened there is no visa on arrival for Indian and Pakistani citizens: you need an e-visa before you fly. What the Foreign Ministry portal shows and why you should not count on a visa at the airport."
+  },
+  "guide": {
+    "num": 36,
+    "group": "stay",
+    "status": "in_force",
+    "situation": {
+      "ru": "Я хочу получить визу в аэропорту Кыргызстана по прилёту",
+      "en": "I want to get a visa at the airport when I land in Kyrgyzstan"
+    },
+    "who": {
+      "ru": "Тем, кто летит в Кыргызстан с паспортом Индии, Пакистана или другой страны, для которой нужна виза, в том числе живёт в ОАЭ или другой стране Залива.",
+      "en": "Anyone flying to Kyrgyzstan on an Indian, Pakistani or other passport that needs a visa, including people living in the UAE or another Gulf country."
+    },
+    "short": [
+      {
+        "ru": "Официальный портал электронной визы МИД называет e-visa способом получить разрешение на въезд. Визы по прилёту для граждан Индии и Пакистана мы в официальных источниках не нашли.",
+        "en": "The Foreign Ministry e-visa portal presents the e-visa as the way to get permission to enter. We found no visa on arrival for Indian and Pakistani citizens in the official sources."
+      },
+      {
+        "ru": "Для обычных паспортов Индии и Пакистана портал показывает: безвиза нет. Оформляйте электронную визу до вылета.",
+        "en": "For ordinary Indian and Pakistani passports the portal shows: no visa-free entry. Get the e-visa before you fly."
+      },
+      {
+        "ru": "Портал просит не покупать билет до уведомления об одобрении электронной визы, а плата за отклонённую заявку не возвращается.",
+        "en": "The portal asks you not to buy a ticket until you receive the e-visa approval, and the fee for a rejected application is not refunded."
+      },
+      {
+        "ru": "Вид на жительство в ОАЭ и других странах Залива даёт упрощённую процедуру на туристическую визу до 1 месяца, но не визу по прилёту.",
+        "en": "A residence card of the UAE or another Gulf country gives a simplified procedure for a tourist visa of up to 1 month, not a visa on arrival."
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Что говорит официальный портал",
+        "en": "What the official portal says"
+      }
+    },
+    {
+      "p": {
+        "ru": "На портале электронной визы МИД (evisa.e-gov.kg) раздел «Часто задаваемые вопросы» описывает e-visa как простейший способ получить разрешение на въезд: заполнить заявку онлайн и оплатить картой вместо подачи документов в консульство. После получения подтверждения через портал можно въезжать в течение срока действия визы. Мы читали портал 13 декабря 2026 года. Слов «виза по прилёту» или «visa on arrival» в этих разделах мы не нашли.",
+        "en": "On the Foreign Ministry e-visa portal (evisa.e-gov.kg) the FAQ section describes the e-visa as the easiest way to get permission to enter: you complete an online application and pay by card instead of applying at a consulate. After the confirmation you can enter during the validity of the e-visa. We read the portal on 13 December 2026. We found no mention of \"visa on arrival\" in these sections."
+      }
+    },
+    {
+      "p": {
+        "ru": "Отсутствие упоминания не доказывает, что визы по прилёту нет ни для одной страны. Поэтому мы пишем осторожно: в официальных источниках, которые мы открыли, её для Индии и Пакистана нет. Опираться на неё не стоит.",
+        "en": "A missing mention does not prove that no country can get a visa on arrival. So we say it carefully: in the official sources we opened there is none for India and Pakistan. Do not rely on it."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что показывает раздел «Нужна ли мне виза?»",
+        "en": "What the \"Do I need visa?\" section shows"
+      }
+    },
+    {
+      "p": {
+        "ru": "Мы выбрали страны паспорта по очереди. Данные для обычного паспорта на 13 декабря 2026 года:",
+        "en": "We selected the passport countries in turn. The data for an ordinary passport on 13 December 2026:"
+      }
+    },
+    {
+      "table": {
+        "head": [
+          { "ru": "Паспорт", "en": "Passport" },
+          { "ru": "Безвизовый режим", "en": "Visa-free regime" },
+          { "ru": "Что дальше", "en": "What next" }
+        ],
+        "rows": [
+          [
+            { "ru": "Индия", "en": "India" },
+            { "ru": "нет", "en": "no" },
+            { "ru": "электронная виза; упрощённая процедура с резидентской картой Залива", "en": "e-visa; simplified procedure with a Gulf resident card" }
+          ],
+          [
+            { "ru": "Пакистан", "en": "Pakistan" },
+            { "ru": "нет", "en": "no" },
+            { "ru": "электронная виза; упрощённая процедура с резидентской картой Залива", "en": "e-visa; simplified procedure with a Gulf resident card" }
+          ],
+          [
+            { "ru": "ОАЭ", "en": "UAE" },
+            { "ru": "до 180 дней", "en": "up to 180 days" },
+            { "ru": "виза не нужна, только для граждан ОАЭ", "en": "no visa, for UAE citizens only" }
+          ],
+          [
+            { "ru": "Саудовская Аравия", "en": "Saudi Arabia" },
+            { "ru": "до 180 дней", "en": "up to 180 days" },
+            { "ru": "виза не нужна, только для граждан Саудовской Аравии", "en": "no visa, for Saudi citizens only" }
+          ]
+        ]
+      }
+    },
+    {
+      "p": {
+        "ru": "Для паспортов Индии и Пакистана портал добавляет: есть упрощённая процедура и возможность получить туристическую визу до 1 месяца, если у вас резидентская карта ОАЭ, Кувейта, Катара, Брунея, Омана, Бахрейна или Саудовской Аравии. Это тоже электронная виза, подаётся заранее. Подробно: [гайд для жителей Залива](/kyrgyzstan-visa-for-uae-gulf-residents-2026), [гайд для граждан Индии](/kyrgyzstan-visa-for-indian-citizens), [гайд для граждан Пакистана](/kyrgyzstan-visa-for-pakistani-citizens).",
+        "en": "For Indian and Pakistani passports the portal adds: there is a simplified procedure and a chance to get a tourist visa of up to 1 month if you hold a resident card of the UAE, Kuwait, Qatar, Brunei, Oman, Bahrain or Saudi Arabia. This is also an e-visa, applied for in advance. Details: [guide for Gulf residents](/kyrgyzstan-visa-for-uae-gulf-residents-2026), [guide for Indian citizens](/kyrgyzstan-visa-for-indian-citizens), [guide for Pakistani citizens](/kyrgyzstan-visa-for-pakistani-citizens)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что делать, чтобы не остаться без въезда",
+        "en": "How to avoid being refused at the airport"
+      }
+    },
+    {
+      "ol": [
+        {
+          "ru": "Откройте портал и выберите страну паспорта в разделе «Нужна ли мне виза?».",
+          "en": "Open the portal and choose your passport country in the \"Do I need visa?\" section."
+        },
+        {
+          "ru": "Подайте заявку на электронную визу заранее. Заявка заполняется на английском, ошибки ведут к отказу. Порядок шагов — в [гайде про электронную визу](/evisa-kyrgyzstan).",
+          "en": "Apply for the e-visa in advance. The form is completed in English and mistakes lead to rejection. The steps are in our [e-visa guide](/evisa-kyrgyzstan)."
+        },
+        {
+          "ru": "Не покупайте билет, пока не получите уведомление об одобрении: об этом прямо просит портал.",
+          "en": "Do not buy a ticket until you receive the approval notice: the portal asks for this directly."
+        },
+        {
+          "ru": "Проверьте статус заявки: [как это сделать](/check-kyrgyzstan-evisa-status-online).",
+          "en": "Check the status of your application: [how to do it](/check-kyrgyzstan-evisa-status-online)."
+        },
+        {
+          "ru": "Распечатайте или сохраните одобренную визу и возьмите её с собой в аэропорт.",
+          "en": "Print or save the approved visa and take it with you to the airport."
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Пункт 5 — наш совет, а не требование портала.",
+        "en": "Item 5 is our advice, not a requirement of the portal."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Виза в аэропорту «Манас»: только выездная, и не для всех",
+        "en": "A visa at Manas airport: exit visa only, and not for everyone"
+      }
+    },
+    {
+      "p": {
+        "ru": "Путаницу создаёт новость от 25 октября 2026 года. По сообщению Консульского департамента МИД КР в изложении Economist.kg, граждане 67 государств, которые нарушили срок пребывания, могут оформить выездную визу прямо в аэропорту «Манас», но по тройному тарифу. Это виза на выезд для тех, кто уже просрочил, а не виза на въезд. В списке этих 67 государств, который приводит Economist.kg, нет ни Индии, ни Пакистана. Остальным МИД рекомендует подавать документы заранее через электронный портал.",
+        "en": "A news item of 25 October 2026 causes confusion. According to the Consular Department of the Foreign Ministry as reported by Economist.kg, citizens of 67 countries who overstayed can get an exit visa right at Manas airport, at a triple tariff. This is an exit visa for people who have already overstayed, not an entry visa. The list of these 67 countries given by Economist.kg includes neither India nor Pakistan. The Ministry recommends everyone else to apply in advance through the e-visa portal."
+      }
+    },
+    {
+      "p": {
+        "ru": "Если срок уже вышел, читайте [гайд про просрочку](/overstay-kyrgyzstan-2026) и [про запрет на въезд](/entry-ban-kyrgyzstan-foreigners-2026).",
+        "en": "If your time has already run out, read our [overstay guide](/overstay-kyrgyzstan-2026) and the one on [entry bans](/entry-ban-kyrgyzstan-foreigners-2026)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Почему в интернете пишут иначе",
+        "en": "Why the internet says otherwise"
+      }
+    },
+    {
+      "p": {
+        "ru": "В поиске много туристических сайтов, которые пишут, что виза по прилёту в «Манасе» есть для некоторых стран. Списки у них расходятся. Мы эти сайты не открывали и ссылаться на них не можем. Единственный надёжный путь: проверять страну паспорта на портале МИД и не лететь без одобренной электронной визы, если портал говорит, что виза нужна.",
+        "en": "Search results show many travel sites claiming that some nationalities can get a visa on arrival at Manas. Their lists disagree. We did not open those sites and cannot cite them. The only reliable way is to check your passport country on the Foreign Ministry portal and not to fly without an approved e-visa if the portal says a visa is needed."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Портал электронной визы МИД КР: «Нужна ли мне виза?» (Индия, Пакистан, ОАЭ, Саудовская Аравия)",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "note": "режимы по паспортам, упрощённая процедура с резидентской картой Залива, 13.12.2026"
+    },
+    {
+      "title": "Портал электронной визы МИД КР: часто задаваемые вопросы и важная информация",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+      "note": "e-visa как способ получить разрешение на въезд, совет не покупать билет до одобрения, 13.12.2026"
+    },
+    {
+      "title": "Economist.kg: иностранцы смогут оформить выездную визу в аэропорту «Манас», но втрое дороже (25.10.2026)",
+      "url": "https://economist.kg/pravo-znat/2026/10/25/manas-vyezdnaya-viza-troynoy-tarif/",
+      "note": "выездная виза в аэропорту для граждан 67 государств, список стран, 13.12.2026"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-13",
+      "ru": "Гайд опубликован.",
+      "en": "Guide published."
+    }
+  ]
+}
