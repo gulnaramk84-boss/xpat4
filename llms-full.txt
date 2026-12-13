@@ -2368,6 +2368,87 @@ Sources:
 
 ---
 
+## Kyrgyzstan visa for South Korean citizens: 30 days visa-free and what comes next
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-korean-citizens-2026  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-korean-citizens-2026  
+Last checked: 2026-12-13
+  
+Status of the rules described: in_force
+
+Citizens of the Republic of Korea (South Korea) enter Kyrgyzstan without a visa: up to 30 days in total in every 60-day period. What counts as a day, when registration is needed, what an overstay costs and how to stay longer.
+
+Situation: I hold a South Korean passport and want to travel to Kyrgyzstan
+Who it is for: Anyone travelling to Kyrgyzstan on a South Korean passport: tourists, remote workers, and people planning to stay a few weeks or longer.
+
+Short answer:
+- You do not need a visa to enter. The Foreign Ministry e-visa portal shows for a South Korean passport: visa-free regime, up to 30 days.
+- The 30 days are counted in total within each 60-day period from entry. Leaving and coming back does not start a fresh 30 days.
+- The period without registration for South Korean citizens was cut from 60 to 30 days. If you stay longer, your host arranges the registration.
+- After 30 days you must leave or get a visa, a residence permit or another permit. An overstay can cost you visa-free entry next time.
+
+### What the Foreign Ministry portal shows
+
+On the e-visa portal (evisa.e-gov.kg), under "Do I need visa?", we selected Korea (the Republic of Korea, not the DPRK). For an ordinary passport the portal shows: visa-free regime, up to 30 days. We looked on 13 December 2026.
+
+| Passport | Visa-free regime | Source |
+|---|---|---|
+| Republic of Korea | up to 30 days | evisa.e-gov.kg portal |
+
+The regime depends on the passport you used to cross the border. If you hold two citizenships, enter and leave on the same passport.
+
+Note: The advice to use one passport if you hold two citizenships is ours. The official sources we opened state no such requirement, but the system counts your days by the document used at entry.
+
+### How the 30 days are counted
+
+Cabinet resolution No. 855 of 31 December 2025 set the rule: citizens of a number of countries may stay in Kyrgyzstan without a visa for up to 30 calendar days in total within each 60-day period from entry. The Foreign Ministry named the Republic of Korea among the countries on the list. We read the Ministry's statement as reported by Kaktus.media; we did not open the resolution itself.
+
+A short trip abroad and re-entry do not reset the limit. Days are counted by the Unified External Migration Accounting System. Go by your entry record, not by the date you checked into a hotel.
+
+According to the same Ministry statement, when the period ends you must either leave or get a visa, a residence permit, a temporary stay permit or another permitted document. The visa-free regime does not cover people coming to work or study: those need separate permits.
+
+### Registration: the period was cut from 60 to 30 days
+
+A new registration procedure for foreigners has applied since 23 September 2026 (resolution No. 600 of 4 September 2026). According to Economist.kg, the period you can stay without registration was cut from 60 to 30 days for a number of countries. South Korea is among them.
+
+If you plan to stay longer, the host registers you: the property owner, an employer, a school or a hotel. This is done through the ereg.e-gov.kg portal or in person. In a hotel, the hotel usually does it. Registration does not extend your permitted stay: after 30 days in a 60-day period you still need a legal ground to remain.
+
+The two periods are easy to mix up. The first is how long you can live without registration. The second is how long you can be in the country at all without a visa. More in our country table (https://xpat4.org/visa-free-and-registration-days-by-country-2026) and in the guide on registration after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+Note: We did not open the annex to resolution No. 600 with the per-country periods. The reduction to 30 days for South Korea comes from the Economist.kg report. Before a long stay, confirm the period with the Digital Development Ministry or when you register.
+
+### What an overstay can cost
+
+Under resolution No. 602, in force since 18 September 2026, exceeding the permitted stay can lead to a refusal of the next visa-free entry for a period equal to the visa-free period. For you that is 30 days. This is reported by For.kg citing Sputnik.kg. We do not quote fines here: the amount must come from the official text of the law. If your time has already run out, see our overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026).
+
+### How to stay longer than 30 days
+
+Registration and the visa-free regime do not entitle you to a longer stay. You need a document that gives you the ground to remain:
+
+- an e-visa of the right category: how to apply (https://xpat4.org/evisa-kyrgyzstan);
+- a work permit, if you will be working: guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026);
+- a study visa or student registration: guide (https://xpat4.org/study-in-kyrgyzstan-student-visa-registration-2026);
+- a residence permit: guide (https://xpat4.org/residence-permit-kyrgyzstan).
+
+What to do before your 30 days run out is covered in the guide on staying longer than 30 days (https://xpat4.org/stay-longer-than-30-days-kyrgyzstan).
+
+### Before you go
+
+1. Open the e-visa portal and choose your passport country: the rules for different countries changed several times this year.
+2. Write down your entry date and count 30 days ahead. If you plan to leave and come back, count the total within the 60-day window.
+3. If you stay longer, agree on the registration with your host in advance and decide on what ground you will remain after 30 days.
+4. Keep the entry record and the registration slip: they help if there is a dispute about your days.
+
+Note: Items 2 to 4 are our recommendations, not legal requirements.
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (Korea): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Kaktus.media: изменён порядок безвизового пребывания для граждан 55 стран (31.12.2025): https://kaktus.media/doc/538103_v_kyrgyzstane_izmenen_poriadok_bezvizovogo_prebyvaniia_dlia_grajdan_55_stran.html
+- Economist.kg: в Кыргызстане изменили порядок регистрации иностранных граждан (21.09.2026): https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/
+- For.kg (Sputnik.kg): регистрация иностранных граждан — сроки, документы, штрафы (23.09.2026): https://www.for.kg/news-929892-ru.html
+
+---
+
 ## Your resume as a page people remember
 
 URL: https://xpat4.org/en/resumelink-resume-page-styles  
