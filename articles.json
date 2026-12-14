@@ -1,5 +1,47 @@
 [
   {
+    "slug": "bishkek-smog-winter-2026",
+    "date": "2026-12-14",
+    "category": "living",
+    "title_ru": "Смог в Бишкеке зимой: когда воздух хуже всего и где смотреть цифры",
+    "title_en": "Bishkek smog in winter: when the air is worst and where to check it",
+    "summary_ru": "Зимой воздух в Бишкеке бывает одним из самых грязных в мире. Хуже всего в безветренные туманные утра. Как читать карты загрязнения, откуда дым и что можно сделать у себя дома.",
+    "summary_en": "In winter Bishkek's air can rank among the worst in the world. Calm, foggy mornings are the worst. How to read the pollution maps, where the smoke comes from and what you can do at home.",
+    "guide": {
+      "num": 37,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я живу в Бишкеке, а за окном серый туман и пахнет гарью",
+        "en": "I live in Bishkek, and outside it's grey haze and smells of smoke"
+      },
+      "who": {
+        "ru": "Тем, кто живёт в Бишкеке зимой или приезжает с ноября по март.",
+        "en": "For anyone living in Bishkek in winter or visiting between November and March."
+      },
+      "short": [
+        {
+          "ru": "8 декабря 2026 года Бишкек был первым в мировом рейтинге IQAir по грязному воздуху.",
+          "en": "On 8 December 2026 Bishkek topped IQAir's world ranking for polluted air."
+        },
+        {
+          "ru": "Хуже всего в безветренные туманные утра: инверсия держит дым над городом.",
+          "en": "Calm, foggy mornings are the worst: an inversion traps the smoke over the city."
+        },
+        {
+          "ru": "До половины зимнего смога даёт частный сектор, который топит углём.",
+          "en": "Up to half of winter smog comes from private houses burning coal."
+        },
+        {
+          "ru": "Смотрите карту по районам в IQAir или на aq.kg, а не одно число на весь город.",
+          "en": "Check the district map on IQAir or aq.kg, not a single figure for the whole city."
+        }
+      ]
+    },
+    "checked": "2026-12-14",
+    "sources": 9
+  },
+  {
     "slug": "kyrgyzstan-visa-for-us-uk-german-citizens-2026",
     "date": "2026-12-13",
     "category": "visa",
@@ -1505,8 +1547,8 @@
         }
       ]
     },
-    "checked": "2026-12-04",
-    "sources": 6
+    "checked": "2026-12-14",
+    "sources": 8
   },
   {
     "slug": "mobile-internet-kyrgyzstan-2026",

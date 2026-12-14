@@ -1,7 +1,7 @@
 {
   "slug": "heating-season-bishkek-2026",
   "date": "2026-11-02",
-  "checked": "2026-12-04",
+  "checked": "2026-12-14",
   "category": "living",
   "title": {
     "ru": "Отопительный сезон в Бишкеке 2026: когда дали тепло и что в квитанции",
@@ -85,6 +85,12 @@
       }
     },
     {
+      "p": {
+        "ru": "13 декабря власти попросили экономить и дальше: не включать чайник в утренний пик и стиральную машину вечером, а бизнесу ограничить потребление с 18:00 до 22:00. В НЭСК называют это рекомендацией. В тот же день мэрия сообщила, что ТЭЦ Бишкека работает на 450 МВт: 11 котлов и семь турбин, запас угля 241 тысяча тонн.",
+        "en": "On 13 December the authorities asked people to cut back further: no kettle during the morning peak, no washing machine in the evening, and businesses to limit use from 18:00 to 22:00. NESK calls this a recommendation. The same day the mayor's office said the Bishkek power and heating plant was running at 450 MW, with 11 boilers and seven turbines and 241,000 tonnes of coal in stock."
+      }
+    },
+    {
       "h2": {
         "ru": "Если в квартире холодно",
         "en": "If your apartment is cold"
@@ -127,9 +133,22 @@
     {
       "title": "Economist.kg: лимит мощности в часы пик снизили до 3 кВт (4 декабря 2026)",
       "url": "https://economist.kg/enierghietika/2026/12/04/v-kyrgyzstane-snizili-limit-moshchnosti-potrebleniia-elektroenergii-do-3-kvt-v-chasy-pik/"
+    },
+    {
+      "title": "Kaktus.media: населению и бизнесу советуют экономить свет (13 декабря 2026)",
+      "url": "https://kaktus.media/doc/558397_naseleniu_i_biznesy_sovetyut_ekonomit_svet._a_kak_na_etom_fone_vedyt_sebia_gosorgany.html"
+    },
+    {
+      "title": "24.kg: ТЭЦ Бишкека готова к повышенным нагрузкам (13 декабря 2026)",
+      "url": "https://24.kg/article/tec-bishkeka-gotova-k-povyshennym-nagruzkam-iz-za-poholodaniya-meriya"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-14",
+      "ru": "Добавили призыв властей экономить свет в часы пик и данные о работе ТЭЦ на 13 декабря.",
+      "en": "Added the 13 December call to save power at peak hours and the plant's status that day."
+    },
     {
       "date": "2026-12-04",
       "ru": "Добавили временный лимит мощности в часы пик: 3 кВт, а в многоквартирных домах без другого отопления 5 кВт.",

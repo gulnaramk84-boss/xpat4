@@ -513,7 +513,7 @@ Sources:
 
 URL: https://xpat4.org/en/heating-season-bishkek-2026  
 Russian: https://xpat4.org/heating-season-bishkek-2026  
-Last checked: 2026-12-04
+Last checked: 2026-12-14
   
 Status of the rules described: in_force
 
@@ -552,6 +552,8 @@ Note: While not every building is warm yet, some residents turn to electric heat
 
 On December 4, 2026, local media reported that the national grid company had temporarily cut the power limit. For households it is now 3 kW instead of 5 kW. For residents of apartment buildings with no heating other than electricity it is 5 kW instead of 7 kW. The hours are 07:00 to 09:00 and 18:00 to 22:00. What counts is the appliances running at the same time. If you go over, the meter cuts the power and restores it once the load drops. A 2 kW kettle plus a 1.5 kW heater is already over 3 kW. The grid company's round-the-clock number is 105. No end date has been reported.
 
+On 13 December the authorities asked people to cut back further: no kettle during the morning peak, no washing machine in the evening, and businesses to limit use from 18:00 to 22:00. NESK calls this a recommendation. The same day the mayor's office said the Bishkek power and heating plant was running at 450 MW, with 11 boilers and seven turbines and 241,000 tonnes of coal in stock.
+
 ### If your apartment is cold
 
 Connections are being made in batches, and the city hall has already asked residents to be patient while crews finish adjusting the networks after the season's launch. If your radiators stay cold for several days, you can contact your management company or Bishkekteploenergo directly — but keep in mind that in the first days of the season, not every building is connected yet.
@@ -565,6 +567,8 @@ Sources:
 - 24.kg: в Бишкеке новые тарифы на техобслуживание систем отопления и горячей воды (1 июля 2026): https://24.kg/obschestvo/380327_vbishkeke_novyie_tarifyi_natehobslujivanie_sistem_otopleniya_igoryachey_vodyi/
 - 24.kg: потребление электричества в часы пик ограничат до 3 киловатт (4 декабря 2026): https://24.kg/article/v-kyrgyzstane-ogranichat-potreblenie-elektrichestva-v-chasy-pik-do-3-kilovatt
 - Economist.kg: лимит мощности в часы пик снизили до 3 кВт (4 декабря 2026): https://economist.kg/enierghietika/2026/12/04/v-kyrgyzstane-snizili-limit-moshchnosti-potrebleniia-elektroenergii-do-3-kvt-v-chasy-pik/
+- Kaktus.media: населению и бизнесу советуют экономить свет (13 декабря 2026): https://kaktus.media/doc/558397_naseleniu_i_biznesy_sovetyut_ekonomit_svet._a_kak_na_etom_fone_vedyt_sebia_gosorgany.html
+- 24.kg: ТЭЦ Бишкека готова к повышенным нагрузкам (13 декабря 2026): https://24.kg/article/tec-bishkeka-gotova-k-povyshennym-nagruzkam-iz-za-poholodaniya-meriya
 
 ---
 
@@ -2514,6 +2518,64 @@ Sources:
 
 ---
 
+## Bishkek smog in winter: when the air is worst and where to check it
+
+URL: https://xpat4.org/en/bishkek-smog-winter-2026  
+Russian: https://xpat4.org/bishkek-smog-winter-2026  
+Last checked: 2026-12-14
+  
+Status of the rules described: in_force
+
+In winter Bishkek's air can rank among the worst in the world. Calm, foggy mornings are the worst. How to read the pollution maps, where the smoke comes from and what you can do at home.
+
+Situation: I live in Bishkek, and outside it's grey haze and smells of smoke
+Who it is for: For anyone living in Bishkek in winter or visiting between November and March.
+
+Short answer:
+- On 8 December 2026 Bishkek topped IQAir's world ranking for polluted air.
+- Calm, foggy mornings are the worst: an inversion traps the smoke over the city.
+- Up to half of winter smog comes from private houses burning coal.
+- Check the district map on IQAir or aq.kg, not a single figure for the whole city.
+
+Yes, Bishkek's winter air can be genuinely bad, and it's not just your imagination. On 8 December 2026 the city topped IQAir's list of the world's most polluted cities, ahead of Karachi, Dhaka and Lahore. During the day 24.kg reported an index of 521, which is in the 'hazardous' band. At 18:15 that evening IQAir showed 267 and 192 micrograms of PM2.5 per cubic metre, almost 40 times the WHO annual guideline.
+
+### Why some days are so much worse
+
+Kyrgyzhydromet's explanation for 8 December: a temperature inversion at about 450 metres, fog, high humidity and no wind at all. A warm layer sits over the city like a lid and the smoke has nowhere to go. From a drone it looks like a grey dome over Bishkek, and 24.kg ran exactly that footage the same day. The peak came at around 10 in the morning. So a morning run on a still, foggy day is, sadly, the worst idea of the week.
+
+According to the annual report by the environmental group MoveGreen, Bishkek exceeded the norm on about 120 days between December 2024 and November 2025, a third of the year. The worst day was 24 December 2024, at more than 11 times the national limit.
+
+### Where the smoke comes from
+
+The main culprit isn't traffic. Maria Kolesnikova of MoveGreen says up to 50% of winter smog comes from private houses heated with coal and wood, and about 30% from traffic. Coal stays cheap: the state coal company Kyrgyzkomur says Kara-Keche coal will stay at 7,000 som a tonne in Bishkek until the end of winter. Some smoke is very local. 24.kg reported coal and wood being burned at a pool construction site near the Sports Palace.
+
+That has a practical side if you are looking for a winter flat. Living next to blocks of private houses is something you will smell in the evening, especially on a frosty, still night, and you will open those windows less than you'd like. If you're choosing a place, go and see it in the evening, not only in daylight. Our other renting checks are here (https://xpat4.org/rent-apartment-bishkek).
+
+### Where to check the numbers
+
+The easiest option is IQAir: its ranking updates every hour and you can see individual sensors by district. Look at the map rather than one number for the whole city. In the same 24.kg report on 8 December, the sensor at Erkindik and Moskovskaya showed 197 while the one in Kyzyl-Askar showed 99. MoveGreen has its own maps at aq.kg and airkaz.org, and both are up.
+
+There is a sad twist: there are fewer sensors than before. On 10 December Kolesnikova said that after new registration and certification rules, the old devices had to be taken down and sent to Kazakhstan for annual checks. The lab the group used has closed, funding has shrunk, and the new sensors never got through the paperwork. On 9 December the mayor's office announced a network of 18 monitoring stations with the company CityAir. No date or public data page has been announced yet.
+
+### What you can actually do
+
+We found no specific Ministry of Health advice for this season, so it comes down to common sense. On a bad day, move walks and outdoor exercise, especially in the morning, and don't air the flat at the peak. On 9 December MP Dastan Bekeshev called for air purifiers in schools and kindergartens,. If you run one at home, keep the 3 kW peak-hour limit (https://xpat4.org/heating-season-bishkek-2026) in mind: next to a kettle and a heater, it can be the appliance that trips the meter.
+
+If you're travelling around the country, don't assume Osh is cleaner. MoveGreen's report found exceedances on 159 of 336 days in Osh, with average PM2.5 of about 74 micrograms, 15 times the WHO guideline. If you want a day out of town, you can get to Ala-Archa without a car (https://xpat4.org/ala-archa-by-bus-winter-2026).
+
+Sources:
+- 24.kg: Бишкек накрыло грязным куполом, кадры с дрона (8 декабря 2026): https://24.kg/article/bishkek-zatyanulo-smogom-gorozhane-zhaluyutsya-na-zapah-gari
+- Kaktus.media: Бишкек возглавил список городов мира с самым загрязнённым воздухом (8 декабря 2026): https://kaktus.media/doc/558180_bishkek_vozglavil_spisok_gorodov_mira_s_samym_zagriaznennym_vozdyhom.html
+- Kaktus.media: Кыргызгидромет объяснил, почему 8 декабря воздух был особенно опасным (9 декабря 2026): https://kaktus.media/doc/558257_kyrgyzgidromet_obiasnil_pochemy_8_dekabria_vozdyh_nad_bishkekom_byl_osobenno_opasnym.html
+- 24.kg: Неделя-24: санкционное давление, энергокризис и смог в Бишкеке (13 декабря 2026): https://24.kg/article/nedelya-24-1037193
+- 24.kg: Бишкек в смоге, датчиков MoveGreen стало меньше (10 декабря 2026): https://24.kg/article/bishkek-v-smoge-datchikov-muvgrin-stalo-menshe
+- 24.kg: 18 постов мониторинга воздуха установят в столице (9 декабря 2026): https://24.kg/article/smog-v-bishkeke-18-postov-monitoringa-vozduha-ustanovyat-v-stolice
+- 24.kg: отчёт MoveGreen, треть года бишкекчане дышат грязным воздухом, в Оше ещё больше (19 марта 2026): https://24.kg/obschestvo/366645_novyiy_otchet_tret_goda_bishkekchane_dyishat_gryaznyim_vozduhom_voshe_esche_bolshe_/
+- 24.kg: депутат Дастан Бекешев о смоге и датчиках (9 декабря 2026): https://24.kg/a/1036939
+- Карты качества воздуха MoveGreen: aq.kg и airkaz.org: https://aq.kg/c/bishkek
+
+---
+
 ## Your resume as a page people remember
 
 URL: https://xpat4.org/en/resumelink-resume-page-styles  
@@ -2684,6 +2746,12 @@ Sources:
 
 ## Latest news for foreigners in Kyrgyzstan
 
+### 2026-12-14: Power at peak hours: residents asked to skip the morning kettle and the evening wash [in force]
+
+On 13 December the Kyrgyz authorities asked households and businesses to save electricity. Residents are asked not to boil the kettle during the morning peak or run the washing machine in the evening. Businesses are advised to cut use between 18:00 and 22:00. The grid company NESK says these are recommendations, though commercial customers have obligations under their contracts. The reason is a power shortage: according to 24.kg, the Toktogul reservoir is expected to hold about 7 billion cubic metres by 1 April, and the country imports part of its electricity. Since 4 December households have a 3 kW cap from 07:00 to 09:00 and from 18:00 to 22:00, and the meter cuts the power if you go over. If your rented flat has electric heating, spread the big appliances out over the day.
+
+Link: https://xpat4.org/en/news#n-48 · Source: Kaktus.media https://kaktus.media/doc/558397_naseleniu_i_biznesy_sovetyut_ekonomit_svet._a_kak_na_etom_fone_vedyt_sebia_gosorgany.html
+
 ### 2026-12-13: MBANK on EU sanctions rumours: no EU decision yet, cards and local transfers work as usual
 
 On 13 December MBANK owner Omurbek Babanov addressed the bank's customers after messages about sanctions spread on WhatsApp and social media. He says there is no signed EU decision. If one comes, the bank expects it to restrict only card payments in Europe and transfers to Europe. According to the bank, cards, transfers, QR payments, deposits and loans work as before. Babanov called the half-hour app outage on 12 December a technical update. This is the bank's own statement. Earlier the foreign minister told MPs that more Kyrgyz banks could end up in the next EU sanctions package, after Keremet Bank. If you pay for things in Europe or expect money from there, keep a backup: a card from another bank or one issued in your home country.
@@ -2827,9 +2895,3 @@ Link: https://xpat4.org/en/news#n-25 · Source: Economist.kg https://economist.k
 From 01:00 on 25 November the Chaldybar checkpoint in Chuy region stops letting through cars, trucks and buses, in both directions. You can still cross on foot as usual. The reason is major construction at the Kazakh checkpoint Sypatay Batyr on the other side. The Kazakh side's preliminary estimate is that vehicle traffic will reopen by the end of 2027. The Border Service suggests the Ak-Zhol, Ak-Tilek, Ken-Bulun or Tokmok checkpoints instead. The reports don't say which vehicle types each of them accepts, so check before you drive.
 
 Link: https://xpat4.org/en/news#n-24 · Source: 24.kg https://24.kg/article/pp-chaldybar-zakroyut-dlya-avtomobilej-s-25-noyabrya
-
-### 2026-11-23: Lawmakers want to ban surrogacy for foreigners in Kyrgyzstan [draft, not in force]
-
-An interagency commission is drafting a bill that would make surrogacy in Kyrgyzstan available only to Kyrgyz citizens. Foreigners and stateless people would be barred. The current law has no such ban. Two drafts went out for discussion in August, one from MP Bolot Ibragimov and one from Speaker Marlen Mamataliev. The Speaker's draft cites Health Ministry figures: 153 children born to surrogate mothers were registered in 2024 and 2025, 138 of them to foreigners. The Health Ministry, though, told the outlet it keeps no central statistics split by citizens and foreigners. This is still a draft: parliament has not passed it, and a single version is still being worked out.
-
-Link: https://xpat4.org/en/news#n-22 · Source: 24.kg https://24.kg/article/deti-na-eksport-pochemu-v-kyrgyzstane-hotyat-zapretit-surmaterinstvo-inostrancam

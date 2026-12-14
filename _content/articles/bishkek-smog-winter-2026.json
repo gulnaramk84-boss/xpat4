@@ -1,0 +1,158 @@
+{
+  "slug": "bishkek-smog-winter-2026",
+  "date": "2026-12-14",
+  "checked": "2026-12-14",
+  "category": "living",
+  "title": {
+    "ru": "Смог в Бишкеке зимой: когда воздух хуже всего и где смотреть цифры",
+    "en": "Bishkek smog in winter: when the air is worst and where to check it"
+  },
+  "summary": {
+    "ru": "Зимой воздух в Бишкеке бывает одним из самых грязных в мире. Хуже всего в безветренные туманные утра. Как читать карты загрязнения, откуда дым и что можно сделать у себя дома.",
+    "en": "In winter Bishkek's air can rank among the worst in the world. Calm, foggy mornings are the worst. How to read the pollution maps, where the smoke comes from and what you can do at home."
+  },
+  "blocks": [
+    {
+      "p": {
+        "ru": "Да, зимой в Бишкеке бывает по-настоящему грязный воздух, и это не только ощущение. 8 декабря 2026 года город возглавил рейтинг IQAir самых загрязнённых городов мира, обогнав Карачи, Дакку и Лахор. Днём 24.kg писал об индексе 521, это категория «опасно». Вечером, в 18:15, IQAir показывал 267 и 192 микрограмма PM2.5 на кубометр. Это почти в 40 раз выше годовой нормы ВОЗ.",
+        "en": "Yes, Bishkek's winter air can be genuinely bad, and it's not just your imagination. On 8 December 2026 the city topped IQAir's list of the world's most polluted cities, ahead of Karachi, Dhaka and Lahore. During the day 24.kg reported an index of 521, which is in the 'hazardous' band. At 18:15 that evening IQAir showed 267 and 192 micrograms of PM2.5 per cubic metre, almost 40 times the WHO annual guideline."
+      }
+    },
+    {
+      "h2": { "ru": "Почему именно в такие дни", "en": "Why some days are so much worse" }
+    },
+    {
+      "p": {
+        "ru": "Кыргызгидромет объяснил 8 декабря так: инверсия на высоте около 450 метров, туман, высокая влажность и полный штиль. Тёплый слой воздуха лежит над городом как крышка, и дым никуда не уходит. С дрона это выглядит как серый купол над Бишкеком, такие кадры 24.kg опубликовал в тот же день. Пик пришёлся примерно на 10 утра. Так что утренняя пробежка в безветренный туманный день, к сожалению, худшая идея недели.",
+        "en": "Kyrgyzhydromet's explanation for 8 December: a temperature inversion at about 450 metres, fog, high humidity and no wind at all. A warm layer sits over the city like a lid and the smoke has nowhere to go. From a drone it looks like a grey dome over Bishkek, and 24.kg ran exactly that footage the same day. The peak came at around 10 in the morning. So a morning run on a still, foggy day is, sadly, the worst idea of the week."
+      }
+    },
+    {
+      "p": {
+        "ru": "По данным годового отчёта экологов MoveGreen, с декабря 2024 по ноябрь 2025 года норму в Бишкеке превышали примерно 120 дней, то есть треть года. Худшим днём оказалось 24 декабря 2024 года: больше чем в 11 раз выше нормы.",
+        "en": "According to the annual report by the environmental group MoveGreen, Bishkek exceeded the norm on about 120 days between December 2024 and November 2025, a third of the year. The worst day was 24 December 2024, at more than 11 times the national limit."
+      }
+    },
+    {
+      "h2": { "ru": "Откуда дым", "en": "Where the smoke comes from" }
+    },
+    {
+      "p": {
+        "ru": "Главный источник дыма не машины. Мария Колесникова из MoveGreen говорит, что до 50% зимнего смога даёт частный сектор, который топит углём и дровами, и около 30% транспорт. Уголь в Бишкеке остаётся дешёвым: «Кыргызкомур» обещает держать цену каракечинского угля 7 000 сомов за тонну до конца зимы. Бывает и совсем местный дым. 24.kg писал, как на стройке бассейна у Дворца спорта жгли уголь и дрова.",
+        "en": "The main culprit isn't traffic. Maria Kolesnikova of MoveGreen says up to 50% of winter smog comes from private houses heated with coal and wood, and about 30% from traffic. Coal stays cheap: the state coal company Kyrgyzkomur says Kara-Keche coal will stay at 7,000 som a tonne in Bishkek until the end of winter. Some smoke is very local. 24.kg reported coal and wood being burned at a pool construction site near the Sports Palace."
+      }
+    },
+    {
+      "p": {
+        "ru": "Отсюда практический вывод для тех, кто ищет квартиру на зиму. Соседство с кварталами частных домов вечером чувствуется носом, особенно в морозный безветренный вечер. Окна на такую сторону зимой открывают реже, чем хотелось бы. Если выбираете жильё, загляните туда вечером, а не только днём. Что ещё проверить при съёме, мы собрали [здесь](/rent-apartment-bishkek).",
+        "en": "That has a practical side if you are looking for a winter flat. Living next to blocks of private houses is something you will smell in the evening, especially on a frosty, still night, and you will open those windows less than you'd like. If you're choosing a place, go and see it in the evening, not only in daylight. Our other renting checks are [here](/rent-apartment-bishkek)."
+      }
+    },
+    {
+      "h2": { "ru": "Где смотреть цифры", "en": "Where to check the numbers" }
+    },
+    {
+      "p": {
+        "ru": "Проще всего открыть IQAir: рейтинг обновляется каждый час, и там видны отдельные датчики по районам. Смотрите на карту, а не на одно число для всего города. В той же сводке 24.kg 8 декабря датчик у перекрёстка Эркиндик и Московской показывал 197, а в Кызыл-Аскере 99. У MoveGreen есть свои карты: aq.kg и airkaz.org, обе работают.",
+        "en": "The easiest option is IQAir: its ranking updates every hour and you can see individual sensors by district. Look at the map rather than one number for the whole city. In the same 24.kg report on 8 December, the sensor at Erkindik and Moskovskaya showed 197 while the one in Kyzyl-Askar showed 99. MoveGreen has its own maps at aq.kg and airkaz.org, and both are up."
+      }
+    },
+    {
+      "p": {
+        "ru": "Есть и грустная деталь: датчиков стало меньше. 10 декабря Колесникова рассказала, что после новых требований о регистрации и поверке старые приборы пришлось снимать и везти на поверку в Казахстан. Лаборатория, с которой работала организация, закрылась, денег стало меньше, а новые датчики процедуры так и не прошли. Мэрия 9 декабря объявила о 18 постах мониторинга вместе с компанией CityAir. Когда их поставят и где будут данные, пока не сообщили.",
+        "en": "There is a sad twist: there are fewer sensors than before. On 10 December Kolesnikova said that after new registration and certification rules, the old devices had to be taken down and sent to Kazakhstan for annual checks. The lab the group used has closed, funding has shrunk, and the new sensors never got through the paperwork. On 9 December the mayor's office announced a network of 18 monitoring stations with the company CityAir. No date or public data page has been announced yet."
+      }
+    },
+    {
+      "h2": { "ru": "Что можно сделать", "en": "What you can actually do" }
+    },
+    {
+      "p": {
+        "ru": "Отдельных рекомендаций Минздрава на этот сезон мы не нашли. Остаётся здравый смысл. В плохой день переносите прогулки и спорт на улице, особенно утром, и не проветривайте квартиру в пик. Депутат Дастан Бекешев 9 декабря предлагал поставить очистители воздуха в школы и детские сады. Если ставите очиститель дома, помните про [лимит 3 кВт в часы пик](/heating-season-bishkek-2026): вместе с чайником и обогревателем он может оказаться лишним прибором.",
+        "en": "We found no specific Ministry of Health advice for this season, so it comes down to common sense. On a bad day, move walks and outdoor exercise, especially in the morning, and don't air the flat at the peak. On 9 December MP Dastan Bekeshev called for air purifiers in schools and kindergartens,. If you run one at home, keep the [3 kW peak-hour limit](/heating-season-bishkek-2026) in mind: next to a kettle and a heater, it can be the appliance that trips the meter."
+      }
+    },
+    {
+      "p": {
+        "ru": "Если едете по стране, не думайте, что в Оше чище. По отчёту MoveGreen, в Оше превышения были в 159 днях из 336, а среднегодовой PM2.5 около 74 микрограммов, это в 15 раз выше нормы ВОЗ. Если хочется на день выбраться из города, до Ала-Арчи можно доехать и [без машины](/ala-archa-by-bus-winter-2026).",
+        "en": "If you're travelling around the country, don't assume Osh is cleaner. MoveGreen's report found exceedances on 159 of 336 days in Osh, with average PM2.5 of about 74 micrograms, 15 times the WHO guideline. If you want a day out of town, you can get to Ala-Archa [without a car](/ala-archa-by-bus-winter-2026)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "24.kg: Бишкек накрыло грязным куполом, кадры с дрона (8 декабря 2026)",
+      "url": "https://24.kg/article/bishkek-zatyanulo-smogom-gorozhane-zhaluyutsya-na-zapah-gari"
+    },
+    {
+      "title": "Kaktus.media: Бишкек возглавил список городов мира с самым загрязнённым воздухом (8 декабря 2026)",
+      "url": "https://kaktus.media/doc/558180_bishkek_vozglavil_spisok_gorodov_mira_s_samym_zagriaznennym_vozdyhom.html"
+    },
+    {
+      "title": "Kaktus.media: Кыргызгидромет объяснил, почему 8 декабря воздух был особенно опасным (9 декабря 2026)",
+      "url": "https://kaktus.media/doc/558257_kyrgyzgidromet_obiasnil_pochemy_8_dekabria_vozdyh_nad_bishkekom_byl_osobenno_opasnym.html"
+    },
+    {
+      "title": "24.kg: Неделя-24: санкционное давление, энергокризис и смог в Бишкеке (13 декабря 2026)",
+      "url": "https://24.kg/article/nedelya-24-1037193"
+    },
+    {
+      "title": "24.kg: Бишкек в смоге, датчиков MoveGreen стало меньше (10 декабря 2026)",
+      "url": "https://24.kg/article/bishkek-v-smoge-datchikov-muvgrin-stalo-menshe"
+    },
+    {
+      "title": "24.kg: 18 постов мониторинга воздуха установят в столице (9 декабря 2026)",
+      "url": "https://24.kg/article/smog-v-bishkeke-18-postov-monitoringa-vozduha-ustanovyat-v-stolice"
+    },
+    {
+      "title": "24.kg: отчёт MoveGreen, треть года бишкекчане дышат грязным воздухом, в Оше ещё больше (19 марта 2026)",
+      "url": "https://24.kg/obschestvo/366645_novyiy_otchet_tret_goda_bishkekchane_dyishat_gryaznyim_vozduhom_voshe_esche_bolshe_/"
+    },
+    {
+      "title": "24.kg: депутат Дастан Бекешев о смоге и датчиках (9 декабря 2026)",
+      "url": "https://24.kg/a/1036939"
+    },
+    {
+      "title": "Карты качества воздуха MoveGreen: aq.kg и airkaz.org",
+      "url": "https://aq.kg/c/bishkek"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-14",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ],
+  "guide": {
+    "num": 37,
+    "group": "life",
+    "status": "in_force",
+    "situation": {
+      "ru": "Я живу в Бишкеке, а за окном серый туман и пахнет гарью",
+      "en": "I live in Bishkek, and outside it's grey haze and smells of smoke"
+    },
+    "who": {
+      "ru": "Тем, кто живёт в Бишкеке зимой или приезжает с ноября по март.",
+      "en": "For anyone living in Bishkek in winter or visiting between November and March."
+    },
+    "short": [
+      {
+        "ru": "8 декабря 2026 года Бишкек был первым в мировом рейтинге IQAir по грязному воздуху.",
+        "en": "On 8 December 2026 Bishkek topped IQAir's world ranking for polluted air."
+      },
+      {
+        "ru": "Хуже всего в безветренные туманные утра: инверсия держит дым над городом.",
+        "en": "Calm, foggy mornings are the worst: an inversion traps the smoke over the city."
+      },
+      {
+        "ru": "До половины зимнего смога даёт частный сектор, который топит углём.",
+        "en": "Up to half of winter smog comes from private houses burning coal."
+      },
+      {
+        "ru": "Смотрите карту по районам в IQAir или на aq.kg, а не одно число на весь город.",
+        "en": "Check the district map on IQAir or aq.kg, not a single figure for the whole city."
+      }
+    ]
+  }
+}
