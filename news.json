@@ -1,5 +1,45 @@
 [
   {
+    "id": 51,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-15",
+    "category": "life",
+    "status": "in_force",
+    "title_ru": "Банки временно ограничили внешний доступ к части онлайн-сервисов",
+    "title_en": "Banks temporarily restrict outside access to some online services",
+    "body_ru": "15 декабря Нацбанк сообщил, что системы защиты коммерческих банков временно ограничивают внешний доступ к отдельным онлайн-сервисам, чтобы предотвратить киберриски. Мобильные приложения банков, по данным Нацбанка, работают в обычном режиме. Какие банки и сервисы затронуты и надолго ли это, в сообщении не сказано. Нацбанк напоминает: не переходите по ссылкам из SMS, мессенджеров и почты, даже если они похожи на сообщения банка, и никому не называйте пароли, ПИН и коды из SMS. Если звонят и предлагают «восстановить доступ», положите трубку и позвоните в банк по номеру с его официального сайта.",
+    "body_en": "On 15 December the National Bank said commercial banks' security systems are temporarily restricting outside access to some online services to head off cyber risks. According to the National Bank, the banks' mobile apps are working normally. The statement does not say which banks or services are affected or for how long. The National Bank's advice: do not follow links in texts, messengers or emails, even if they look like they come from your bank, and never give anyone your passwords, PIN or SMS codes. If someone calls offering to restore your access, hang up and call the bank on the number from its official website.",
+    "source_name": "Economist.kg",
+    "source_url": "https://economist.kg/banki/2026/12/15/nbkr-vremenno-ogranichil-dostup-k-nekotorym-onlain-servisam-bankov-iz-za-kiberriskov/"
+  },
+  {
+    "id": 50,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-15",
+    "category": "visa",
+    "title_ru": "Портал электронной визы: читательница 24.kg с 28 ноября не может оплатить заявку",
+    "title_en": "E-visa portal: a 24.kg reader says she has been unable to pay since 28 November",
+    "body_ru": "24.kg опубликовал жалобу читательницы на портал evisa.e-gov.kg. По её словам, с 28 ноября сайт сначала не пускал к оплате, а теперь страница оплаты открывается пустой и карту привязать нельзя. Данные приходится вводить заново при каждой попытке. Операторы визового центра говорят, что сайт работает, и советуют перезагрузить страницу, очистить кэш или сменить браузер. Заявку теперь можно подать только через личный кабинет на сайте, наличными не принимают. Пресс-служба МИД вопрос не прокомментировала. Если вам нужна виза или её продление, начинайте заявку заранее и сохраняйте скриншоты ошибок.",
+    "body_en": "24.kg published a reader's complaint about the e-visa portal, evisa.e-gov.kg. She says that since 28 November the site first would not let her reach the payment step, and now the payment page loads blank and she cannot add a card. She has to re-enter all her details on every attempt. Visa centre operators say the site works and suggest reloading, clearing the cache or switching browsers. Applications can now only be filed through the personal account on the site, and cash is not accepted. The Foreign Ministry press office did not comment. If you need a visa or an extension, start the application early and keep screenshots of any errors.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/article/ne-prohodit-oplata-na-rabotu-portala-elektronnoj-vizy-zhaluetsya-chitatel"
+  },
+  {
+    "id": 49,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-15",
+    "category": "visa",
+    "title_ru": "Сбой миграционной базы на границе: КПП «Баймак» с Узбекистаном закрывали, на «Токмоке» были задержки",
+    "title_en": "Migration database failure at the border: Baymak checkpoint to Uzbekistan suspended, delays at Tokmok",
+    "body_ru": "15 декабря с 16:00 Пограничная служба временно остановила пропуск людей через КПП «Баймак — автодорожный» на границе с Узбекистаном (Джалал-Абадская область). Причина: технический сбой в Единой системе учёта внешней миграции, через которую проверяют каждого, кто пересекает границу. Остальные пункты на границе с Узбекистаном, по данным службы, работали в обычном режиме, ехать советовали через другие КПП Джалал-Абадской и Ошской областей. Днём раньше, 14 декабря, из-за сбоев той же системы медленно пропускали людей на КПП «Токмок — автодорожный» на границе с Казахстаном. О том, когда «Баймак» снова открылся, в публикации нет. Если едете по суше, оставьте запас времени и проверьте новости Пограничной службы перед выездом.",
+    "body_en": "From 16:00 on 15 December the Border Service temporarily stopped letting people through the Baymak road checkpoint on the Uzbek border (Jalal-Abad region). The cause was a technical failure in the unified external migration accounting system, which checks everyone crossing the border. The service said the other crossings to Uzbekistan were working normally and advised travellers to use other checkpoints in Jalal-Abad and Osh regions. A day earlier, on 14 December, failures in the same system slowed crossings at the Tokmok road checkpoint on the Kazakh border. The report does not say when Baymak reopened. If you are crossing by land, leave spare time and check Border Service updates before you set off.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/article/na-granice-s-uzbekistanom-priostanovili-propusk-cherez-kpp-bajmak"
+  },
+  {
     "id": 48,
     "title_zh": "",
     "body_zh": "",

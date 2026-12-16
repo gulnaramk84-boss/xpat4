@@ -513,7 +513,7 @@ Sources:
 
 URL: https://xpat4.org/en/heating-season-bishkek-2026  
 Russian: https://xpat4.org/heating-season-bishkek-2026  
-Last checked: 2026-12-14
+Last checked: 2026-12-16
   
 Status of the rules described: in_force
 
@@ -550,7 +550,7 @@ Note: While not every building is warm yet, some residents turn to electric heat
 
 ### Electric heaters and the peak-hour limit
 
-On December 4, 2026, local media reported that the national grid company had temporarily cut the power limit. For households it is now 3 kW instead of 5 kW. For residents of apartment buildings with no heating other than electricity it is 5 kW instead of 7 kW. The hours are 07:00 to 09:00 and 18:00 to 22:00. What counts is the appliances running at the same time. If you go over, the meter cuts the power and restores it once the load drops. A 2 kW kettle plus a 1.5 kW heater is already over 3 kW. The grid company's round-the-clock number is 105. No end date has been reported.
+On December 4, 2026, local media reported that the national grid company had temporarily cut the power limit. For households it is now 3 kW instead of 5 kW. For residents of apartment buildings with no heating other than electricity it is 5 kW instead of 7 kW. The hours are 07:00 to 09:00 and 18:00 to 22:00. What counts is the appliances running at the same time. If you go over, the meter cuts the power and restores it once the load drops. A 2 kW kettle plus a 1.5 kW heater is already over 3 kW. The grid company's round-the-clock number is 105. No end date has been reported. There is one exception: on 15 December the energy minister told parliament that owners of homes heated by a heat pump can apply to the Energy Ministry or the grid company for a higher limit, set case by case, and that nobody will be turned down.
 
 On 13 December the authorities asked people to cut back further: no kettle during the morning peak, no washing machine in the evening, and businesses to limit use from 18:00 to 22:00. NESK calls this a recommendation. The same day the mayor's office said the Bishkek power and heating plant was running at 450 MW, with 11 boilers and seven turbines and 241,000 tonnes of coal in stock.
 
@@ -569,6 +569,7 @@ Sources:
 - Economist.kg: лимит мощности в часы пик снизили до 3 кВт (4 декабря 2026): https://economist.kg/enierghietika/2026/12/04/v-kyrgyzstane-snizili-limit-moshchnosti-potrebleniia-elektroenergii-do-3-kvt-v-chasy-pik/
 - Kaktus.media: населению и бизнесу советуют экономить свет (13 декабря 2026): https://kaktus.media/doc/558397_naseleniu_i_biznesy_sovetyut_ekonomit_svet._a_kak_na_etom_fone_vedyt_sebia_gosorgany.html
 - 24.kg: ТЭЦ Бишкека готова к повышенным нагрузкам (13 декабря 2026): https://24.kg/article/tec-bishkeka-gotova-k-povyshennym-nagruzkam-iz-za-poholodaniya-meriya
+- Economist.kg: владельцам тепловых насосов разрешат увеличить лимит мощности (15.12.2026): https://economist.kg/enierghietika/2026/12/15/vladeltsam-teplovykh-nasosov-v-kr-razreshat-uvelichit-limit-moshchnosti-elektropotrebleniia/
 
 ---
 
@@ -2746,6 +2747,24 @@ Sources:
 
 ## Latest news for foreigners in Kyrgyzstan
 
+### 2026-12-15: Banks temporarily restrict outside access to some online services [in force]
+
+On 15 December the National Bank said commercial banks' security systems are temporarily restricting outside access to some online services to head off cyber risks. According to the National Bank, the banks' mobile apps are working normally. The statement does not say which banks or services are affected or for how long. The National Bank's advice: do not follow links in texts, messengers or emails, even if they look like they come from your bank, and never give anyone your passwords, PIN or SMS codes. If someone calls offering to restore your access, hang up and call the bank on the number from its official website.
+
+Link: https://xpat4.org/en/news#n-51 · Source: Economist.kg https://economist.kg/banki/2026/12/15/nbkr-vremenno-ogranichil-dostup-k-nekotorym-onlain-servisam-bankov-iz-za-kiberriskov/
+
+### 2026-12-15: E-visa portal: a 24.kg reader says she has been unable to pay since 28 November
+
+24.kg published a reader's complaint about the e-visa portal, evisa.e-gov.kg. She says that since 28 November the site first would not let her reach the payment step, and now the payment page loads blank and she cannot add a card. She has to re-enter all her details on every attempt. Visa centre operators say the site works and suggest reloading, clearing the cache or switching browsers. Applications can now only be filed through the personal account on the site, and cash is not accepted. The Foreign Ministry press office did not comment. If you need a visa or an extension, start the application early and keep screenshots of any errors.
+
+Link: https://xpat4.org/en/news#n-50 · Source: 24.kg https://24.kg/article/ne-prohodit-oplata-na-rabotu-portala-elektronnoj-vizy-zhaluetsya-chitatel
+
+### 2026-12-15: Migration database failure at the border: Baymak checkpoint to Uzbekistan suspended, delays at Tokmok
+
+From 16:00 on 15 December the Border Service temporarily stopped letting people through the Baymak road checkpoint on the Uzbek border (Jalal-Abad region). The cause was a technical failure in the unified external migration accounting system, which checks everyone crossing the border. The service said the other crossings to Uzbekistan were working normally and advised travellers to use other checkpoints in Jalal-Abad and Osh regions. A day earlier, on 14 December, failures in the same system slowed crossings at the Tokmok road checkpoint on the Kazakh border. The report does not say when Baymak reopened. If you are crossing by land, leave spare time and check Border Service updates before you set off.
+
+Link: https://xpat4.org/en/news#n-49 · Source: 24.kg https://24.kg/article/na-granice-s-uzbekistanom-priostanovili-propusk-cherez-kpp-bajmak
+
 ### 2026-12-14: Power at peak hours: residents asked to skip the morning kettle and the evening wash [in force]
 
 On 13 December the Kyrgyz authorities asked households and businesses to save electricity. Residents are asked not to boil the kettle during the morning peak or run the washing machine in the evening. Businesses are advised to cut use between 18:00 and 22:00. The grid company NESK says these are recommendations, though commercial customers have obligations under their contracts. The reason is a power shortage: according to 24.kg, the Toktogul reservoir is expected to hold about 7 billion cubic metres by 1 April, and the country imports part of its electricity. Since 4 December households have a 3 kW cap from 07:00 to 09:00 and from 18:00 to 22:00, and the meter cuts the power if you go over. If your rented flat has electric heating, spread the big appliances out over the day.
@@ -2877,21 +2896,3 @@ Link: https://xpat4.org/en/news#n-28 · Source: 24.kg https://24.kg/article/gknb
 On 25 November MP Dastan Bekeshev asked the Cabinet to make it easier for foreigners married to Kyrgyz citizens to get a residence permit. He said these foreigners, mostly citizens of Kazakhstan, can't get one because the procedure is too complicated, and that staff at public service centres (TsON) don't know how to process it. He suggested simplifying the rules, printing them out and putting them up where people can see them in the TsONs. This is an MP's request, not a decision: the report has no response from the Cabinet, and the current rules haven't changed.
 
 Link: https://xpat4.org/en/news#n-27 · Source: Kaktus.media https://kaktus.media/doc/557446_depytat_ozvychil_prosby_inostrancev_sostoiashih_v_brake_s_grajdanami_kyrgyzstana.html
-
-### 2026-11-26: Security service: medical certificates were sold to foreigners without an exam, a foreigner was detained too
-
-The State Committee for National Security (GKNB) says staff at a general practice clinic sold form No. 086 medical certificates to foreigners for cash, with no exam and without the applicants showing up. According to the committee, the certificates were then used to legalise foreigners' stay in Kyrgyzstan. A clinic employee and a foreign national were detained, and the foreigner is being held in the GKNB pre-trial jail. The investigation is looking for others involved. If your paperwork needs a medical certificate, go to the exam yourself and don't accept a 'no visit needed' offer from a middleman. The report doesn't name the clinic or say which documents the certificates were used for.
-
-Link: https://xpat4.org/en/news#n-26 · Source: 24.kg https://24.kg/article/v-kyrgyzstane-vyyavili-nezakonnoe-oformlenie-medspravok-dlya-inostrancev
-
-### 2026-11-25: From 1 January the Labour Ministry takes over residence permits, registration and the single permit [adopted, not yet in force]
-
-The president signed Decree No. 395 "On certain migration issues" on 23 November 2026. From 1 January to 31 December 2027 a trial regime applies: residence permits, registration of foreigners, the single permit, resident cards and control over foreign workers move to the Ministry of Labour, Social Welfare and Migration, which is setting up a migration department. Until that department is fully running, the same offices as now keep issuing documents, and the decree says services must not stop. The Cabinet is told to simplify the paperwork and revise how foreign-worker quotas are allocated. The reports do not say exactly where to file from January.
-
-Link: https://xpat4.org/en/news#n-25 · Source: Economist.kg https://economist.kg/society/2026/11/24/migratsiya-novye-pravila-2027/
-
-### 2026-11-24: Chaldybar border crossing with Kazakhstan closes to vehicles from 25 November [adopted, not yet in force]
-
-From 01:00 on 25 November the Chaldybar checkpoint in Chuy region stops letting through cars, trucks and buses, in both directions. You can still cross on foot as usual. The reason is major construction at the Kazakh checkpoint Sypatay Batyr on the other side. The Kazakh side's preliminary estimate is that vehicle traffic will reopen by the end of 2027. The Border Service suggests the Ak-Zhol, Ak-Tilek, Ken-Bulun or Tokmok checkpoints instead. The reports don't say which vehicle types each of them accepts, so check before you drive.
-
-Link: https://xpat4.org/en/news#n-24 · Source: 24.kg https://24.kg/article/pp-chaldybar-zakroyut-dlya-avtomobilej-s-25-noyabrya
