@@ -1,0 +1,146 @@
+{
+  "slug": "register-phone-imei-kyrgyzstan-2026",
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "category": "living",
+  "title": {
+    "ru": "Телефон с кыргызской SIM: как зарегистрировать IMEI, чтобы связь не отключили",
+    "en": "Using your phone with a Kyrgyz SIM: register the IMEI so it is not blocked"
+  },
+  "summary": {
+    "ru": "На регистрацию 30 дней с первого подключения к местной сети. В роуминге с иностранной SIM она не нужна.",
+    "en": "You have 30 days from first connecting to a local network. No registration is needed when roaming on a foreign SIM."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Кому это нужно",
+        "en": "Who needs it"
+      }
+    },
+    {
+      "p": {
+        "ru": "Любой телефон, в который вставлена SIM кыргызского оператора, нужно зарегистрировать в течение 30 дней после первого подключения. Если вы в роуминге со своей иностранной SIM, регистрировать ничего не надо.",
+        "en": "Any phone with a Kyrgyz operator SIM must be registered within 30 days of first connecting. If you are roaming on your own foreign SIM, there is nothing to register."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Как зарегистрировать",
+        "en": "How to register"
+      }
+    },
+    {
+      "ol": [
+        {
+          "ru": "Наберите *#06# и запишите все IMEI телефона.",
+          "en": "Dial *#06# and note every IMEI of the phone."
+        },
+        {
+          "ru": "Откройте [imei.kg](https://imei.kg), раздел регистрации, и выберите «иностранный гражданин».",
+          "en": "Open [imei.kg](https://imei.kg), go to registration and choose foreign citizen."
+        },
+        {
+          "ru": "Укажите номер паспорта, полное имя и номер телефона, загрузите скан или фото паспорта.",
+          "en": "Enter your passport number, full name and phone number, and upload a scan or photo of the passport."
+        },
+        {
+          "ru": "Добавьте IMEI и оплатите картой, через MegaPay или по QR-коду.",
+          "en": "Add the IMEI and pay by card, MegaPay or QR code."
+        },
+        {
+          "ru": "Следите за статусом заявки в личном кабинете.",
+          "en": "Follow the application status in your account."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Если у телефона два IMEI, платят один раз за устройство: второй регистрируют бесплатно, когда первый уже в базе.",
+        "en": "If the phone has two IMEIs you pay once per device: the second is free once the first is registered."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Сколько стоит",
+        "en": "What it costs"
+      }
+    },
+    {
+      "p": {
+        "ru": "Плата — 1000 сомов за устройство. После 30 дней она вдвое больше. На той же странице сказано, что физлицо может регистрировать до двух устройств в год без налогов и платежей. Эти две фразы плохо согласуются, поэтому ориентируйтесь на сумму на экране оплаты.",
+        "en": "The fee is 1,000 som per device, and double after the 30 days. The same page also says an individual can register up to two devices a year without paying tax or charges. The two statements do not fit well together, so go by the amount shown on the payment screen."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Если что-то не так",
+        "en": "If something goes wrong"
+      }
+    },
+    {
+      "p": {
+        "ru": "Статус любого телефона проверяют на главной странице imei.kg по IMEI. Это стоит сделать и перед покупкой подержанного аппарата. Поддержка: +996 997 997 997, kmrc@imei.kg.",
+        "en": "You can check any phone by IMEI on the imei.kg home page. Do this before buying a used one too. Support: +996 997 997 997, kmrc@imei.kg."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Кыргызский мобильный регистрационный центр: вопросы и ответы (на кыргызском)",
+      "url": "https://imei.kg/faq"
+    },
+    {
+      "title": "imei.kg: инструкция по регистрации",
+      "url": "https://imei.kg/instruction"
+    }
+  ],
+  "guide": {
+    "num": 39,
+    "group": "life",
+    "status": "in_force",
+    "situation": {
+      "ru": "Я поставил в свой телефон кыргызскую SIM",
+      "en": "I put a Kyrgyz SIM into my phone"
+    },
+    "who": {
+      "ru": "Всем, кто привёз телефон из-за границы и пользуется местной связью.",
+      "en": "For anyone who brought a phone from abroad and uses a local operator."
+    },
+    "short": [
+      {
+        "ru": "Срок — 30 дней с первого подключения к сети кыргызского оператора.",
+        "en": "The deadline is 30 days from first connecting to a Kyrgyz operator."
+      },
+      {
+        "ru": "Регистрация на сайте imei.kg, иностранцу нужен паспорт и номер телефона.",
+        "en": "Register at imei.kg; a foreigner needs a passport and a phone number."
+      },
+      {
+        "ru": "После 30 дней IMEI попадает в чёрный список, а плата удваивается.",
+        "en": "After 30 days the IMEI is blacklisted and the fee doubles."
+      },
+      {
+        "ru": "Регистрируют один раз, при новом приезде повторять не нужно.",
+        "en": "You register once; no need to repeat it on your next visit."
+      }
+    ]
+  },
+  "changes": [
+    {
+      "date": "2026-12-16",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ],
+  "cta": {
+    "h": {
+      "ru": "Ваш случай отличается?",
+      "en": "Is your case different?"
+    },
+    "p": {
+      "ru": "Гульнара Мамбеталиева, миграционный консультант, разберёт вашу ситуацию и подскажет порядок действий.",
+      "en": "Gulnara Mambetaliyeva, a migration consultant, will review your situation and suggest the order of steps."
+    }
+  }
+}

@@ -2577,6 +2577,210 @@ Sources:
 
 ---
 
+## Your Kyrgyz visa is about to expire: can you extend it, and how
+
+URL: https://xpat4.org/en/extend-kyrgyzstan-visa-2026  
+Russian: https://xpat4.org/extend-kyrgyzstan-visa-2026  
+Last checked: 2026-12-16
+  
+Status of the rules described: in_force
+
+The Foreign Ministry extends visas, and only on specific grounds: work, study or family. Apply at least 5 working days ahead.
+
+Situation: My visa is ending but I need to stay
+Who it is for: For foreigners who entered on a visa. If you are here visa-free, see the guide on staying longer than 30 days.
+
+Short answer:
+- Inside the country, visas are extended by the Foreign Ministry.
+- You need grounds: work, study or family. Tourism is not on the list.
+- File the request no later than 5 working days before the visa ends.
+- Overstayed: you will need an exit visa, from 200 US dollars.
+
+### Who extends and under which rules
+
+Under the Law on External Migration, visas are extended inside Kyrgyzstan by the Foreign Ministry. A temporary regulation applies until 31 December 2026, and the previous visa instruction is suspended for that period.
+
+### On what grounds
+
+Article 14-1 of the law lists four cases:
+
+- Work or self-employment: you need a permit to work.
+- Study: a request from the school and a copy of your contract certified by it.
+- Family reunion or resettlement: proof that your residence permit or citizenship application is being considered.
+- Visiting family: a request from a Kyrgyz citizen and/or proof of kinship.
+
+Tourism is not here. A tourist visa is issued for up to 30 days, so do not plan on extending it.
+
+### When and what to file
+
+File at least 5 working days before the visa ends. This is normally done by the inviting party that arranged the visa you entered on: your employer, university or relative.
+
+On top of the papers for your visa category, an extension needs an HIV antibody test certificate from the Republican Center for the Control of Blood-Borne Viral Hepatitis and HIV, and a medical certificate on form 086/U. For a long-term visa the regulation also lists a compulsory medical insurance policy.
+
+Processing a visa takes up to 7 working days, or up to 2 at the urgent rate. Check the fee when you file: the regulation does not state it. Fees are not refunded after a refusal.
+
+### When they refuse
+
+A visa is not extended if you gave false information, broke the rules for obtaining it, are considered a threat to security or health, or face an open criminal case in Kyrgyzstan.
+
+### After the extension
+
+Registration is extended after the visa, so do it as a separate step and soon.
+
+### If you are already late
+
+To leave, you are issued an exit visa valid for up to 10 days. The fee for an overstay of up to 3 months is 200 US dollars (17,500 som), 3 months to a year 1,100 dollars, one to two years 2,200 dollars, plus 1,100 for each further year. For the other consequences see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026).
+
+Sources:
+- Закон КР «О внешней миграции» № 61, статьи 12, 14, 14-1, 16 (база Минюста, редакция от 21.05.2026): https://cbd.minjust.gov.kg/4-332/edition/53537/ru
+- Постановление Кабинета Министров № 312 от 30.04.2026, редакция от 23.07.2026: https://cbd.minjust.gov.kg/7-54785/edition/52371/ru
+- Временное положение о визах, Едином разрешении и резидент-карте (приложение к постановлению № 312): https://cbd.minjust.gov.kg/230045488/edition/56501/ru
+
+---
+
+## Using your phone with a Kyrgyz SIM: register the IMEI so it is not blocked
+
+URL: https://xpat4.org/en/register-phone-imei-kyrgyzstan-2026  
+Russian: https://xpat4.org/register-phone-imei-kyrgyzstan-2026  
+Last checked: 2026-12-16
+  
+Status of the rules described: in_force
+
+You have 30 days from first connecting to a local network. No registration is needed when roaming on a foreign SIM.
+
+Situation: I put a Kyrgyz SIM into my phone
+Who it is for: For anyone who brought a phone from abroad and uses a local operator.
+
+Short answer:
+- The deadline is 30 days from first connecting to a Kyrgyz operator.
+- Register at imei.kg; a foreigner needs a passport and a phone number.
+- After 30 days the IMEI is blacklisted and the fee doubles.
+- You register once; no need to repeat it on your next visit.
+
+### Who needs it
+
+Any phone with a Kyrgyz operator SIM must be registered within 30 days of first connecting. If you are roaming on your own foreign SIM, there is nothing to register.
+
+### How to register
+
+1. Dial *#06# and note every IMEI of the phone.
+2. Open imei.kg (https://imei.kg), go to registration and choose foreign citizen.
+3. Enter your passport number, full name and phone number, and upload a scan or photo of the passport.
+4. Add the IMEI and pay by card, MegaPay or QR code.
+5. Follow the application status in your account.
+
+If the phone has two IMEIs you pay once per device: the second is free once the first is registered.
+
+### What it costs
+
+The fee is 1,000 som per device, and double after the 30 days. The same page also says an individual can register up to two devices a year without paying tax or charges. The two statements do not fit well together, so go by the amount shown on the payment screen.
+
+### If something goes wrong
+
+You can check any phone by IMEI on the imei.kg home page. Do this before buying a used one too. Support: +996 997 997 997, kmrc@imei.kg.
+
+Sources:
+- Кыргызский мобильный регистрационный центр: вопросы и ответы (на кыргызском): https://imei.kg/faq
+- imei.kg: инструкция по регистрации: https://imei.kg/instruction
+
+---
+
+## You have a job offer in Kyrgyzstan: what to check before you say yes
+
+URL: https://xpat4.org/en/job-offer-foreigner-kyrgyzstan-2026  
+Russian: https://xpat4.org/job-offer-foreigner-kyrgyzstan-2026  
+Last checked: 2026-12-16
+  
+Status of the rules described: in_force
+
+The permit is tied to your employer. They file for it, and if the job ends you get 30 days to leave.
+
+Situation: I have been offered a job in Kyrgyzstan
+Who it is for: For foreigners who need a work permit. Citizens of Eurasian Economic Union states follow different rules.
+
+Short answer:
+- First a single permit for up to 60 days, then a resident card.
+- The permit does not move to another employer.
+- Visa-free: file at least 10 working days before your visa-free stay ends.
+- The employer pays for your departure when the job ends.
+
+### How the paperwork works
+
+The employer files online through the Foreign Ministry e-visa portal. They must explain why they are hiring a foreigner rather than a local, and hiring is limited by quota. A complete application is reviewed in up to 7 working days.
+
+The first single permit lasts up to 60 days. To stay on you need a resident card, filed at least 10 working days before the permit ends. If you are here visa-free, the permit itself must be filed at least 10 working days before your visa-free stay runs out.
+
+### What to prepare
+
+Your passport, and for the resident card also an employment contract stating the salary, an HIV antibody certificate, a form 086/U medical certificate and consent to open a bank account, since salary is paid to a card. Documents in a foreign language are translated into Kyrgyz or Russian with the translator’s signature notarised. Notarised copies need an apostille or legalisation unless a treaty with your country says otherwise.
+
+### What happens if the job ends
+
+The permit ends with the contract, whatever its stated term. You have 30 days to leave on your own. The employer must pay for your departure.
+
+Do not just stop showing up: if the police are notified, other employers are barred from hiring you.
+
+### What to ask before accepting
+
+- Who files the application, and does the company have a quota place?
+- What salary will be written into the contract?
+- Who pays for the permit, medical certificates and translations?
+- When will the resident card be filed?
+
+Since the employer files, we would not pay a middleman up front “for the permit”. The temporary procedure runs until 31 December 2026; for what changes in January see the work permit guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+Sources:
+- Постановление Кабинета Министров № 312 от 30.04.2026, редакция от 23.07.2026: https://cbd.minjust.gov.kg/7-54785/edition/52371/ru
+- Временное положение о визах, Едином разрешении и резидент-карте (приложение к постановлению № 312): https://cbd.minjust.gov.kg/230045488/edition/56501/ru
+
+---
+
+## Cost of living in Bishkek: rent, transport and power in late 2026
+
+URL: https://xpat4.org/en/cost-of-living-bishkek-2025  
+Russian: https://xpat4.org/cost-of-living-bishkek-2025  
+Last checked: 2026-12-16
+  
+Status of the rules described: in_force
+
+Housing is the big cost: about 50,000 som for a one-room flat. A bus ride is 17 som, power 1.64 som per kWh.
+
+Situation: I am working out a budget for Bishkek
+Who it is for: For people moving to Bishkek for months rather than a week.
+
+Short answer:
+- A one-room flat costs about 50,000 som a month.
+- Buses and trolleybuses are 17 som, cashless only.
+- Electricity is 1.64 som per kWh up to 700 kWh a month.
+- Moving in, with deposit and agent, can cost over 100,000 som.
+
+### Housing
+
+On 9 December 2026 a member of parliament gave these monthly rents: about 50,000 som for one room, 74,000 for two and 105,000 for three. At roughly 87 som to the dollar that is about 570, 850 and 1,200 US dollars. It is a lawmaker’s estimate, not official statistics, and individual listings run both cheaper and dearer.
+
+For scale, the head of the Cabinet put the average teacher’s salary after the pay rise at 50,551 som. Set money aside for moving in: with deposit and agent it can exceed 100,000 som.
+
+### Getting around
+
+Since 1 July 2026 a daytime ride on city buses and trolleybuses is 17 som, and 20 som on private minibuses and in-town marshrutkas. Buses and trolleybuses take only the Tulpar card, bank cards or QR, no cash. Two rides a day come to about 1,000 som a month.
+
+Express bus No. 153 from the airport is 122 som cashless and 140 in cash. Night buses are 70 and 90 som.
+
+### Power and heating
+
+Since 1 May 2026 households pay 1.64 som per kWh up to 700 kWh a month and 2.94 som above that. At 200 kWh that is about 330 som. In winter the bill depends on how the flat is heated: see the heating season guide (https://xpat4.org/heating-season-bishkek-2026).
+
+### Phone, health, schools
+
+There are separate guides to operators and internet (https://xpat4.org/mobile-internet-kyrgyzstan-2026) and to healthcare (https://xpat4.org/healthcare-bishkek-expats). With children, start with international schools (https://xpat4.org/international-schools-bishkek): usually the second large item after housing.
+
+Sources:
+- Economist.kg: депутат о ценах на аренду (9 декабря 2026): https://economist.kg/niedvizhimost/2026/12/09/v-zhk-predlozhili-povysit-nalogi-dlia-arendodatelei-na-fone-rosta-tsen-na-semnoe-zhile/
+- Reporter.kg: транспорт Бишкека и тарифы (1 октября 2026): https://reporter.kg/ru/transport-bishkeka-na-chem-segodnya-mozhno-ezdit-v-stolitse-kyrgyzstana/
+- 24.kg: тарифы на электроэнергию с 1 мая (10 марта 2026): https://24.kg/ekonomika/365319_novyie_tarifyi_naelektroenergiyu_vkyirgyizstane_ckolko_budem_platit_s1maya/
+
+---
+
 ## Your resume as a page people remember
 
 URL: https://xpat4.org/en/resumelink-resume-page-styles  

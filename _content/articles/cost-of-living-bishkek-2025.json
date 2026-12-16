@@ -1,0 +1,138 @@
+{
+  "slug": "cost-of-living-bishkek-2025",
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "category": "living",
+  "title": {
+    "ru": "Сколько стоит жить в Бишкеке: аренда, транспорт, свет в конце 2026 года",
+    "en": "Cost of living in Bishkek: rent, transport and power in late 2026"
+  },
+  "summary": {
+    "ru": "Главный расход — жильё: однушка около 50 тысяч сомов. Автобус 17 сомов, свет 1,64 сома за кВт·ч.",
+    "en": "Housing is the big cost: about 50,000 som for a one-room flat. A bus ride is 17 som, power 1.64 som per kWh."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Жильё",
+        "en": "Housing"
+      }
+    },
+    {
+      "p": {
+        "ru": "9 декабря 2026 года депутат Жогорку Кенеша назвал такие цены аренды в месяц: однокомнатная около 50 тысяч сомов, двухкомнатная 74 тысячи, трёхкомнатная 105 тысяч. По курсу около 87 сомов за доллар это примерно 570, 850 и 1200 долларов. Это оценка депутата, а не статистика, и конкретные объявления бывают и дешевле, и дороже.",
+        "en": "On 9 December 2026 a member of parliament gave these monthly rents: about 50,000 som for one room, 74,000 for two and 105,000 for three. At roughly 87 som to the dollar that is about 570, 850 and 1,200 US dollars. It is a lawmaker’s estimate, not official statistics, and individual listings run both cheaper and dearer."
+      }
+    },
+    {
+      "p": {
+        "ru": "Для сравнения: средняя зарплата педагога после повышения, по словам главы кабмина, 50 551 сом. Заложите на въезд отдельную сумму: с депозитом и посредником расходы могут превышать 100 тысяч сомов.",
+        "en": "For scale, the head of the Cabinet put the average teacher’s salary after the pay rise at 50,551 som. Set money aside for moving in: with deposit and agent it can exceed 100,000 som."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Транспорт",
+        "en": "Getting around"
+      }
+    },
+    {
+      "p": {
+        "ru": "Дневной проезд в муниципальных автобусах и троллейбусах с 1 июля 2026 года стоит 17 сомов, в частных мини-автобусах и городских маршрутках — 20. В автобусах и троллейбусах платят только картой «Тулпар», банковской картой или по QR, наличные не берут. Две поездки в день обойдутся примерно в тысячу сомов в месяц.",
+        "en": "Since 1 July 2026 a daytime ride on city buses and trolleybuses is 17 som, and 20 som on private minibuses and in-town marshrutkas. Buses and trolleybuses take only the Tulpar card, bank cards or QR, no cash. Two rides a day come to about 1,000 som a month."
+      }
+    },
+    {
+      "p": {
+        "ru": "Экспресс № 153 из аэропорта стоит 122 сома безналичными и 140 наличными. Ночные автобусы — 70 и 90 сомов.",
+        "en": "Express bus No. 153 from the airport is 122 som cashless and 140 in cash. Night buses are 70 and 90 som."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Свет и отопление",
+        "en": "Power and heating"
+      }
+    },
+    {
+      "p": {
+        "ru": "С 1 мая 2026 года киловатт-час для населения стоит 1 сом 64 тыйына, если за месяц расходуется до 700 кВт·ч, и 2 сома 94 тыйына свыше этого. При 200 кВт·ч это около 330 сомов. Зимой счёт зависит от того, чем греется квартира: смотрите [гайд об отопительном сезоне](/heating-season-bishkek-2026).",
+        "en": "Since 1 May 2026 households pay 1.64 som per kWh up to 700 kWh a month and 2.94 som above that. At 200 kWh that is about 330 som. In winter the bill depends on how the flat is heated: see the [heating season guide](/heating-season-bishkek-2026)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Связь, медицина, школы",
+        "en": "Phone, health, schools"
+      }
+    },
+    {
+      "p": {
+        "ru": "Про операторов и интернет есть [отдельный гайд](/mobile-internet-kyrgyzstan-2026), про клиники — [гайд о медицине](/healthcare-bishkek-expats). Если едете с детьми, начните с [международных школ](/international-schools-bishkek): это обычно вторая крупная статья после жилья.",
+        "en": "There are separate guides to [operators and internet](/mobile-internet-kyrgyzstan-2026) and to [healthcare](/healthcare-bishkek-expats). With children, start with [international schools](/international-schools-bishkek): usually the second large item after housing."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Economist.kg: депутат о ценах на аренду (9 декабря 2026)",
+      "url": "https://economist.kg/niedvizhimost/2026/12/09/v-zhk-predlozhili-povysit-nalogi-dlia-arendodatelei-na-fone-rosta-tsen-na-semnoe-zhile/"
+    },
+    {
+      "title": "Reporter.kg: транспорт Бишкека и тарифы (1 октября 2026)",
+      "url": "https://reporter.kg/ru/transport-bishkeka-na-chem-segodnya-mozhno-ezdit-v-stolitse-kyrgyzstana/"
+    },
+    {
+      "title": "24.kg: тарифы на электроэнергию с 1 мая (10 марта 2026)",
+      "url": "https://24.kg/ekonomika/365319_novyie_tarifyi_naelektroenergiyu_vkyirgyizstane_ckolko_budem_platit_s1maya/"
+    }
+  ],
+  "guide": {
+    "num": 41,
+    "group": "life",
+    "status": "in_force",
+    "situation": {
+      "ru": "Я прикидываю бюджет на жизнь в Бишкеке",
+      "en": "I am working out a budget for Bishkek"
+    },
+    "who": {
+      "ru": "Тем, кто едет в Бишкек на месяцы, а не на неделю.",
+      "en": "For people moving to Bishkek for months rather than a week."
+    },
+    "short": [
+      {
+        "ru": "Однокомнатная квартира — около 50 тысяч сомов в месяц.",
+        "en": "A one-room flat costs about 50,000 som a month."
+      },
+      {
+        "ru": "Автобус и троллейбус — 17 сомов, только безналичными.",
+        "en": "Buses and trolleybuses are 17 som, cashless only."
+      },
+      {
+        "ru": "Электричество — 1,64 сома за кВт·ч до 700 кВт·ч в месяц.",
+        "en": "Electricity is 1.64 som per kWh up to 700 kWh a month."
+      },
+      {
+        "ru": "На въезд в квартиру с депозитом и посредником может уйти больше 100 тысяч сомов.",
+        "en": "Moving in, with deposit and agent, can cost over 100,000 som."
+      }
+    ]
+  },
+  "changes": [
+    {
+      "date": "2026-12-16",
+      "ru": "Страницу переписали: обновили аренду, проезд и тарифы на свет, добавили источники и убрали оценки без источников.",
+      "en": "Rewritten: rents, fares and power tariffs updated, sources added, unsourced estimates removed."
+    }
+  ],
+  "cta": {
+    "h": {
+      "ru": "Ваш случай отличается?",
+      "en": "Is your case different?"
+    },
+    "p": {
+      "ru": "Гульнара Мамбеталиева, миграционный консультант, разберёт вашу ситуацию и подскажет порядок действий.",
+      "en": "Gulnara Mambetaliyeva, a migration consultant, will review your situation and suggest the order of steps."
+    }
+  }
+}

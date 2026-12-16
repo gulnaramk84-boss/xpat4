@@ -1,5 +1,173 @@
 [
   {
+    "slug": "extend-kyrgyzstan-visa-2026",
+    "date": "2026-12-16",
+    "category": "visa",
+    "title_ru": "Виза в Кыргызстане заканчивается: можно ли продлить и как",
+    "title_en": "Your Kyrgyz visa is about to expire: can you extend it, and how",
+    "summary_ru": "Продлевает МИД, и только по основанию: работа, учёба или семья. Подать нужно не позднее чем за 5 рабочих дней.",
+    "summary_en": "The Foreign Ministry extends visas, and only on specific grounds: work, study or family. Apply at least 5 working days ahead.",
+    "guide": {
+      "num": 38,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня заканчивается виза, а уезжать рано",
+        "en": "My visa is ending but I need to stay"
+      },
+      "who": {
+        "ru": "Иностранцам, которые въехали по визе. Если вы здесь без визы, смотрите гайд о пребывании дольше 30 дней.",
+        "en": "For foreigners who entered on a visa. If you are here visa-free, see the guide on staying longer than 30 days."
+      },
+      "short": [
+        {
+          "ru": "Визу внутри страны продлевает МИД.",
+          "en": "Inside the country, visas are extended by the Foreign Ministry."
+        },
+        {
+          "ru": "Нужно основание: работа, учёба или семья. Туризма в списке нет.",
+          "en": "You need grounds: work, study or family. Tourism is not on the list."
+        },
+        {
+          "ru": "Ходатайство подают не позднее чем за 5 рабочих дней до конца визы.",
+          "en": "File the request no later than 5 working days before the visa ends."
+        },
+        {
+          "ru": "Просрочили: понадобится выездная виза, от 200 долларов.",
+          "en": "Overstayed: you will need an exit visa, from 200 US dollars."
+        }
+      ]
+    },
+    "checked": "2026-12-16",
+    "sources": 3
+  },
+  {
+    "slug": "register-phone-imei-kyrgyzstan-2026",
+    "date": "2026-12-16",
+    "category": "living",
+    "title_ru": "Телефон с кыргызской SIM: как зарегистрировать IMEI, чтобы связь не отключили",
+    "title_en": "Using your phone with a Kyrgyz SIM: register the IMEI so it is not blocked",
+    "summary_ru": "На регистрацию 30 дней с первого подключения к местной сети. В роуминге с иностранной SIM она не нужна.",
+    "summary_en": "You have 30 days from first connecting to a local network. No registration is needed when roaming on a foreign SIM.",
+    "guide": {
+      "num": 39,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я поставил в свой телефон кыргызскую SIM",
+        "en": "I put a Kyrgyz SIM into my phone"
+      },
+      "who": {
+        "ru": "Всем, кто привёз телефон из-за границы и пользуется местной связью.",
+        "en": "For anyone who brought a phone from abroad and uses a local operator."
+      },
+      "short": [
+        {
+          "ru": "Срок — 30 дней с первого подключения к сети кыргызского оператора.",
+          "en": "The deadline is 30 days from first connecting to a Kyrgyz operator."
+        },
+        {
+          "ru": "Регистрация на сайте imei.kg, иностранцу нужен паспорт и номер телефона.",
+          "en": "Register at imei.kg; a foreigner needs a passport and a phone number."
+        },
+        {
+          "ru": "После 30 дней IMEI попадает в чёрный список, а плата удваивается.",
+          "en": "After 30 days the IMEI is blacklisted and the fee doubles."
+        },
+        {
+          "ru": "Регистрируют один раз, при новом приезде повторять не нужно.",
+          "en": "You register once; no need to repeat it on your next visit."
+        }
+      ]
+    },
+    "checked": "2026-12-16",
+    "sources": 2
+  },
+  {
+    "slug": "job-offer-foreigner-kyrgyzstan-2026",
+    "date": "2026-12-16",
+    "category": "work",
+    "title_ru": "Вам предложили работу в Кыргызстане: что проверить до согласия",
+    "title_en": "You have a job offer in Kyrgyzstan: what to check before you say yes",
+    "summary_ru": "Разрешение привязано к работодателю. Заявку подаёт он, и уволившись, вы получаете 30 дней на выезд.",
+    "summary_en": "The permit is tied to your employer. They file for it, and if the job ends you get 30 days to leave.",
+    "guide": {
+      "num": 40,
+      "group": "work",
+      "status": "in_force",
+      "situation": {
+        "ru": "Мне предлагают работу в Кыргызстане",
+        "en": "I have been offered a job in Kyrgyzstan"
+      },
+      "who": {
+        "ru": "Иностранцам, которым нужно разрешение на работу. Для граждан стран ЕАЭС порядок другой.",
+        "en": "For foreigners who need a work permit. Citizens of Eurasian Economic Union states follow different rules."
+      },
+      "short": [
+        {
+          "ru": "Сначала Единое разрешение до 60 дней, потом резидент-карта.",
+          "en": "First a single permit for up to 60 days, then a resident card."
+        },
+        {
+          "ru": "Разрешение не переходит к другому работодателю.",
+          "en": "The permit does not move to another employer."
+        },
+        {
+          "ru": "Без визы: подать не позднее чем за 10 рабочих дней до конца безвизового срока.",
+          "en": "Visa-free: file at least 10 working days before your visa-free stay ends."
+        },
+        {
+          "ru": "Выезд после увольнения оплачивает работодатель.",
+          "en": "The employer pays for your departure when the job ends."
+        }
+      ]
+    },
+    "checked": "2026-12-16",
+    "sources": 2
+  },
+  {
+    "slug": "cost-of-living-bishkek-2025",
+    "date": "2026-12-16",
+    "category": "living",
+    "title_ru": "Сколько стоит жить в Бишкеке: аренда, транспорт, свет в конце 2026 года",
+    "title_en": "Cost of living in Bishkek: rent, transport and power in late 2026",
+    "summary_ru": "Главный расход — жильё: однушка около 50 тысяч сомов. Автобус 17 сомов, свет 1,64 сома за кВт·ч.",
+    "summary_en": "Housing is the big cost: about 50,000 som for a one-room flat. A bus ride is 17 som, power 1.64 som per kWh.",
+    "guide": {
+      "num": 41,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я прикидываю бюджет на жизнь в Бишкеке",
+        "en": "I am working out a budget for Bishkek"
+      },
+      "who": {
+        "ru": "Тем, кто едет в Бишкек на месяцы, а не на неделю.",
+        "en": "For people moving to Bishkek for months rather than a week."
+      },
+      "short": [
+        {
+          "ru": "Однокомнатная квартира — около 50 тысяч сомов в месяц.",
+          "en": "A one-room flat costs about 50,000 som a month."
+        },
+        {
+          "ru": "Автобус и троллейбус — 17 сомов, только безналичными.",
+          "en": "Buses and trolleybuses are 17 som, cashless only."
+        },
+        {
+          "ru": "Электричество — 1,64 сома за кВт·ч до 700 кВт·ч в месяц.",
+          "en": "Electricity is 1.64 som per kWh up to 700 kWh a month."
+        },
+        {
+          "ru": "На въезд в квартиру с депозитом и посредником может уйти больше 100 тысяч сомов.",
+          "en": "Moving in, with deposit and agent, can cost over 100,000 som."
+        }
+      ]
+    },
+    "checked": "2026-12-16",
+    "sources": 3
+  },
+  {
     "slug": "bishkek-smog-winter-2026",
     "date": "2026-12-14",
     "category": "living",

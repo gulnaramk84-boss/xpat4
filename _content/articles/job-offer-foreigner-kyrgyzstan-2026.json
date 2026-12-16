@@ -1,0 +1,154 @@
+{
+  "slug": "job-offer-foreigner-kyrgyzstan-2026",
+  "date": "2026-12-16",
+  "checked": "2026-12-16",
+  "category": "work",
+  "title": {
+    "ru": "Вам предложили работу в Кыргызстане: что проверить до согласия",
+    "en": "You have a job offer in Kyrgyzstan: what to check before you say yes"
+  },
+  "summary": {
+    "ru": "Разрешение привязано к работодателю. Заявку подаёт он, и уволившись, вы получаете 30 дней на выезд.",
+    "en": "The permit is tied to your employer. They file for it, and if the job ends you get 30 days to leave."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Как это оформляется",
+        "en": "How the paperwork works"
+      }
+    },
+    {
+      "p": {
+        "ru": "Работодатель подаёт электронную заявку на портале электронной визы МИД. Он объясняет, почему берёт иностранца, а не местного, и работает в пределах квоты. Заявку рассматривают до 7 рабочих дней после полного пакета.",
+        "en": "The employer files online through the Foreign Ministry e-visa portal. They must explain why they are hiring a foreigner rather than a local, and hiring is limited by quota. A complete application is reviewed in up to 7 working days."
+      }
+    },
+    {
+      "p": {
+        "ru": "Первое Единое разрешение действует до 60 дней. Чтобы остаться, нужна резидент-карта: на неё подают не позднее чем за 10 рабочих дней до конца разрешения. Если вы здесь без визы, на само разрешение подают не позднее чем за 10 рабочих дней до конца безвизового срока.",
+        "en": "The first single permit lasts up to 60 days. To stay on you need a resident card, filed at least 10 working days before the permit ends. If you are here visa-free, the permit itself must be filed at least 10 working days before your visa-free stay runs out."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что приготовить",
+        "en": "What to prepare"
+      }
+    },
+    {
+      "p": {
+        "ru": "Паспорт, а для резидент-карты ещё трудовой договор с указанной зарплатой, справку об отсутствии антител к ВИЧ, справку 086/У и согласие на открытие банковского счёта: зарплату перечисляют на карту. Документы на иностранном языке переводят на кыргызский или русский, подпись переводчика заверяют у нотариуса. Нотариальные копии нужно апостилировать или легализовать, если договор с вашей страной не говорит другое.",
+        "en": "Your passport, and for the resident card also an employment contract stating the salary, an HIV antibody certificate, a form 086/U medical certificate and consent to open a bank account, since salary is paid to a card. Documents in a foreign language are translated into Kyrgyz or Russian with the translator’s signature notarised. Notarised copies need an apostille or legalisation unless a treaty with your country says otherwise."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что будет, если работа закончится",
+        "en": "What happens if the job ends"
+      }
+    },
+    {
+      "p": {
+        "ru": "Разрешение теряет силу вместе с договором, на какой бы срок его ни выдали. На самостоятельный выезд даётся 30 дней. Работодатель обязан оплатить выезд.",
+        "en": "The permit ends with the contract, whatever its stated term. You have 30 days to leave on your own. The employer must pay for your departure."
+      }
+    },
+    {
+      "p": {
+        "ru": "Не бросайте рабочее место без предупреждения: если об этом уведомят органы внутренних дел, другие работодатели не смогут вас принять.",
+        "en": "Do not just stop showing up: if the police are notified, other employers are barred from hiring you."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что спросить до согласия",
+        "en": "What to ask before accepting"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Кто подаёт заявку и есть ли у компании квота?",
+          "en": "Who files the application, and does the company have a quota place?"
+        },
+        {
+          "ru": "Какая зарплата будет записана в договоре?",
+          "en": "What salary will be written into the contract?"
+        },
+        {
+          "ru": "Кто платит за разрешение, медицинские справки и переводы?",
+          "en": "Who pays for the permit, medical certificates and translations?"
+        },
+        {
+          "ru": "Когда подадут на резидент-карту?",
+          "en": "When will the resident card be filed?"
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Заявку подаёт работодатель, поэтому предоплату посреднику «за разрешение» мы бы не переводили. Временный порядок действует до 31 декабря 2026 года, о переменах с января читайте в [гайде о разрешении на работу](/work-permit-foreigners-kyrgyzstan-2026).",
+        "en": "Since the employer files, we would not pay a middleman up front “for the permit”. The temporary procedure runs until 31 December 2026; for what changes in January see the [work permit guide](/work-permit-foreigners-kyrgyzstan-2026)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Постановление Кабинета Министров № 312 от 30.04.2026, редакция от 23.07.2026",
+      "url": "https://cbd.minjust.gov.kg/7-54785/edition/52371/ru"
+    },
+    {
+      "title": "Временное положение о визах, Едином разрешении и резидент-карте (приложение к постановлению № 312)",
+      "url": "https://cbd.minjust.gov.kg/230045488/edition/56501/ru"
+    }
+  ],
+  "guide": {
+    "num": 40,
+    "group": "work",
+    "status": "in_force",
+    "situation": {
+      "ru": "Мне предлагают работу в Кыргызстане",
+      "en": "I have been offered a job in Kyrgyzstan"
+    },
+    "who": {
+      "ru": "Иностранцам, которым нужно разрешение на работу. Для граждан стран ЕАЭС порядок другой.",
+      "en": "For foreigners who need a work permit. Citizens of Eurasian Economic Union states follow different rules."
+    },
+    "short": [
+      {
+        "ru": "Сначала Единое разрешение до 60 дней, потом резидент-карта.",
+        "en": "First a single permit for up to 60 days, then a resident card."
+      },
+      {
+        "ru": "Разрешение не переходит к другому работодателю.",
+        "en": "The permit does not move to another employer."
+      },
+      {
+        "ru": "Без визы: подать не позднее чем за 10 рабочих дней до конца безвизового срока.",
+        "en": "Visa-free: file at least 10 working days before your visa-free stay ends."
+      },
+      {
+        "ru": "Выезд после увольнения оплачивает работодатель.",
+        "en": "The employer pays for your departure when the job ends."
+      }
+    ]
+  },
+  "changes": [
+    {
+      "date": "2026-12-16",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ],
+  "cta": {
+    "h": {
+      "ru": "Ваш случай отличается?",
+      "en": "Is your case different?"
+    },
+    "p": {
+      "ru": "Гульнара Мамбеталиева, миграционный консультант, разберёт вашу ситуацию и подскажет порядок действий.",
+      "en": "Gulnara Mambetaliyeva, a migration consultant, will review your situation and suggest the order of steps."
+    }
+  }
+}
