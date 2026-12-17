@@ -617,9 +617,12 @@ XPAT4.initWidget = function() {
     isOpen = !isOpen;
     panel.classList.toggle('open', isOpen);
     if (isOpen) {
-      showGreeting();
-      input.focus();
       badge.style.display = 'none';
+      // let the panel paint first; on phones don't pop the keyboard up by itself
+      requestAnimationFrame(() => setTimeout(() => {
+        showGreeting();
+        if (matchMedia('(pointer: fine)').matches) input.focus();
+      }, 0));
     }
   }
 
