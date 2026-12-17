@@ -128,7 +128,7 @@ ${g.short.map((s) => '      ' + el('li', s)).join('\n')}
 const nextBox = (nextG && nextG.slug !== slug)
   ? `<div class="next"><a href="/${nextG.slug}"><small data-ru="Следующий гайд" data-en="Next guide" data-zh="下一篇指南">Следующий гайд</small><span data-ru="${escAttr(nextG.title_ru)}" data-en="${escAttr(nextG.title_en || nextG.title_ru)}"${zhAttr(nextG.title_zh || nextG.title_en)}>${escHtml(nextG.title_ru)}</span></a></div>`
   : '';
-const WA = 'https://wa.me/996700522667?text=';
+const WA = 'https://wa.me/996559271827?text=';
 const pageUrl = 'https://xpat4.org/' + slug;
 const waAsk = WA + encodeURIComponent('Здравствуйте! Вопрос по материалу «' + plain(title.ru) + '» (' + pageUrl + '): ');
 const waErr = WA + encodeURIComponent('Здравствуйте! Кажется, в материале «' + plain(title.ru) + '» (' + pageUrl + ') есть ошибка или устаревший факт: ');

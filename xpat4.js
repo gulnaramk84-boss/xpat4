@@ -12,7 +12,7 @@ const XPAT4_CONFIG = {
   CLAUDE_API_KEYS: [], // оставить пустым
   CLAUDE_API_URL: 'https://api.anthropic.com/v1/messages',
   CLAUDE_MODEL:   'claude-sonnet-4-20250514',
-  GULNARA_WA:     '996700522667',
+  GULNARA_WA:     '996559271827',
 };
 
 let _apiKeyIndex = 0;
