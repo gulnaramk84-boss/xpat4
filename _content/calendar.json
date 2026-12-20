@@ -1,6 +1,6 @@
 {
   "_readme": "Календарь важных дат (/calendar). Правила в _content/STYLE.md, раздел «Календарь». После правки: node _tools/build-calendar.js",
-  "checked": "2026-12-09",
+  "checked": "2026-12-20",
   "dated": [
     {
       "date": "2026-09-23",
@@ -126,6 +126,48 @@
       "source": {
         "name": "Закон КР № 8 «О тарифах страховых взносов», ст. 6 и 14-1",
         "url": "https://cbd.minjust.gov.kg/1393/edition/1241100/ru"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "on",
+      "status": "soon",
+      "cat": "business",
+      "title": {
+        "ru": "Новые пошлины на интернет-покупки из-за рубежа",
+        "en": "New duty rules for online purchases from abroad",
+        "zh": "境外网购关税新规"
+      },
+      "body": {
+        "ru": "Планируется: порог 200 евро, выше него 5% от всей цены (не меньше 1 евро за кг), плюс сбор 6 сомов за кг.",
+        "en": "Planned: 200 euro threshold, 5% of the full price above it (at least 1 euro per kg), plus a fee of 6 soms per kg.",
+        "zh": "拟实施：免税额200欧元，超出后按全部货价征收5%（每公斤不低于1欧元），另收每公斤6索姆费用。"
+      },
+      "link": "/news",
+      "source": {
+        "name": "24.kg",
+        "url": "https://24.kg/article/internet-pokupki-po-novym-pravilam-chto-izmenitsya-s-1-yanvarya-2027-goda"
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "kind": "last",
+      "status": "soon",
+      "cat": "business",
+      "title": {
+        "ru": "MBANK и ЕС: последний день переходного периода",
+        "en": "MBANK and the EU: last day of the wind-down period",
+        "zh": "MBANK与欧盟：过渡期最后一天"
+      },
+      "body": {
+        "ru": "До этого дня компании и банки ЕС сворачивают отношения с MBANK. С 7 января запрещены и операции ЕС с криптосервисами из Кыргызстана.",
+        "en": "EU companies and banks have until this day to wind down relationships with MBANK. From 7 January EU transactions with Kyrgyz crypto services are also banned.",
+        "zh": "欧盟公司和银行须在此日前终止与MBANK的业务关系。自1月7日起，欧盟也禁止与吉尔吉斯斯坦加密服务商交易。"
+      },
+      "link": "/news",
+      "source": {
+        "name": "Economist.kg",
+        "url": "https://economist.kg/en/eu-adopts-22nd-sanctions-package-restrictions-target-kyrgyzs/"
       }
     },
     {

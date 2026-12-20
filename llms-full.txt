@@ -2951,11 +2951,23 @@ Sources:
 
 ## Latest news for foreigners in Kyrgyzstan
 
+### 2026-12-18: Parcels from foreign online shops: new duty rules planned for 2027 [adopted, not yet in force]
+
+Kyrgyzstan and the other Eurasian Economic Union states plan new rules for online purchases from abroad from 1 January 2027. The duty-free threshold will be 200 euros. Above it, the duty will be 5% of the full price of the goods, not just the excess, with a minimum of 1 euro per kilogram. There will also be a customs fee of 6 soms per kilogram on goods for personal use, whatever their price. According to Economist.kg, the duty above the threshold is currently 15%. Some medicines, alcohol, tobacco, weapons and certain electronic radio devices stay under the general import rules. The State Customs Service publishes explanations at customs.kg.
+
+Link: https://xpat4.org/en/news#n-54 · Source: 24.kg https://24.kg/article/internet-pokupki-po-novym-pravilam-chto-izmenitsya-s-1-yanvarya-2027-goda
+
 ### 2026-12-18: Single permits and resident cards to be processed through a private service centre in 2027 [adopted, not yet in force]
 
-The government is launching a pilot for 2027: single permits and resident cards for foreigners can be processed through a service centre run by a private company, VisaPoint Global. The pilot runs from 1 January to 31 December 2027. The Ministry of Labour, Social Welfare and Migration will sign a contract with the company and monitor the centre. The centre is meant both for foreigners and for companies that hire foreign workers. State fees are paid as usual; on top of them the centre will charge a service fee. Its size will be set in the contract with the ministry, and the report gives no figure. The report also does not give the number and date of the resolution, the list of documents or the full list of services. If the pilot is judged a success, the services may move to the centre permanently. You do not need to do anything yet: the centre's address and booking procedure have not been announced.
+The government is launching a pilot for 2027: single permits and resident cards for foreigners can be processed through a service centre run by a private company, VisaPoint Global. The pilot runs from 1 January to 31 December 2027. The Ministry of Labour, Social Welfare and Migration will sign a contract with the company and monitor the centre. The centre is meant both for foreigners and for companies that hire foreign workers. State fees are paid as usual; on top of them the centre will charge a service fee. Its size will be set in the contract with the ministry, and the report gives no figure. This is Resolution No. 826 of 16 December, in force since 18 December (according to Economist.kg). The list of documents and the full list of services have not been published. If the pilot is judged a success, the services may move to the centre permanently. You do not need to do anything yet: the centre's address and booking procedure have not been announced.
 
 Link: https://xpat4.org/en/news#n-52 · Source: 24.kg https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr
+
+### 2026-12-17: EU puts MBANK on its sanctions list: what changes for customers [in force]
+
+On 17 December the EU adopted its 22nd sanctions package, which bans EU companies and banks from dealing with MBANK. According to Economist.kg, the ban applies from 18 December, with time until 7 January 2027 to wind down existing relationships. MBANK says the restrictions hit transfers to Europe and payments with its card in EU countries, while QR payments, domestic transfers, deposits and loans work as before. On 18 December the National Bank said MBANK is financially stable, deposit terms are unchanged, and you can pay, withdraw cash and send soms inside the country as usual. If you are travelling to the EU or sending money there, set up a card or account with another bank in advance. The same package bans transactions with Kyrgyz crypto services from 7 January. According to Economist.kg, that ban does not apply to EU nationals who were living in Kyrgyzstan before 7 January and still live here.
+
+Link: https://xpat4.org/en/news#n-53 · Source: Kaktus.media https://kaktus.media/doc/558700_evrosouz_vkluchil_mbank_v_paket_ogranicheniy_ne_nazvav_prichin._chto_zaiavili_v_banke.html
 
 ### 2026-12-15: Banks temporarily restrict outside access to some online services [in force]
 
@@ -3088,15 +3100,3 @@ Link: https://xpat4.org/en/news#n-31 · Source: 24.kg, kaktus.media https://24.k
 The Cabinet has adopted a resolution on a Department for Migration at the Ministry of Labour, Social Security and Migration. It follows Decree No. 395, which moves these services to the Labour Ministry for a trial year from 1 January 2027. The department will issue, extend and cancel single permits, resident cards and residence permits, register foreigners at their place of stay and residence, set quotas for foreign workers and accept citizenship applications. Visas stay with the Foreign Ministry: its agency E-Diplomat accepts visa applications. The resolution takes effect in 10 days. Where to apply from January has not been announced yet.
 
 Link: https://xpat4.org/en/news#n-30 · Source: 24.kg, economist.kg https://24.kg/article/ot-grazhdanstva-do-trudoustrojstva-inostrancev-kabmin-menyaet-pravila
-
-### 2026-12-01: Online Russian and Kyrgyz course for expats: Magnit Academy [in force]
-
-xpat4.org now has its own language course, Magnit Academy (learn.xpat4.org). It teaches Russian and Kyrgyz to foreigners living in Kyrgyzstan: live group classes with a teacher on Google Meet or Zoom, short lessons of about ten minutes a day on your phone, and an AI tutor that explains your mistakes in English. The course has 68 lessons so far, from beginner to advanced. You can start with a free trial lesson without signing up, or a free five-minute level test. More in our article "Learn Russian and Kyrgyz online".
-
-Link: https://xpat4.org/en/news#n-29 · Source: Magnit Academy https://learn.xpat4.org/
-
-### 2026-11-30: Security service proposes expelling foreigners without a court decision and entry bans of up to 10 years [draft, not in force]
-
-The State Committee for National Security (GKNB) has put amendments to the law on external migration out for public comment. If a foreigner's stay is deemed a threat to national security, the GKNB could order them to leave without a court decision. The person would not be told the grounds, and an appeal would not stop the departure. Proposed entry bans: 10 years on national security grounds, 5 years to protect public order. Foreigners who break the stay rules (expired visa or residence permit, no work documents) would get an order to fix it; if they do not within 30 days, a court could expel them with a two-year entry ban. This is only a draft and is not in force.
-
-Link: https://xpat4.org/en/news#n-28 · Source: 24.kg https://24.kg/article/gknb-predlozhil-vydvoryat-inostrancev-iz-kyrgyzstana-bez-resheniya-suda

@@ -1,5 +1,19 @@
 [
   {
+    "id": 54,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-18",
+    "category": "life",
+    "status": "soon",
+    "title_ru": "Посылки из зарубежных магазинов: с 2027 года новые пошлины",
+    "title_en": "Parcels from foreign online shops: new duty rules planned for 2027",
+    "body_ru": "С 1 января 2027 года в странах ЕАЭС, включая Кыргызстан, планируют ввести новый порядок для интернет-покупок из-за рубежа. Беспошлинный порог будет 200 евро. Если покупка дороже, пошлина составит 5% от всей цены товара, а не только от суммы сверх порога, но не меньше 1 евро за килограмм. Кроме того, за товары для личного пользования будут брать таможенный сбор 6 сомов за килограмм независимо от их цены. По данным Economist.kg, сейчас при превышении порога пошлина составляет 15%. Часть лекарств, алкоголь, табак, оружие и некоторые радиоэлектронные товары по-прежнему ввозятся по общим правилам. Таможенная служба обещает разъяснения на сайте customs.kg.",
+    "body_en": "Kyrgyzstan and the other Eurasian Economic Union states plan new rules for online purchases from abroad from 1 January 2027. The duty-free threshold will be 200 euros. Above it, the duty will be 5% of the full price of the goods, not just the excess, with a minimum of 1 euro per kilogram. There will also be a customs fee of 6 soms per kilogram on goods for personal use, whatever their price. According to Economist.kg, the duty above the threshold is currently 15%. Some medicines, alcohol, tobacco, weapons and certain electronic radio devices stay under the general import rules. The State Customs Service publishes explanations at customs.kg.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/article/internet-pokupki-po-novym-pravilam-chto-izmenitsya-s-1-yanvarya-2027-goda"
+  },
+  {
     "id": 52,
     "title_zh": "",
     "body_zh": "",
@@ -8,10 +22,24 @@
     "status": "soon",
     "title_ru": "Единые разрешения и резидент-карты в 2027 году начнут оформлять через частный сервисный центр",
     "title_en": "Single permits and resident cards to be processed through a private service centre in 2027",
-    "body_ru": "Правительство запускает на 2027 год пилотный проект: единые разрешения и резидент-карты для иностранцев можно будет оформлять через сервисный центр частной компании «ВизаПоинт Глобал». Пилот продлится с 1 января по 31 декабря 2027 года. Министерство труда, социального обеспечения и миграции заключит с компанией договор и будет следить за работой центра. Центр рассчитан и на иностранцев, и на компании, которые нанимают иностранных работников. Государственные пошлины платятся как обычно, кроме них центр возьмёт сервисный сбор. Его размер определит договор с министерством, суммы в публикации нет. Номер и дата постановления, список документов и перечень услуг центра в публикации не названы. Если пилот сочтут успешным, услуги могут перевести в центр на постоянной основе. Пока ничего менять не нужно: адрес центра и порядок записи ещё не объявлены.",
-    "body_en": "The government is launching a pilot for 2027: single permits and resident cards for foreigners can be processed through a service centre run by a private company, VisaPoint Global. The pilot runs from 1 January to 31 December 2027. The Ministry of Labour, Social Welfare and Migration will sign a contract with the company and monitor the centre. The centre is meant both for foreigners and for companies that hire foreign workers. State fees are paid as usual; on top of them the centre will charge a service fee. Its size will be set in the contract with the ministry, and the report gives no figure. The report also does not give the number and date of the resolution, the list of documents or the full list of services. If the pilot is judged a success, the services may move to the centre permanently. You do not need to do anything yet: the centre's address and booking procedure have not been announced.",
+    "body_ru": "Правительство запускает на 2027 год пилотный проект: единые разрешения и резидент-карты для иностранцев можно будет оформлять через сервисный центр частной компании «ВизаПоинт Глобал». Пилот продлится с 1 января по 31 декабря 2027 года. Министерство труда, социального обеспечения и миграции заключит с компанией договор и будет следить за работой центра. Центр рассчитан и на иностранцев, и на компании, которые нанимают иностранных работников. Государственные пошлины платятся как обычно, кроме них центр возьмёт сервисный сбор. Его размер определит договор с министерством, суммы в публикации нет. Это постановление № 826 от 16 декабря, оно вступило в силу 18 декабря (по данным Economist.kg). Список документов и перечень услуг центра не названы. Если пилот сочтут успешным, услуги могут перевести в центр на постоянной основе. Пока ничего менять не нужно: адрес центра и порядок записи ещё не объявлены.",
+    "body_en": "The government is launching a pilot for 2027: single permits and resident cards for foreigners can be processed through a service centre run by a private company, VisaPoint Global. The pilot runs from 1 January to 31 December 2027. The Ministry of Labour, Social Welfare and Migration will sign a contract with the company and monitor the centre. The centre is meant both for foreigners and for companies that hire foreign workers. State fees are paid as usual; on top of them the centre will charge a service fee. Its size will be set in the contract with the ministry, and the report gives no figure. This is Resolution No. 826 of 16 December, in force since 18 December (according to Economist.kg). The list of documents and the full list of services have not been published. If the pilot is judged a success, the services may move to the centre permanently. You do not need to do anything yet: the centre's address and booking procedure have not been announced.",
     "source_name": "24.kg",
     "source_url": "https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr"
+  },
+  {
+    "id": 53,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-17",
+    "category": "life",
+    "status": "in_force",
+    "title_ru": "ЕС включил MBANK в санкционный список: что изменится для клиентов",
+    "title_en": "EU puts MBANK on its sanctions list: what changes for customers",
+    "body_ru": "17 декабря Евросоюз принял 22-й пакет санкций и запретил своим компаниям и банкам операции с MBANK. По данным Economist.kg, запрет действует с 18 декабря, а на то, чтобы свернуть отношения с банком, дано время до 7 января 2027 года. MBANK говорит, что под ограничения попадают переводы в Европу и оплата его картой в странах ЕС, а QR-платежи, переводы внутри страны, депозиты и кредиты работают как раньше. Нацбанк 18 декабря заявил, что банк устойчив, условия вкладов не меняются, а платить, снимать наличные и переводить сомы внутри страны можно в обычном режиме. Если вы едете в ЕС или отправляете туда деньги, заранее заведите карту или счёт в другом банке. Тот же пакет с 7 января запрещает операции с криптосервисами из Кыргызстана. По данным Economist.kg, этот запрет не касается граждан стран ЕС, которые жили в КР до 7 января и продолжают здесь жить.",
+    "body_en": "On 17 December the EU adopted its 22nd sanctions package, which bans EU companies and banks from dealing with MBANK. According to Economist.kg, the ban applies from 18 December, with time until 7 January 2027 to wind down existing relationships. MBANK says the restrictions hit transfers to Europe and payments with its card in EU countries, while QR payments, domestic transfers, deposits and loans work as before. On 18 December the National Bank said MBANK is financially stable, deposit terms are unchanged, and you can pay, withdraw cash and send soms inside the country as usual. If you are travelling to the EU or sending money there, set up a card or account with another bank in advance. The same package bans transactions with Kyrgyz crypto services from 7 January. According to Economist.kg, that ban does not apply to EU nationals who were living in Kyrgyzstan before 7 January and still live here.",
+    "source_name": "Kaktus.media",
+    "source_url": "https://kaktus.media/doc/558700_evrosouz_vkluchil_mbank_v_paket_ogranicheniy_ne_nazvav_prichin._chto_zaiavili_v_banke.html"
   },
   {
     "id": 51,
