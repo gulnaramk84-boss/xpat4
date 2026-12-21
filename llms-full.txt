@@ -2781,6 +2781,60 @@ Sources:
 
 ---
 
+## Driving in Kyrgyzstan on your foreign licence: when it is enough, when you need an IDP, and how to swap it for a local one
+
+URL: https://xpat4.org/en/drive-in-kyrgyzstan-foreign-licence-2026  
+Russian: https://xpat4.org/drive-in-kyrgyzstan-foreign-licence-2026  
+Last checked: 2026-12-21
+  
+Status of the rules described: in_force
+
+While you are here temporarily you can drive on your own licence if it meets the Vienna Convention. Swapping it for a Kyrgyz one means a practical exam.
+
+Situation: I came with my own driving licence and want to drive here
+Who it is for: For anyone living or staying long in Kyrgyzstan who wants to drive, including in a rental car.
+
+Short answer:
+- While you are here temporarily, drive on your own licence if it meets the Vienna Convention.
+- If it does not meet the convention, you also need an international permit.
+- Swapping for a Kyrgyz licence means a practical exam unless your country has a treaty with Kyrgyzstan.
+- The swap needs a foreigner's PIN, a medical certificate under 12 months old and a notarised translation.
+
+### What you can do while you are here temporarily
+
+If you are visiting for a while, you may drive on your home country's national licence, but only if it meets the Vienna Convention on Road Traffic. If it does not, you need an international driving permit to go with it. That is what clauses 56 and 57 of the Rules on driving exams and licences say (version of 19 May 2026, Cabinet resolution No. 352).
+
+The rules do not list countries and do not say what counts as temporary: there is no 30 or 90 days anywhere in the text. Whether your country is in the convention and whether your licence qualifies is a question for the authority that issued it. If you now hold a residence permit or have lived here for years, the rules are silent, so ask the State Centre for Vehicle Registration and Drivers, still called Unaa by almost everyone.
+
+### Swapping for a Kyrgyz licence
+
+You can swap, but it is not a walk-in-and-walk-out job. As a rule the swap goes through the practical driving exam, on the same terms as everyone else (clauses 60 and 62). The exception is a country that has an exchange treaty with Kyrgyzstan which has entered into force. A signed agreement with no date of entry into force does not count.
+
+For the swap you need (clause 59):
+
+1. a personal identification number for foreigners (https://xpat4.org/en/pin-inn-foreigner-kyrgyzstan-2026);
+2. an application on the centre's form;
+3. a passport with a valid visa, a residence permit, or a registration slip;
+4. a medical certificate (drug check, mental health, eyesight) issued within the last 12 months;
+5. your licence and a notarised translation of it;
+6. a receipt for the fees.
+
+One clause people rarely expect. The swap happens only after written confirmation that your licence was really issued to you, requested through the Ministry of Foreign Affairs or under international agreements. The rules do not say how long that takes, so do not plan the swap around your departure date. The fees are not named in the rules either, the centre will tell you the price.
+
+In the swap, the notes and entries from your old licence are carried over to the new one, except the issue date and the expiry date (clause 64).
+
+### If you have no licence
+
+If you live here temporarily and hold no foreign licence, a national licence is issued on the general terms (clause 61): driving school and exams, like for locals.
+
+Note: This is a summary of the rules, not legal advice. Call the centre or check its website before you go: the document list and fees change.
+
+Sources:
+- Правила приёма квалификационных экзаменов и выдачи водительских удостоверений, глава 7 «Обмен иностранных водительских удостоверений» (редакция от 19.05.2026, база Минюста КР на zakon.kg): https://zakon.kg/law/pravila-priema-ekzamenov-na-voditelskie-prava/glava-7/
+- Как обменять водительские права в Кыргызстане в 2026 году (for.kg по материалу sputnik.kg): название центра «Унаа»: https://for.kg/news-927962-ru.html
+
+---
+
 ## Your resume as a page people remember
 
 URL: https://xpat4.org/en/resumelink-resume-page-styles  

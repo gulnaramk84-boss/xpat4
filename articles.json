@@ -1,5 +1,47 @@
 [
   {
+    "slug": "drive-in-kyrgyzstan-foreign-licence-2026",
+    "date": "2026-12-21",
+    "category": "living",
+    "title_ru": "Водить в Кыргызстане со своими правами: когда хватит, когда нужен международный документ и как обменять на местные",
+    "title_en": "Driving in Kyrgyzstan on your foreign licence: when it is enough, when you need an IDP, and how to swap it for a local one",
+    "summary_ru": "Пока вы здесь временно, можно ездить по своим правам, если они отвечают Венской конвенции. Обмен на кыргызские идёт через практический экзамен.",
+    "summary_en": "While you are here temporarily you can drive on your own licence if it meets the Vienna Convention. Swapping it for a Kyrgyz one means a practical exam.",
+    "guide": {
+      "num": 42,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я приехал со своими водительскими правами и хочу ездить за рулём",
+        "en": "I came with my own driving licence and want to drive here"
+      },
+      "who": {
+        "ru": "Тем, кто живёт или надолго приехал в Кыргызстан и хочет водить, в том числе взять машину в аренду.",
+        "en": "For anyone living or staying long in Kyrgyzstan who wants to drive, including in a rental car."
+      },
+      "short": [
+        {
+          "ru": "Пока вы здесь временно, ездите по своим правам, если они соответствуют Венской конвенции.",
+          "en": "While you are here temporarily, drive on your own licence if it meets the Vienna Convention."
+        },
+        {
+          "ru": "Не соответствуют конвенции: нужны ещё международные права.",
+          "en": "If it does not meet the convention, you also need an international permit."
+        },
+        {
+          "ru": "Обмен на кыргызские права идёт через практический экзамен, если нет договора с вашей страной.",
+          "en": "Swapping for a Kyrgyz licence means a practical exam unless your country has a treaty with Kyrgyzstan."
+        },
+        {
+          "ru": "Для обмена нужны ПИН иностранца, медсправка не старше 12 месяцев и нотариальный перевод прав.",
+          "en": "The swap needs a foreigner's PIN, a medical certificate under 12 months old and a notarised translation."
+        }
+      ]
+    },
+    "checked": "2026-12-21",
+    "sources": 2
+  },
+  {
     "slug": "extend-kyrgyzstan-visa-2026",
     "date": "2026-12-16",
     "category": "visa",
