@@ -2905,6 +2905,236 @@ Sources:
 
 ---
 
+## Kyrgyzstan visa for citizens of Turkmenistan: price, length, how to apply
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-turkmen-citizens  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-turkmen-citizens  
+Last checked: 2026-12-21
+  
+Status of the rules described: in_force
+
+Citizens of Turkmenistan need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.
+
+Situation: I hold a passport of Turkmenistan and I am going to Kyrgyzstan
+Who it is for: Citizens of Turkmenistan: tourists, business visitors, people in transit and remote workers.
+
+Short answer:
+- Yes, with an ordinary Turkmen passport you need a visa. There is no visa-free entry and no facilitated visa regime.
+- Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.
+- Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.
+
+### Do you need a visa
+
+Yes. The Kyrgyz Foreign Ministry portal, under "Do I need visa?", says that for citizens of Turkmenistan with an ordinary passport there is no visa-free regime and no facilitated visa regime. You need a visa before you travel.
+
+Note: If you only change planes and stay in the airport transit area, you do not need a visa.
+
+### How much the visa costs
+
+The prices below are what evisa.e-gov.kg showed on 21 December 2026 for passport country "Turkmenistan". The fee is charged in soms; the dollar figure is a guide.
+
+| Visa | Length and entries | Fee |
+|---|---|---|
+| Tourist (TS) | 1 month, single entry | 4,503.68 som (US$51.50) |
+| Tourist (TS) | 1 month, multiple entry | 5,404.41 som (US$61.80) |
+| Business (B) | 1 / 2 / 3 months, multiple entry | US$61.80 / 77.25 / 92.70 |
+| Digital Nomad (DN) | 1 to 12 months, multiple entry | from US$61.80 for 1 month to US$231.75 for 12 months |
+| Transit (TR) | 3 days, single entry | 2,251.84 som (US$25.75) |
+| Fast review | 1-month tourist visa reviewed within 2 working days | 13,511.03 som (US$154.50) |
+
+These amounts are the state fee on the official portal. Agencies charge more because they add their own service fee. You can apply yourself, without an agent.
+
+### Which visa to choose
+
+- Tourist (TS): a trip of up to 30 days. It cannot be issued while you are in Kyrgyzstan.
+- Business (B): up to 90 days for negotiations, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work.
+- Transit (TR): up to 3 days to travel through Kyrgyzstan to another country.
+- Digital Nomad (DN): for people working in IT and software development, up to 1 year (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)).
+- Study (S): the portal says a study visa of up to 1 year is issued inside Kyrgyzstan to people studying at an institution registered here. The portal shows no price for a study visa when applying from abroad: ask your university how to enter for study.
+- Work: to work you need a work permit, not a tourist or business visa. See the work guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+### How to apply
+
+1. Open evisa.e-gov.kg → Apply for a visa. Choose passport country "Turkmenistan", passport type Ordinary, the visa type and the service level.
+2. Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 blank pages.
+3. Confirm the application with the code from the email within 72 hours.
+4. Check everything and pay by card. The card does not have to be in your name, but it must work for international payments.
+5. Print the approved visa from the portal link. It has a QR code.
+
+Step-by-step details, what to do if the application is sent back, and the entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+
+Note: Buy tickets after the visa is approved. A mistake in the form leads to refusal, and the fee is not refunded.
+
+### After arrival: registration
+
+On its Important information page the portal says foreigners, except citizens of countries on a special list, must register at their place of stay within 5 working days of entry. The portal does not show the list itself. For.kg names Turkmenistan among the countries whose period must be checked against annex 2 to resolution No. 600; we did not open that annex. Confirm the period with your host and, to be safe, count on 5 working days.
+
+If you stay in a hotel, the hotel usually handles registration. If you rent a flat, read our guide to registering after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### If you need to stay longer
+
+A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна Turkmenistan): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
+- For.kg (Sputnik.kg): регистрация иностранных граждан — сроки, документы, штрафы (23.09.2026): https://www.for.kg/news-929892-ru.html
+
+---
+
+## Kyrgyzstan visa for citizens of South Africa: price, length, how to apply
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-south-african-citizens  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-south-african-citizens  
+Last checked: 2026-12-21
+  
+Status of the rules described: in_force
+
+Citizens of South Africa need a visa. You get it online on the Foreign Ministry portal: a 1-month tourist e-visa costs US$51.50 and review takes 5 working days. Prices and rules from the official evisa.e-gov.kg portal.
+
+Situation: I hold a passport of South Africa and I am going to Kyrgyzstan
+Who it is for: Citizens of South Africa: tourists, business visitors, people in transit and remote workers.
+
+Short answer:
+- Yes, with an ordinary South African passport you need a visa. There is no visa-free entry. The portal calls the regime "facilitated" but does not explain what it facilitates.
+- Apply online at evisa.e-gov.kg. A 1-month tourist e-visa costs US$51.50 single entry or US$61.80 multiple entry.
+- Standard review takes 5 working days. Review within 2 working days costs US$154.50. The fee is not refunded, even after a refusal.
+
+### Do you need a visa
+
+Yes. The Kyrgyz Foreign Ministry portal, under "Do I need visa?", says that for citizens of South Africa there is no visa-free regime, but a facilitated visa regime applies (for ordinary, service and diplomatic passports). The portal does not explain what exactly is facilitated. The reliable route is to get an e-visa before you travel.
+
+Note: If you only change planes and stay in the airport transit area, you do not need a visa.
+
+### How much the visa costs
+
+The prices below are what evisa.e-gov.kg showed on 21 December 2026 for passport country "South Africa". The fee is charged in soms; the dollar figure is a guide.
+
+| Visa | Length and entries | Fee |
+|---|---|---|
+| Tourist (TS) | 1 month, single entry | 4,503.68 som (US$51.50) |
+| Tourist (TS) | 1 month, multiple entry | 5,404.41 som (US$61.80) |
+| Business (B) | 1 / 2 / 3 months, multiple entry | US$61.80 / 77.25 / 92.70 |
+| Digital Nomad (DN) | 1 to 12 months, multiple entry | from US$61.80 for 1 month to US$231.75 for 12 months |
+| Transit (TR) | 3 days, single entry | 2,251.84 som (US$25.75) |
+| Fast review | 1-month tourist visa reviewed within 2 working days | 13,511.03 som (US$154.50) |
+
+These amounts are the state fee on the official portal. Agencies charge more because they add their own service fee. You can apply yourself, without an agent.
+
+### Which visa to choose
+
+- Tourist (TS): a trip of up to 30 days. It cannot be issued while you are in Kyrgyzstan.
+- Business (B): up to 90 days for negotiations, conferences, sports events and medical treatment at an organisation's invitation. It does not allow work.
+- Transit (TR): up to 3 days to travel through Kyrgyzstan to another country.
+- Digital Nomad (DN): for people working in IT and software development, up to 1 year (guide (https://xpat4.org/digital-nomad-status-kyrgyzstan-2026)).
+- Study (S): the portal says a study visa of up to 1 year is issued inside Kyrgyzstan to people studying at an institution registered here. The portal shows no price for a study visa when applying from abroad: ask your university how to enter for study.
+- Work: to work you need a work permit, not a tourist or business visa. See the work guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+### How to apply
+
+1. Open evisa.e-gov.kg → Apply for a visa. Choose passport country "South Africa", passport type Ordinary, the visa type and the service level.
+2. Fill in the form in English. You need your passport, a photo and a bank card. The passport must be valid for at least 6 months after the visa ends and have at least 2 blank pages.
+3. Confirm the application with the code from the email within 72 hours.
+4. Check everything and pay by card. The card does not have to be in your name, but it must work for international payments.
+5. Print the approved visa from the portal link. It has a QR code.
+
+Step-by-step details, what to do if the application is sent back, and the entry points are in our e-visa guide (https://xpat4.org/evisa-kyrgyzstan).
+
+Note: Buy tickets after the visa is approved. A mistake in the form leads to refusal, and the fee is not refunded.
+
+### After arrival: registration
+
+On its Important information page the portal says foreigners, except citizens of countries on a special list, must register at their place of stay within 5 working days of entry. The portal does not show the list itself. South Africa is not in our table of registration-free periods (https://xpat4.org/visa-free-and-registration-days-by-country-2026), so count on 5 working days.
+
+If you stay in a hotel, the hotel usually handles registration. If you rent a flat, read our guide to registering after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+### If you need to stay longer
+
+A tourist visa cannot be issued while you are in Kyrgyzstan. If your visa has expired and you are still in the country, that is a violation: see the overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026). A long stay needs another document: a business or study visa, a work permit or a residence permit (https://xpat4.org/residence-permit-kyrgyzstan).
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (страна South Africa): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Портал электронной визы МИД КР: подача заявки (виды виз и цены): https://www.evisa.e-gov.kg/step_1.php?lng=en
+
+---
+
+## Kyrgyzstan visa for Australian citizens: 30 days visa-free and what comes next
+
+URL: https://xpat4.org/en/kyrgyzstan-visa-for-australian-citizens-2026  
+Russian: https://xpat4.org/kyrgyzstan-visa-for-australian-citizens-2026  
+Last checked: 2026-12-21
+  
+Status of the rules described: in_force
+
+Citizens of Australia enter Kyrgyzstan without a visa: up to 30 days in total in every 60-day period. How the days are counted, what about registration, what an overstay can cost and how to stay longer.
+
+Situation: I hold an Australian passport and want to travel to Kyrgyzstan
+Who it is for: Australian citizens travelling to Kyrgyzstan for a holiday, business, to see relatives or for a few weeks.
+
+Short answer:
+- You do not need a visa to enter. The Foreign Ministry e-visa portal shows for an Australian passport: visa-free regime, up to 30 days.
+- The 30 days are counted in total within each 60-day period from entry. Leaving and coming back does not start a fresh 30 days.
+- The sources we opened do not state the registration-free period for Australia. Confirm it with your host or the Digital Development Ministry.
+- After 30 days you must leave or get a visa, a residence permit or another permit. An overstay can cost you visa-free entry next time.
+
+### What the Foreign Ministry portal shows
+
+On the e-visa portal (evisa.e-gov.kg), under "Do I need visa?", we selected Australia. For an ordinary passport the portal shows: visa-free regime, up to 30 days. We looked on 21 December 2026. For comparison, our guide for US, UK and German citizens (https://xpat4.org/kyrgyzstan-visa-for-us-uk-german-citizens-2026) shows the same period.
+
+The regime depends on the passport you used to cross the border. If you hold two citizenships, enter and leave on the same passport.
+
+Note: The advice to use one passport if you hold two citizenships is ours. The official sources we opened state no such requirement, but the system counts your days by the document used at entry.
+
+### How the 30 days are counted
+
+Cabinet resolution No. 855 of 31 December 2025 set that citizens of a number of countries may stay in Kyrgyzstan without a visa for up to 30 calendar days in total within each 60-day period from entry. The summaries we read do not name Australia specifically, so your reference point is the Foreign Ministry portal. We did not open the resolution itself.
+
+A short trip abroad and re-entry do not reset the limit. Days are counted by the Unified External Migration Accounting System. Go by your entry record, not by the date you checked into a hotel.
+
+According to the same Ministry statement, when the period ends you must either leave or get a visa, a residence permit, a temporary stay permit or another permitted document. The visa-free regime does not cover people coming to work or study: those need separate permits.
+
+### Registration
+
+A new registration procedure for foreigners has applied since 23 September 2026 (resolution No. 600 of 4 September 2026). The registration-free period depends on citizenship. We did not find it for Australia in the sources we opened, so we do not give a figure.
+
+If you plan to stay longer, the host registers you: the property owner, an employer, a school or a hotel. This is done through the ereg.e-gov.kg portal or in person. In a hotel, the hotel usually does it. Registration does not extend your permitted stay: after 30 days in a 60-day period you still need a legal ground to remain.
+
+The two periods are easy to mix up. The first is how long you can live without registration. The second is how long you can be in the country at all without a visa. More in our country table (https://xpat4.org/visa-free-and-registration-days-by-country-2026) and in the guide on registration after renting (https://xpat4.org/register-after-renting-bishkek-2026).
+
+Note: We did not open the annex to resolution No. 600 with the periods by country. Before a long trip confirm the period with the Digital Development Ministry or at registration.
+
+### What an overstay can cost
+
+Under resolution No. 602, in force since 18 September 2026, exceeding the permitted stay can lead to a refusal of the next visa-free entry for a period equal to the visa-free period. For you that is 30 days. This is reported by For.kg citing Sputnik.kg. We do not quote fines here: the amount must come from the official text of the law. If your time has already run out, see our overstay guide (https://xpat4.org/overstay-kyrgyzstan-2026).
+
+### How to stay longer than 30 days
+
+Registration and the visa-free regime do not entitle you to a longer stay. You need a document that gives you the ground to remain:
+
+- an e-visa of the right category: how to apply (https://xpat4.org/evisa-kyrgyzstan);
+- a work permit, if you will be working: guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026);
+- a study visa or student registration: guide (https://xpat4.org/study-in-kyrgyzstan-student-visa-registration-2026);
+- a residence permit: guide (https://xpat4.org/residence-permit-kyrgyzstan).
+
+What to do before your 30 days run out is covered in the guide on staying longer than 30 days (https://xpat4.org/stay-longer-than-30-days-kyrgyzstan).
+
+### Before you go
+
+1. Open the e-visa portal and choose your passport country: the rules for different countries changed several times this year.
+2. Write down your entry date and count 30 days ahead. If you plan to leave and come back, count the total within the 60-day window.
+3. If you stay longer, agree on the registration with your host in advance and decide on what ground you will remain after 30 days.
+4. Keep the entry record and the registration slip: they help if there is a dispute about your days.
+
+Note: Items 2 to 4 are our recommendations, not legal requirements.
+
+Sources:
+- Портал электронной визы МИД КР: «Нужна ли мне виза?» (Australia): https://www.evisa.e-gov.kg/get_information.php?lng=en
+- Kaktus.media: изменён порядок безвизового пребывания для граждан 55 стран (31.12.2025): https://kaktus.media/doc/538103_v_kyrgyzstane_izmenen_poriadok_bezvizovogo_prebyvaniia_dlia_grajdan_55_stran.html
+- Economist.kg: в Кыргызстане изменили порядок регистрации иностранных граждан (21.09.2026): https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/
+- For.kg (Sputnik.kg): регистрация иностранных граждан — сроки, документы, штрафы (23.09.2026): https://www.for.kg/news-929892-ru.html
+
+---
+
 ## Your resume as a page people remember
 
 URL: https://xpat4.org/en/resumelink-resume-page-styles  
