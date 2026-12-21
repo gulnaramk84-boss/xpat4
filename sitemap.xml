@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/contact</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/contact"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/contact"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/contact"/>
@@ -174,7 +174,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/en/contact</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/contact"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/contact"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/contact"/>
@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/zh/contact</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/contact"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/contact"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/contact"/>
@@ -1217,6 +1217,20 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/stay-longer-than-30-days-kyrgyzstan"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/stay-longer-than-30-days-kyrgyzstan"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/stay-longer-than-30-days-kyrgyzstan"/>
+  </url>
+  <url>
+    <loc>https://xpat4.org/stay-support</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/stay-support"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/stay-support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/stay-support"/>
+  </url>
+  <url>
+    <loc>https://xpat4.org/en/stay-support</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/stay-support"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/stay-support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/stay-support"/>
   </url>
   <url>
     <loc>https://xpat4.org/study-in-kyrgyzstan-student-visa-registration-2026</loc>
