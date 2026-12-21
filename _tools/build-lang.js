@@ -34,6 +34,7 @@ const TITLES = {
   news: { ru: 'Новости для иностранцев в Кыргызстане: визы, регистрация, работа', en: 'Kyrgyzstan news for foreigners: visas, registration, work' },
   guides: { ru: 'Гайды для иностранцев в Кыргызстане: что делать, если…', en: 'Guides for foreigners in Kyrgyzstan: what to do if…' },
   catalog: { ru: 'Специалисты для иностранцев в Бишкеке', en: 'Specialists for foreigners in Bishkek' },
+  'services': { ru: 'Услуги для иностранцев в Кыргызстане', en: 'Services for foreigners in Kyrgyzstan' },
   'stay-support': { ru: 'Сопровождение пребывания в Кыргызстане: тарифы', en: 'Stay support in Kyrgyzstan: plans and prices' },
   contact: { ru: 'Консультация по переезду в Кыргызстан', en: 'Kyrgyzstan relocation consultation', zh: '吉尔吉斯斯坦移居与签证咨询' },
   calculator: { ru: 'Калькулятор стоимости жизни в Бишкеке', en: 'Bishkek cost of living calculator' },
