@@ -44,6 +44,7 @@ const TITLES = {
   work: { ru: 'Работа и учёба в Кыргызстане для иностранцев', en: 'Working and studying in Kyrgyzstan as a foreigner' },
   living: { ru: 'Жизнь в Кыргызстане: практическая сторона', en: 'Living in Kyrgyzstan: the practical side' },
   calendar: { ru: 'Календарь важных дат для иностранцев в Кыргызстане', en: 'Key dates for foreigners in Kyrgyzstan: calendar', zh: '在吉尔吉斯斯坦的外国人重要日期日历' },
+  'visa-check': { ru: 'Нужна ли виза в Кыргызстан: проверка по гражданству за 1 минуту', en: 'Do you need a visa for Kyrgyzstan? Check by citizenship' },
   'stay-counter': { ru: 'Счётчик дней пребывания в Кыргызстане: виза и регистрация', en: 'Kyrgyzstan stay counter: visa-free days and registration', zh: '吉尔吉斯斯坦停留天数计算器：免签与登记' },
 };
 const CRUMBS = {

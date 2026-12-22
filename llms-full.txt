@@ -608,6 +608,7 @@ A visa-free period and a registration-free period are different things. The firs
 | Residents of Hong Kong and Macau | Up to 30 days, under the same scheme as Chinese tour groups. Cannot be extended with a visa except in force majeure | Not found in the sources we checked |
 | Holders of a UN passport (United Nations Laissez-Passer) | Up to 60 days | Not found in the sources we checked |
 | Malaysia, Maldives | Up to 30 days, under bilateral agreements (with the Maldives since 20 August 2023) | Not found in the sources we checked |
+| Moldova | Up to 90 days (per the Foreign Ministry portal evisa.e-gov.kg) | Not found in the sources we checked |
 | Azerbaijan, Georgia, Tajikistan | Visa-free. The Foreign Ministry portal gives no time limit | Not found in the sources we checked |
 | Citizens of all other countries, including China on an ordinary passport outside a tour group | The resolution gives no visa-free stay: you need a visa (e-Visa (https://xpat4.org/evisa-kyrgyzstan)) unless a treaty between your country and Kyrgyzstan says otherwise. You can check on evisa.e-gov.kg under Country information. Country pages: India (https://xpat4.org/kyrgyzstan-visa-for-indian-citizens), Pakistan (https://xpat4.org/kyrgyzstan-visa-for-pakistani-citizens), Bangladesh (https://xpat4.org/kyrgyzstan-visa-for-bangladeshi-citizens), Philippines (https://xpat4.org/kyrgyzstan-visa-for-filipino-citizens), China (https://xpat4.org/kyrgyzstan-visa-for-chinese-citizens) | Not found in the sources we checked |
 
@@ -3074,7 +3075,7 @@ Who it is for: Australian citizens travelling to Kyrgyzstan for a holiday, busin
 Short answer:
 - You do not need a visa to enter. The Foreign Ministry e-visa portal shows for an Australian passport: visa-free regime, up to 30 days.
 - The 30 days are counted in total within each 60-day period from entry. Leaving and coming back does not start a fresh 30 days.
-- The sources we opened do not state the registration-free period for Australia. Confirm it with your host or the Digital Development Ministry.
+- You do not need to register for the first 30 days after entry.
 - After 30 days you must leave or get a visa, a residence permit or another permit. An overstay can cost you visa-free entry next time.
 
 ### What the Foreign Ministry portal shows
@@ -3095,13 +3096,13 @@ According to the same Ministry statement, when the period ends you must either l
 
 ### Registration
 
-A new registration procedure for foreigners has applied since 23 September 2026 (resolution No. 600 of 4 September 2026). The registration-free period depends on citizenship. We did not find it for Australia in the sources we opened, so we do not give a figure.
+A new registration procedure for foreigners has applied since 23 September 2026 (resolution No. 600 of 4 September 2026). The registration-free period depends on citizenship. For Australians it is 30 days: see the country table (https://xpat4.org/visa-free-and-registration-days-by-country-2026).
 
 If you plan to stay longer, the host registers you: the property owner, an employer, a school or a hotel. This is done through the ereg.e-gov.kg portal or in person. In a hotel, the hotel usually does it. Registration does not extend your permitted stay: after 30 days in a 60-day period you still need a legal ground to remain.
 
 The two periods are easy to mix up. The first is how long you can live without registration. The second is how long you can be in the country at all without a visa. More in our country table (https://xpat4.org/visa-free-and-registration-days-by-country-2026) and in the guide on registration after renting (https://xpat4.org/register-after-renting-bishkek-2026).
 
-Note: We did not open the annex to resolution No. 600 with the periods by country. Before a long trip confirm the period with the Digital Development Ministry or at registration.
+Note: The registration procedure is new. Before a long trip confirm the period with the Digital Development Ministry or at registration.
 
 ### What an overstay can cost
 

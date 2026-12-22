@@ -448,6 +448,19 @@
    ]
   },
   {
+   "id": "md",
+   "free": 90,
+   "win": null,
+   "reg": null,
+   "members": [
+    {
+     "ru": "Молдова",
+     "en": "Moldova",
+     "zh": "摩尔多瓦"
+    }
+   ]
+  },
+  {
    "id": "agr30",
    "free": 30,
    "win": null,
