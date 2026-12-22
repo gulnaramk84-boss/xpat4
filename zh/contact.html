@@ -198,7 +198,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://xpat4.org/og-image.jpg">
-  <link rel="stylesheet" href="/site.css?v=202612011">
+  <link rel="stylesheet" href="/site.css?v=202612221">
 </head>
 <body>
 <a class="skip-link" href="#main" data-ru="Перейти к содержанию" data-en="Skip to content" data-zh="跳到正文">跳到正文</a>
@@ -361,7 +361,7 @@
       <div class="contact-list">
         <div class="contact-item">
           <span class="contact-label" data-ru="Телефон" data-en="Phone" data-zh="电话">电话</span>
-          <a class="contact-value" href="tel:+996559271827">+996 559 271 827</a>
+          <a class="contact-value" href="https://wa.me/996700522667" target="_blank" rel="noopener">WhatsApp</a>
         </div>
         <div class="contact-item">
           <span class="contact-label">Email</span>
@@ -382,7 +382,7 @@
             data-zh="比什凯克，吉尔吉斯斯坦">比什凯克，吉尔吉斯斯坦</span>
         </div>
       </div>
-      <a class="wa-direct" href="https://wa.me/996559271827" target="_blank" rel="noopener">
+      <a class="wa-direct" href="https://wa.me/996700522667" target="_blank" rel="noopener">
         <span data-ru="Написать в WhatsApp" data-en="Message on WhatsApp" data-zh="通过WhatsApp联系">通过WhatsApp联系</span>
       </a>
     </div>
@@ -462,7 +462,7 @@
   <span class="footer-copy">© 2026 xpat4.org</span>
 </footer>
 
-<script src="/xpat4.js?v=202612172"></script>
+<script src="/xpat4.js?v=202612221"></script>
 <script>
   function handleSubmit(e) {
     e.preventDefault();
@@ -573,7 +573,7 @@ ${data.get('message')}`;
     var ok = state.sit && state.urg;
     var cit = document.getElementById('bf-cit').value.trim(), more = document.getElementById('bf-more').value.trim();
     var msg = t.head + '\n' + t.sit + ': ' + (state.sitLabel || '—') + '\n' + t.cit + ': ' + (cit || '—') + '\n' + t.urg + ': ' + (state.urgLabel || '—') + (more ? '\n' + t.more + ': ' + more : '');
-    send.href = ok ? 'https://wa.me/996559271827?text=' + encodeURIComponent(msg) : '#';
+    send.href = ok ? 'https://wa.me/996700522667?text=' + encodeURIComponent(msg) : '#';
     send.classList.toggle('is-disabled', !ok);
     send.setAttribute('aria-disabled', ok ? 'false' : 'true');
     hint.textContent = ok ? t.ready : t.need;

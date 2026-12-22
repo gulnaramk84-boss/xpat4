@@ -102,3 +102,12 @@ label .opt,
 /* language switch: real links to /, /en/, /zh/ */
 a.lang-btn { text-decoration: none; display: inline-block; line-height: 1.4; }
 a.lang-btn:focus-visible { outline: 2px solid #2d5a3d; outline-offset: 2px; }
+
+/* wa-hours: note under every WhatsApp button */
+a[href*="wa.me/996700522667"]{flex-wrap:wrap}
+a[href*="wa.me/996700522667"]::after{content:"Отвечаем только в рабочие дни и часы";display:block;flex-basis:100%;width:100%;margin-top:3px;font-size:11px;font-weight:400;line-height:1.35;letter-spacing:0;text-transform:none;opacity:.75;text-align:center}
+:lang(en) a[href*="wa.me/996700522667"]::after{content:"Replies on working days, during working hours only"}
+:lang(zh) a[href*="wa.me/996700522667"]::after{content:"仅在工作日的工作时间回复"}
+p a[href*="wa.me/996700522667"]::after,.s-contacts a[href*="wa.me/996700522667"]::after{content:" (отвечаем только в рабочие дни и часы)";display:inline;width:auto}
+:lang(en) p a[href*="wa.me/996700522667"]::after,:lang(en) .s-contacts a[href*="wa.me/996700522667"]::after{content:" (replies on working days and hours only)"}
+:lang(zh) p a[href*="wa.me/996700522667"]::after,:lang(zh) .s-contacts a[href*="wa.me/996700522667"]::after{content:"（仅在工作日的工作时间回复）"}
