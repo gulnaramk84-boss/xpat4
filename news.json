@@ -1,5 +1,46 @@
 [
   {
+    "id": 57,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-23",
+    "category": "life",
+    "title_ru": "Морозы до −38 °C и лавины 23–25 декабря: отложите поездки в горы",
+    "title_en": "Frost down to −38°C and avalanche risk on 23–25 December: put off mountain trips",
+    "body_ru": "МЧС предупреждает о сильных морозах 23–25 декабря. В Чуйской области ожидают до −23 °C, в Нарынской до −26, в горах до −33, в Суусамырской долине до −38. В горах возможны лавины, в частности на перевале Чон-Ашуу на дороге Каракол — Энильчек, на дорогах гололёд. Ведомство советует по возможности отказаться от дальних поездок и сообщает о запрете на горные походы и на посещение горнолыжных площадок и опасных участков.",
+    "body_en": "The Ministry of Emergency Situations warns of severe frost on 23–25 December. It expects down to −23°C in Chui region, −26°C in Naryn, −33°C in the mountains and −38°C in the Suusamyr valley. Avalanches are possible in the mountains, including at the Chon-Ashuu pass on the Karakol–Enilchek road, and roads will be icy. The ministry advises against long trips where possible and says mountain hikes and visits to ski areas and dangerous spots are banned for this period.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/article/v-kyrgyzstane-23-25-dekabrya-ozhidayutsya-morozy-do-38-gradusov"
+  },
+  {
+    "id": 56,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-23",
+    "category": "life",
+    "status": "in_force",
+    "title_ru": "Переводы без комиссии: запрет Нацбанка продлён до конца 2027 года",
+    "title_en": "Fee-free transfers: the central bank's ban is extended to the end of 2027",
+    "body_ru": "Нацбанк 16 декабря продлил до 31 декабря 2027 года ограничение на комиссии за некоторые переводы. Банки и платёжные компании не могут брать с физлиц комиссию за переводы в сомах внутри страны через мобильное приложение или интернет-банк. Нельзя брать комиссию и с получателя международного перевода без открытия счёта. Раньше ограничение действовало только до конца 2026 года. Если с вас удержали такую комиссию, спросите банк, на каком основании.",
+    "body_en": "On 16 December the National Bank extended its limit on fees for some transfers to 31 December 2027. Banks and payment companies may not charge individuals for transfers in soms inside the country made through a mobile app or internet banking. They also may not charge the person receiving an international transfer without opening an account. The limit was previously due to end with 2026. If you are charged such a fee, ask the bank what it is based on.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/article/zapret-na-vzimanie-komissij-za-denezhnye-perevody-prodlil-nacbank-kyrgyzstana"
+  },
+  {
+    "id": 55,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-23",
+    "category": "life",
+    "status": "soon",
+    "title_ru": "8 января 2027 года стал выходным: бюджетные учреждения могут отдыхать до 10 января",
+    "title_en": "8 January 2027 is now a day off: state bodies may stay closed until 10 January",
+    "body_ru": "Кабмин постановлением № 845 от 21 декабря объявил 8 января 2027 года дополнительным выходным для государственных и муниципальных органов, учреждений и предприятий на бюджете (по данным Economist.kg). При пятидневной неделе они отдыхают с 1 по 10 января и выходят 11 января. При шестидневной отдыхают с 1 по 8 января и выходят 9 января. Если вам нужно что-то получить или подать в госучреждении, например продлить документы, успейте до конца декабря и заранее узнайте, когда именно там принимают. На частные компании это постановление, судя по публикации, не распространяется.",
+    "body_en": "By resolution No. 845 of 21 December the government made 8 January 2027 an extra day off for state and municipal bodies and for institutions and enterprises funded from the budget (Economist.kg reports). Those on a five-day week are off from 1 to 10 January and return on 11 January. Those on a six-day week are off from 1 to 8 January and return on 9 January. If you need to file or collect something at a state office, such as a document extension, do it before the end of December and check its opening days in advance. Judging by the report, the resolution does not cover private companies.",
+    "source_name": "Economist.kg",
+    "source_url": "https://economist.kg/society/2026/12/21/novogodnie-kanikuly-prodlili-kto-v-kyrgyzstane-budet-otdykhat-do-10-ianvaria/"
+  },
+  {
     "id": 54,
     "title_zh": "",
     "body_zh": "",

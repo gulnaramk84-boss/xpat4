@@ -171,6 +171,27 @@
       }
     },
     {
+      "date": "2027-01-08",
+      "kind": "on",
+      "status": "soon",
+      "cat": "life",
+      "title": {
+        "ru": "Дополнительный выходной в госучреждениях",
+        "en": "Extra day off at state bodies",
+        "zh": "国家机关增加一个休息日"
+      },
+      "body": {
+        "ru": "Постановление № 845: при пятидневной неделе госучреждения отдыхают с 1 по 10 января, первый рабочий день 11 января.",
+        "en": "Resolution No. 845: state bodies on a five-day week are off 1–10 January and return on 11 January.",
+        "zh": "第845号决议：实行五天工作制的国家机关1月1日至10日休息，1月11日上班。"
+      },
+      "link": "/news",
+      "source": {
+        "name": "Economist.kg",
+        "url": "https://economist.kg/society/2026/12/21/novogodnie-kanikuly-prodlili-kto-v-kyrgyzstane-budet-otdykhat-do-10-ianvaria/"
+      }
+    },
+    {
       "date": "2027-01-20",
       "kind": "deadline",
       "status": "in_force",
