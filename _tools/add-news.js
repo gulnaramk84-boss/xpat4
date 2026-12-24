@@ -21,6 +21,7 @@ for (const it of items) {
     if (!it[k]) throw new Error(`Missing "${k}" in item: ${it.title_ru || JSON.stringify(it)}`);
   }
   if (it.status && !['in_force', 'soon', 'draft'].includes(it.status)) throw new Error('status must be in_force, soon or draft: ' + it.title_ru);
+  if (it.until && !/^\d{4}-\d{2}-\d{2}$/.test(it.until)) throw new Error('until must be YYYY-MM-DD: ' + it.title_ru);
   const dup = news.some((n) => n.source_url === it.source_url || n.title_ru === it.title_ru);
   if (dup) { console.log('skip (already there): ' + it.title_ru); continue; }
   news.push({ id: nextId++, title_zh: '', body_zh: '', ...it });
