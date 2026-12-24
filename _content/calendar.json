@@ -297,6 +297,27 @@
       }
     },
     {
+      "date": "2027-07-01",
+      "kind": "on",
+      "status": "soon",
+      "cat": "tax",
+      "title": {
+        "ru": "Налог с продажи жилья, которым владели меньше года, снижается до 5%",
+        "en": "Tax on selling property held under a year drops to 5%",
+        "zh": "持有不满一年房产的出售所得税降至5%"
+      },
+      "body": {
+        "ru": "Вместо 10%. Налог будет взимать «Кадастр» до регистрации перехода права.",
+        "en": "Down from 10%. The cadastre agency will collect it before the transfer is registered.",
+        "zh": "原税率为10%。由地籍部门在产权过户登记前征收。"
+      },
+      "link": "/news",
+      "source": {
+        "name": "Economist.kg",
+        "url": "https://economist.kg/niedvizhimost/2026/12/22/v-kyrgyzstane-vdvoe-sniziat-nalog-na-prodazhu-nedvizhimosti-kotoroi-vladeli-menshe-goda/"
+      }
+    },
+    {
       "date": "2027-07-20",
       "kind": "deadline",
       "status": "in_force",

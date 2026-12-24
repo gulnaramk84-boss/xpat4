@@ -1,5 +1,33 @@
 [
   {
+    "id": 59,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-24",
+    "category": "tax",
+    "status": "soon",
+    "title_ru": "Налог с продажи жилья, которым владели меньше года: с июля 2027 года 5% вместо 10%",
+    "title_en": "Tax on selling property held under a year drops from 10% to 5% from July 2027",
+    "body_ru": "Президент 15 декабря подписал поправки в налоговое законодательство. С 1 июля 2027 года подоходный налог при продаже жилой или нежилой недвижимости, которой владели меньше года, составит 5% вместо 10%. По данным Economist.kg, налог берут с разницы между ценой продажи и ценой покупки за вычетом разрешённых расходов, а объекты отдыха и коттеджи под льготу не попадают. Взимать его будет «Кадастр» до регистрации перехода права. Об особенностях для иностранцев и нерезидентов в публикациях не сказано, поэтому перед сделкой уточните это в Налоговой службе.",
+    "body_en": "On 15 December the president signed amendments to the tax law. From 1 July 2027 income tax on the sale of residential or non-residential property owned for less than a year will be 5% instead of 10%. According to Economist.kg, it is charged on the difference between the sale and purchase price, less allowed expenses, and recreational facilities and cottages are excluded. The cadastre agency will collect it before the change of ownership is registered. The reports say nothing about foreigners or non-residents, so check this with the Tax Service before you sell.",
+    "source_name": "Economist.kg",
+    "source_url": "https://economist.kg/niedvizhimost/2026/12/22/v-kyrgyzstane-vdvoe-sniziat-nalog-na-prodazhu-nedvizhimosti-kotoroi-vladeli-menshe-goda/"
+  },
+  {
+    "id": 58,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-24",
+    "category": "life",
+    "status": "in_force",
+    "title_ru": "До 31 декабря госорганы работают с 10:00 до 15:00, школы и вузы на карантине",
+    "title_en": "State offices work 10:00 to 15:00 until 31 December, schools and universities are closed",
+    "body_ru": "Из-за роста ОРВИ кабмин с 22 по 31 декабря ввёл для госорганов и организаций временный рабочий день с 10:00 до 15:00 (по сообщениям Knews и Kaktus.media). Частным организациям советуют перейти на такие же часы или на удалённую работу. Школы и вузы с 22 декабря отправлены на каникулы. Отдельно о центрах обслуживания населения, паспортных столах, налоговой и банках в этих публикациях не сказано. Если вам нужно подать или получить документ до конца года, позвоните туда заранее и приезжайте в эти часы. Помните, что сроки регистрации и пребывания из-за короткого дня сами не продлеваются, о таком в публикациях не говорится.",
+    "body_en": "Because of a rise in respiratory infections, the government has set a temporary 10:00 to 15:00 working day for state bodies and organisations from 22 to 31 December (Knews and Kaktus.media report). Private organisations are advised to use the same hours or work remotely. Schools and universities were sent on holiday from 22 December. The reports do not say anything specific about public service centres, passport desks, the tax service or banks. If you need to file or collect a document before the end of the year, call first and go within these hours. The reports say nothing about extending registration or stay deadlines because of the shorter day, so do not count on it.",
+    "source_name": "Knews.kg",
+    "source_url": "https://knews.kg/2026/12/21/v-kyrgyzstane-s-22-po-31-dekabrya-vklyuchitelno-dlya-gosorganov-i-organizatsij-ustanavlivaetsya-vremennyj-rezhim-rabochego-vremeni-s-10-00-do-15-00"
+  },
+  {
     "id": 57,
     "title_zh": "",
     "body_zh": "",
