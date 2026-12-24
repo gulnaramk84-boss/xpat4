@@ -118,18 +118,18 @@
 }</script>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap"></noscript>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --sand: #f5f0e8; --warm-white: #faf8f4; --ink: #1a1814;
-      --ink-60: rgba(26,24,20,0.6); --ink-30: rgba(26,24,20,0.3);
-      --ink-10: rgba(26,24,20,0.08); --accent: #2d5a3d;
-      --accent-light: #e8f0ea; --line: rgba(26,24,20,0.12);
+      --sand: #eaf4fb; --warm-white: #ffffff; --ink: #10273d;
+      --ink-60: rgba(16,39,61,0.6); --ink-30: rgba(16,39,61,0.3);
+      --ink-10: rgba(16,39,61,0.08); --accent: #14679c;
+      --accent-light: #e3f1fa; --line: rgba(16,39,61,0.12);
     }
     html { scroll-behavior: smooth; }
-    body { font-family: 'DM Sans', sans-serif; background: var(--warm-white); color: var(--ink); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    body { font-family: 'Onest',system-ui,sans-serif; background: var(--warm-white); color: var(--ink); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
 
 
 
@@ -172,8 +172,8 @@
       margin-bottom: 28px; display: flex; align-items: center; gap: 10px;
     }
     .hero-eyebrow::before { content: ''; display: block; width: 28px; height: 1px; background: rgba(255,255,255,0.5); }
-    h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(48px, 7vw, 86px); font-weight: 300; line-height: 1.08; letter-spacing: -0.01em; color: #fff; margin-bottom: 28px; text-shadow: 0 2px 20px rgba(0,0,0,0.3); }
-    h1 em { font-style: italic; font-weight: 300; color: rgba(180,220,185,1); }
+    h1 { font-family: 'Onest',system-ui,sans-serif; font-size: clamp(48px, 7vw, 86px); font-weight: 300; line-height: 1.08; letter-spacing: -0.01em; color: #fff; margin-bottom: 28px; text-shadow: 0 2px 20px rgba(0,0,0,0.3); }
+    h1 em { font-style: italic; font-weight: 300; color: rgba(170,215,245,1); }
     .hero-sub { font-size: 17px; font-weight: 300; color: rgba(255,255,255,0.85); max-width: 520px; line-height: 1.7; margin-bottom: 36px; text-shadow: 0 1px 8px rgba(0,0,0,0.25); }
         .trust-strip { border-bottom: 1px solid var(--line); background: var(--warm-white); }
     .ts-in { max-width: 1100px; margin: 0 auto; padding: 16px 48px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; color: var(--ink-60); }
@@ -185,12 +185,12 @@
     .hero-pick-label { font-size: 12px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,0.8); margin-bottom: 14px; }
     .hero-chips { display: flex; flex-wrap: wrap; gap: 10px; }
     .hero-chip { padding: 12px 20px; border: 1px solid rgba(255,255,255,0.38); background: rgba(18,17,14,0.38); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #fff; border-radius: 100px; font-size: 15px; line-height: 1.2; text-decoration: none; transition: background .2s, color .2s, border-color .2s, transform .15s; }
-    .hero-chip:hover { background: rgba(250,248,244,0.96); color: var(--ink); border-color: transparent; }
+    .hero-chip:hover { background: rgba(255,255,255,0.96); color: var(--ink); border-color: transparent; }
     .hero-chip:active { transform: translateY(1px); }
     .hero-more { display: inline-block; margin-top: 18px; font-size: 14px; color: rgba(255,255,255,0.85); text-decoration: none; }
     .hero-more:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
     .hero-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-    .btn-primary { background: var(--accent); color: #fff; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; padding: 14px 34px; border-radius: 2px; text-decoration: none; letter-spacing: 0.03em; transition: opacity 0.2s; }
+    .btn-primary { background: var(--accent); color: #fff; font-family: 'Onest',system-ui,sans-serif; font-size: 14px; font-weight: 500; padding: 14px 34px; border-radius: 2px; text-decoration: none; letter-spacing: 0.03em; transition: opacity 0.2s; }
     .btn-primary:hover { opacity: 0.85; }
     .btn-ghost { font-size: 14px; font-weight: 400; color: rgba(255,255,255,0.7); text-decoration: none; letter-spacing: 0.02em; display: flex; align-items: center; gap: 6px; transition: color 0.2s; }
     .btn-ghost:hover { color: #fff; }
@@ -206,7 +206,7 @@
     .card-icon { line-height: 1; margin-bottom: 4px; color: var(--accent); }
     .card-icon svg, .nomad-icon svg, .quick-card-icon svg { display: block; }
     .nomad-icon, .quick-card-icon { color: var(--accent); }
-    .card-title { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; line-height: 1.2; }
+    .card-title { font-family: 'Onest',system-ui,sans-serif; font-size: 22px; font-weight: 400; line-height: 1.2; }
     .card-desc { font-size: 13px; color: var(--ink-60); line-height: 1.55; font-weight: 300; }
     .card-link { margin-top: auto; font-size: 12px; font-weight: 500; color: var(--accent); letter-spacing: 0.04em; display: flex; align-items: center; gap: 5px; }
     .card-link::after { content: '→'; }
@@ -214,7 +214,7 @@
     /* CATALOG */
     .section { padding: 100px 48px; max-width: 1100px; margin: 0 auto; }
     .catalog-intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; padding-bottom: 60px; border-bottom: 1px solid var(--line); margin-bottom: 60px; }
-    .catalog-intro-text h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(32px, 4vw, 48px); font-weight: 300; line-height: 1.15; margin-bottom: 14px; }
+    .catalog-intro-text h2 { font-family: 'Onest',system-ui,sans-serif; font-size: clamp(32px, 4vw, 48px); font-weight: 300; line-height: 1.15; margin-bottom: 14px; }
     .catalog-intro-text p { font-size: 15px; color: var(--ink-60); font-weight: 300; max-width: 420px; line-height: 1.65; }
     .btn-outline { font-size: 13px; font-weight: 500; color: var(--ink); text-decoration: none; border: 1px solid var(--line); padding: 12px 28px; border-radius: 2px; letter-spacing: 0.02em; transition: border-color 0.2s; white-space: nowrap; display: inline-block; }
     .btn-outline:hover { border-color: var(--ink); }
@@ -222,10 +222,10 @@
     /* CONSULTANT CARDS */
     .consultants-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
     .consultant-card { border: 1px solid var(--line); padding: 32px 28px; background: var(--warm-white); display: flex; flex-direction: column; gap: 10px; transition: border-color 0.2s; text-decoration: none; color: var(--ink); cursor: pointer; }
-    .consultant-card:hover { border-color: rgba(26,24,20,0.35); }
-    .consultant-avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--accent); font-weight: 500; margin-bottom: 6px; flex-shrink: 0; }
+    .consultant-card:hover { border-color: rgba(16,39,61,0.35); }
+    .consultant-avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; font-family: 'Onest',system-ui,sans-serif; font-size: 18px; color: var(--accent); font-weight: 500; margin-bottom: 6px; flex-shrink: 0; }
     .consultant-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
-    .consultant-name { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 400; }
+    .consultant-name { font-family: 'Onest',system-ui,sans-serif; font-size: 20px; font-weight: 400; }
     .consultant-role { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
     .consultant-desc { font-size: 13px; color: var(--ink-60); font-weight: 300; line-height: 1.55; margin-top: 4px; flex: 1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .consultant-footer { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); }
@@ -240,15 +240,15 @@
     /* FINAL CTA */
     .final-cta { padding: 100px 48px; background: var(--ink); text-align: center; }
     .final-cta-inner { max-width: 560px; margin: 0 auto; }
-    .final-cta h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 5vw, 56px); font-weight: 300; color: var(--sand); line-height: 1.12; margin-bottom: 18px; }
-    .final-cta h2 em { font-style: italic; color: rgba(245,240,232,0.6); }
-    .final-cta p { font-size: 15px; color: rgba(245,240,232,0.55); font-weight: 300; margin-bottom: 40px; line-height: 1.65; }
-    .btn-light { background: var(--sand); color: var(--ink); font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; padding: 14px 36px; border-radius: 2px; text-decoration: none; display: inline-block; transition: opacity 0.2s; }
+    .final-cta h2 { font-family: 'Onest',system-ui,sans-serif; font-size: clamp(36px, 5vw, 56px); font-weight: 300; color: var(--sand); line-height: 1.12; margin-bottom: 18px; }
+    .final-cta h2 em { font-style: italic; color: rgba(234,244,251,0.6); }
+    .final-cta p { font-size: 15px; color: rgba(234,244,251,0.55); font-weight: 300; margin-bottom: 40px; line-height: 1.65; }
+    .btn-light { background: var(--sand); color: var(--ink); font-family: 'Onest',system-ui,sans-serif; font-size: 14px; font-weight: 500; padding: 14px 36px; border-radius: 2px; text-decoration: none; display: inline-block; transition: opacity 0.2s; }
     .btn-light:hover { opacity: 0.85; }
 
     /* FOOTER */
     footer { padding: 40px 48px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 400; color: var(--ink-60); text-decoration: none; }
+    .footer-logo { font-family: 'Onest',system-ui,sans-serif; font-size: 18px; font-weight: 400; color: var(--ink-60); text-decoration: none; }
     .footer-logo span { color: var(--accent); }
     .footer-links { display: flex; gap: 28px; list-style: none; }
     .footer-links a { font-size: 12px; color: var(--ink-30); text-decoration: none; letter-spacing: 0.03em; transition: color 0.2s; }
@@ -259,20 +259,20 @@
     .stats-strip { padding: 0 48px 80px; max-width: 1100px; margin: 0 auto; }
     .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
     .stat-cell { background: var(--sand); padding: 32px 28px; }
-    .stat-num { font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 300; color: var(--accent); line-height: 1; margin-bottom: 8px; }
+    .stat-num { font-family: 'Onest',system-ui,sans-serif; font-size: 48px; font-weight: 300; color: var(--accent); line-height: 1; margin-bottom: 8px; }
     .stat-label { font-size: 12px; font-weight: 400; color: var(--ink-60); line-height: 1.5; }
 
     /* DIGITAL NOMAD BLOCK */
     .nomad-section { margin: 0 48px 100px; max-width: calc(1100px - 96px); margin-left: auto; margin-right: auto; background: var(--ink); padding: 64px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
-    .nomad-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(245,240,232,0.5); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
-    .nomad-tag::before { content:''; display:block; width:20px; height:1px; background:rgba(245,240,232,0.4); }
-    .nomad-section h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(30px,4vw,44px); font-weight: 300; color: var(--sand); line-height: 1.15; margin-bottom: 20px; }
-    .nomad-section h2 em { font-style: italic; color: rgba(245,240,232,0.55); }
-    .nomad-section p { font-size: 15px; color: rgba(245,240,232,0.55); font-weight: 300; line-height: 1.7; margin-bottom: 32px; }
+    .nomad-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(234,244,251,0.5); margin-bottom: 20px; display: flex; align-items: center; gap: 10px; }
+    .nomad-tag::before { content:''; display:block; width:20px; height:1px; background:rgba(234,244,251,0.4); }
+    .nomad-section h2 { font-family: 'Onest',system-ui,sans-serif; font-size: clamp(30px,4vw,44px); font-weight: 300; color: var(--sand); line-height: 1.15; margin-bottom: 20px; }
+    .nomad-section h2 em { font-style: italic; color: rgba(234,244,251,0.55); }
+    .nomad-section p { font-size: 15px; color: rgba(234,244,251,0.55); font-weight: 300; line-height: 1.7; margin-bottom: 32px; }
     .nomad-benefits { display: flex; flex-direction: column; gap: 16px; }
     .nomad-benefit { display: flex; align-items: flex-start; gap: 14px; }
     .nomad-icon { font-size: 20px; flex-shrink: 0; margin-top: 2px; }
-    .nomad-text { font-size: 14px; color: rgba(245,240,232,0.7); line-height: 1.55; font-weight: 300; }
+    .nomad-text { font-size: 14px; color: rgba(234,244,251,0.7); line-height: 1.55; font-weight: 300; }
     .nomad-text strong { color: var(--sand); font-weight: 500; }
     .btn-sand { background: var(--sand); color: var(--ink); font-size: 14px; font-weight: 500; padding: 13px 30px; border-radius: 2px; text-decoration: none; display: inline-block; transition: opacity 0.2s; margin-top: 28px; }
     .btn-sand:hover { opacity: 0.85; }
@@ -281,7 +281,7 @@
     .home-news { padding: 0 48px 80px; max-width: 1100px; margin: 0 auto; }
     .home-news-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 28px; flex-wrap: wrap; }
     .home-news-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
-    .home-news-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 3.4vw, 38px); font-weight: 300; line-height: 1.15; }
+    .home-news-title { font-family: 'Onest',system-ui,sans-serif; font-size: clamp(28px, 3.4vw, 38px); font-weight: 300; line-height: 1.15; }
     .home-news-all { font-size: 13px; font-weight: 500; color: var(--accent); text-decoration: none; }
     .home-news-all::after { content: ' →'; }
     .home-news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
@@ -292,36 +292,36 @@
     .hn-badge { font-size: 10px; font-weight: 500; padding: 2px 8px; border-radius: 100px; background: var(--ink-10); color: var(--ink-60); }
     .hn-badge.in_force { background: var(--accent-light); color: var(--accent); }
     .hn-badge.soon { background: #fdf1dc; color: #8a5a12; }
-    .hn-title { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 400; line-height: 1.3; }
+    .hn-title { font-family: 'Onest',system-ui,sans-serif; font-size: 21px; font-weight: 400; line-height: 1.3; }
     @media (max-width: 900px) { .home-news { padding: 0 20px 56px; } .home-news-grid { grid-template-columns: 1fr; } }
     .home-guides { padding: 0 48px 80px; max-width: 1100px; margin: 0 auto; }
     .hg-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
     .hg-item { background: var(--sand); padding: 26px 24px 28px; display: flex; flex-direction: column; gap: 14px; text-decoration: none; color: inherit; transition: background .2s; }
-    .hg-item:hover { background: #efe9dc; }
-    .hg-n { font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 300; line-height: 1; color: var(--accent); }
-    .hg-t { font-family: 'Cormorant Garamond', serif; font-size: 21px; line-height: 1.28; }
+    .hg-item:hover { background: #dceefa; }
+    .hg-n { font-family: 'Onest',system-ui,sans-serif; font-size: 34px; font-weight: 300; line-height: 1; color: var(--accent); }
+    .hg-t { font-family: 'Onest',system-ui,sans-serif; font-size: 21px; line-height: 1.28; }
     @media (max-width: 900px) { .home-guides { padding: 0 20px 56px; } .hg-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 560px) { .hg-grid { grid-template-columns: 1fr; } }    .testimonials-section { padding: 0 48px 100px; max-width: 1100px; margin: 0 auto; }
     .section-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin-bottom: 48px; display: flex; align-items: center; gap: 10px; }
     .section-eyebrow::before { content:''; display:block; width:24px; height:1px; background:var(--accent); }
     .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
     .testimonial-card { border: 1px solid var(--line); padding: 36px 32px; background: var(--warm-white); display: flex; flex-direction: column; gap: 16px; transition: border-color 0.2s; }
-    .testimonial-card:hover { border-color: rgba(26,24,20,0.3); }
-    .testimonial-quote { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 300; line-height: 1.5; color: var(--ink); font-style: italic; }
+    .testimonial-card:hover { border-color: rgba(16,39,61,0.3); }
+    .testimonial-quote { font-family: 'Onest',system-ui,sans-serif; font-size: 20px; font-weight: 300; line-height: 1.5; color: var(--ink); font-style: italic; }
     .testimonial-quote::before { content: '"'; color: var(--accent); }
     .testimonial-quote::after { content: '"'; color: var(--accent); }
     .testimonial-author { display: flex; align-items: center; gap: 12px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); }
-    .author-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 500; color: var(--accent); font-family: 'Cormorant Garamond', serif; flex-shrink: 0; }
+    .author-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--accent-light); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 500; color: var(--accent); font-family: 'Onest',system-ui,sans-serif; flex-shrink: 0; }
     .author-name { font-size: 13px; font-weight: 500; color: var(--ink); }
     .author-meta { font-size: 11px; color: var(--ink-30); margin-top: 2px; letter-spacing: 0.03em; }
 
     /* HOME: key dates, FAQ, Telegram */
-    .hd-date { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 400; line-height: 1.1; color: var(--accent); }
+    .hd-date { font-family: 'Onest',system-ui,sans-serif; font-size: 26px; font-weight: 400; line-height: 1.1; color: var(--accent); }
     .hd-kind { font-size: 11px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-60); }
     .home-faq { padding: 0 48px 80px; max-width: 1100px; margin: 0 auto; }
     .home-faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
     .hf-item { background: var(--warm-white); padding: 28px; }
-    .hf-item .qa-q { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; line-height: 1.25; margin-bottom: 10px; }
+    .hf-item .qa-q { font-family: 'Onest',system-ui,sans-serif; font-size: 22px; font-weight: 400; line-height: 1.25; margin-bottom: 10px; }
     .hf-item .qa-a { font-size: 14px; line-height: 1.65; color: var(--ink-60); font-weight: 300; }
     .hf-item .qa-a a { color: var(--accent); }
     .final-cta .tg-line { margin-top: 26px; font-size: 13px; color: var(--sand); opacity: .85; }
@@ -334,7 +334,7 @@
     .quick-card:hover { background: var(--sand); border-color: transparent; }
     .quick-card-icon { font-size: 32px; flex-shrink: 0; }
     .quick-card-text {}
-    .quick-card-title { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; margin-bottom: 6px; }
+    .quick-card-title { font-family: 'Onest',system-ui,sans-serif; font-size: 22px; font-weight: 400; margin-bottom: 6px; }
     .quick-card-desc { font-size: 13px; color: var(--ink-60); font-weight: 300; line-height: 1.55; }
     .quick-card-arrow { margin-top: 14px; font-size: 12px; font-weight: 500; color: var(--accent); display: flex; align-items: center; gap: 5px; }
     .quick-card-arrow::after { content: '→'; }
@@ -439,9 +439,9 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://xpat4.org/og-image.jpg">
-  <link rel="stylesheet" href="/site.css?v=202612221">
+  <link rel="stylesheet" href="/site.css?v=202612241">
 </head>
-<body>
+<body class="kg">
 <a class="skip-link" href="#main" data-ru="Перейти к содержанию" data-en="Skip to content" data-zh="跳到正文">Skip to content</a>
 
   <nav>
@@ -503,37 +503,31 @@
   </div>
 <main id="main">
 
-<div class="hero-bg" id="hero-bg">
-<section class="hero">
-  <div class="hero-eyebrow"
-    data-ru="Кыргызстан · Для экспатов"
-    data-en="Kyrgyzstan · For Expats"
-    data-zh="吉尔吉斯斯坦 · 为外籍人士">Kyrgyzstan · For Expats</div>
-  <h1
-    data-ru="Виза, регистрация<br/>и <em>жизнь</em> в Кыргызстане"
-    data-en="Visa, registration<br/>and <em>life</em> in Kyrgyzstan"
-    data-zh="签证、注册<br/>和<em>生活</em>在吉尔吉斯斯坦">Visa, registration<br/>and <em>life</em> in Kyrgyzstan</h1>
-  <p class="hero-sub"
-    data-ru="Всё, что нужно иностранцу — от въезда до вида на жительство. Простые ответы на сложные вопросы, проверенные специалисты рядом."
-    data-en="Everything a foreigner needs — from entry to residence permit. Clear answers to complex questions, trusted specialists nearby."
-    data-zh="外籍人士所需的一切——从入境到居留许可。复杂问题的简单答案，可信赖的专家就在身边。">Everything a foreigner needs — from entry to residence permit. Clear answers to complex questions, trusted specialists nearby.</p>
-  <div class="hero-pick">
-    <div class="hero-pick-label" data-ru="Выберите вашу ситуацию" data-en="Choose your situation" data-zh="选择您的情况">Choose your situation</div>
-    <div class="hero-chips">
-      <a class="hero-chip" href="/en/stay-longer-than-30-days-kyrgyzstan" data-ru="Приехал по безвизу и хочу остаться" data-en="I came visa-free and want to stay" data-zh="我免签入境，想继续停留">I came visa-free and want to stay</a>
-      <a class="hero-chip" href="/en/register-after-renting-bishkek-2026" data-ru="Снял квартиру" data-en="I rented a flat" data-zh="我租了房子">I rented a flat</a>
-      <a class="hero-chip" href="/en/overstay-kyrgyzstan-2026" data-ru="Просрочил срок или боюсь просрочить" data-en="I overstayed, or fear I will" data-zh="我超期了，或担心超期">I overstayed, or fear I will</a>
-      <a class="hero-chip" href="/en/work-permit-foreigners-kyrgyzstan-2026" data-ru="Хочу работать" data-en="I want to work" data-zh="我想工作">I want to work</a>
-      <a class="hero-chip" href="/en/digital-nomad-status-kyrgyzstan-2026" data-ru="Работаю удалённо" data-en="I work remotely" data-zh="我远程工作">I work remotely</a>
-      <a class="hero-chip" href="/en/open-osoo-foreigner-kyrgyzstan-2026" data-ru="Открываю компанию" data-en="I am opening a company" data-zh="我要开公司">I am opening a company</a>
+<section class="kg-hero">
+  <div class="kg-hero-in">
+    <div class="kg-kicker" data-ru="Визы, регистрация и жизнь в Кыргызстане" data-en="Visas, registration and life in Kyrgyzstan" data-zh="吉尔吉斯斯坦签证、登记与生活">Visas, registration and life in Kyrgyzstan</div>
+    <h1  data-ru="Нужна ли вам виза в Кыргызстан?" data-en="Do you need a visa for Kyrgyzstan?" data-zh="您去吉尔吉斯斯坦需要签证吗？">Do you need a visa for Kyrgyzstan?</h1>
+    <div class="kg-box">
+      <label for="vc-country" data-ru="Гражданство" data-en="Citizenship" data-zh="国籍">Citizenship</label>
+      <select id="vc-country"><option value="" data-ru="Выберите страну" data-en="Choose a country" data-zh="选择国家">Choose a country</option></select>
+      <label for="vc-purpose" data-ru="Цель поездки" data-en="Purpose of the trip" data-zh="出行目的">Purpose of the trip</label>
+      <select id="vc-purpose"><option value="tour" data-ru="Туризм, в гости" data-en="Tourism or visiting" data-zh="旅游探亲">Tourism or visiting</option><option value="biz" data-ru="Деловая поездка" data-en="Business trip" data-zh="商务">Business trip</option><option value="work" data-ru="Работа" data-en="Work" data-zh="工作">Work</option><option value="study" data-ru="Учёба" data-en="Study" data-zh="学习">Study</option><option value="transit" data-ru="Транзит" data-en="Transit" data-zh="过境">Transit</option></select>
+      <div class="kg-res" id="vc-result" aria-live="polite"></div>
+      <a class="kg-btn" id="kg-wa" href="https://wa.me/996700522667" target="_blank" rel="noopener" data-ru="Помочь с визой" data-en="Help me with the visa" data-zh="帮我办签证">Help me with the visa</a>
+      <a class="kg-btn2" id="kg-remind" href="/en/stay-support" hidden data-ru="Напомнить о сроке визы" data-en="Remind me before my stay ends" data-zh="到期前提醒我">Remind me before my stay ends</a>
+      <a class="kg-more" id="kg-more" href="/en/visa-check" data-ru="Все шаги и цены →" data-en="All steps and prices →" data-zh="全部步骤和费用 →">All steps and prices →</a>
     </div>
-    <a class="hero-more" href="/en/catalog" data-ru="или найти специалиста →" data-en="or find a specialist →" data-zh="或寻找专家 →">or find a specialist →</a>
   </div>
-  <div class="hero-trust"
-    data-ru="Независимый ресурс · Без рекламы · Каждый факт со ссылкой на источник и датой проверки"
-    data-en="Independent · Ad-free · Every fact links to its source and check date"
-    data-zh="独立资源 · 无广告 · 每条事实均附来源和核实日期">Independent · Ad-free · Every fact links to its source and check date</div>
-</div> <!-- /hero-bg -->
+</section>
+<div class="kg-chips">
+  <p  data-ru="Или выберите вашу ситуацию" data-en="Or choose your situation" data-zh="或选择您的情况">Or choose your situation</p>
+  <a href="/en/stay-longer-than-30-days-kyrgyzstan" data-ru="Приехал по безвизу и хочу остаться" data-en="I came visa-free and want to stay" data-zh="我免签入境，想继续停留">I came visa-free and want to stay</a>
+  <a href="/en/register-after-renting-bishkek-2026" data-ru="Снял квартиру" data-en="I rented a flat" data-zh="我租了房子">I rented a flat</a>
+  <a href="/en/overstay-kyrgyzstan-2026" data-ru="Просрочил срок или боюсь просрочить" data-en="I overstayed, or fear I will" data-zh="我超期了，或担心超期">I overstayed, or fear I will</a>
+  <a href="/en/work-permit-foreigners-kyrgyzstan-2026" data-ru="Хочу работать" data-en="I want to work" data-zh="我想工作">I want to work</a>
+  <a href="/en/digital-nomad-status-kyrgyzstan-2026" data-ru="Работаю удалённо" data-en="I work remotely" data-zh="我远程工作">I work remotely</a>
+  <a href="/en/open-osoo-foreigner-kyrgyzstan-2026" data-ru="Открываю компанию" data-en="I am opening a company" data-zh="我要开公司">I am opening a company</a>
+</div>
 
 <div class="trust-strip" aria-label="Как мы работаем">
   <div class="ts-in">
@@ -769,7 +763,8 @@
   }
 </script>
 <!-- AI Widget + Language system -->
-<script src="/xpat4.js?v=202612221"></script>
+<script src="/xpat4.js?v=202612241"></script>
+<script src="/vc-home.js"></script>
 
 <script>
   /* ── Mobile burger menu ── */

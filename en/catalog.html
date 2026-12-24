@@ -18,12 +18,12 @@
   <meta name="description" content="Find immigration lawyers, visa consultants and relocation agents in Kyrgyzstan.">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap"></noscript>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root { --sand: #f5f0e8; --warm-white: #faf8f4; --ink: #1a1814; --ink-60: rgba(26,24,20,0.6); --ink-30: rgba(26,24,20,0.3); --ink-10: rgba(26,24,20,0.08); --accent: #2d5a3d; --accent-light: #e8f0ea; --line: rgba(26,24,20,0.12); }
-    body { font-family: 'DM Sans', sans-serif; background: var(--warm-white); color: var(--ink); -webkit-font-smoothing: antialiased; }
+    :root { --sand: #eaf4fb; --warm-white: #ffffff; --ink: #10273d; --ink-60: rgba(16,39,61,0.6); --ink-30: rgba(16,39,61,0.3); --ink-10: rgba(16,39,61,0.08); --accent: #14679c; --accent-light: #e3f1fa; --line: rgba(16,39,61,0.12); }
+    body { font-family: 'Onest',system-ui,sans-serif; background: var(--warm-white); color: var(--ink); -webkit-font-smoothing: antialiased; }
 
 
 
@@ -38,25 +38,25 @@
     .page-hero { padding:140px 48px 60px; max-width:900px; margin:0 auto; }
     .eyebrow { font-size:11px; font-weight:500; letter-spacing:0.18em; text-transform:uppercase; color:var(--accent); margin-bottom:22px; display:flex; align-items:center; gap:10px; }
     .eyebrow::before { content:''; display:block; width:24px; height:1px; background:var(--accent); }
-    h1 { font-family:'Cormorant Garamond',serif; font-size:clamp(38px,6vw,62px); font-weight:300; line-height:1.1; margin-bottom:18px; }
+    h1 { font-family:'Onest',system-ui,sans-serif; font-size:clamp(38px,6vw,62px); font-weight:300; line-height:1.1; margin-bottom:18px; }
     .page-sub { font-size:16px; color:var(--ink-60); font-weight:300; line-height:1.7; max-width:520px; }
 
     .filters-bar { padding:0 48px 48px; max-width:900px; margin:0 auto; display:flex; gap:8px; flex-wrap:wrap; }
     .filter-btn { font-size:12px; font-weight:400; color:var(--ink-60); border:1px solid var(--line); background:transparent; padding:8px 18px; border-radius:100px; cursor:pointer; transition:all 0.2s; letter-spacing:0.02em; }
-    .filter-btn:hover { border-color:rgba(26,24,20,0.3); color:var(--ink); }
+    .filter-btn:hover { border-color:rgba(16,39,61,0.3); color:var(--ink); }
     .filter-btn.active { background:var(--ink); color:#fff; border-color:var(--ink); }
 
     .catalog-grid { padding:0 48px 80px; max-width:900px; margin:0 auto; display:grid; grid-template-columns:repeat(2, 1fr); gap:20px; }
     .specialist-card { border:1px solid var(--line); padding:32px 28px; background:var(--warm-white); display:flex; flex-direction:column; gap:10px; transition:border-color 0.2s; position:relative; overflow:hidden; }
-    .specialist-card:hover { border-color:rgba(26,24,20,0.3); }
-    .specialist-card.is-verified { border-color:rgba(45,90,61,0.25); }
-    .verified-badge { display:inline-flex; align-items:center; gap:5px; font-size:10px; font-weight:500; letter-spacing:0.07em; text-transform:uppercase; color:#2d5a3d; background:#e8f0ea; padding:4px 12px; border-radius:100px; margin-bottom:6px; border:1px solid rgba(45,90,61,0.2); }
+    .specialist-card:hover { border-color:rgba(16,39,61,0.3); }
+    .specialist-card.is-verified { border-color:rgba(20,103,156,0.25); }
+    .verified-badge { display:inline-flex; align-items:center; gap:5px; font-size:10px; font-weight:500; letter-spacing:0.07em; text-transform:uppercase; color:#14679c; background:#e3f1fa; padding:4px 12px; border-radius:100px; margin-bottom:6px; border:1px solid rgba(20,103,156,0.2); }
     .verified-badge::before { content:'✓  '; }
     .card-top { display:flex; align-items:flex-start; gap:16px; }
-    .avatar { width:48px; height:48px; border-radius:50%; background:var(--accent-light); display:flex; align-items:center; justify-content:center; font-family:'Cormorant Garamond',serif; font-size:18px; color:var(--accent); font-weight:500; flex-shrink:0; }
+    .avatar { width:48px; height:48px; border-radius:50%; background:var(--accent-light); display:flex; align-items:center; justify-content:center; font-family:'Onest',system-ui,sans-serif; font-size:18px; color:var(--accent); font-weight:500; flex-shrink:0; }
     .card-meta { flex:1; }
     .s-role { font-size:11px; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin-bottom:4px; }
-    .s-name { font-family:'Cormorant Garamond',serif; font-size:22px; font-weight:400; line-height:1.1; }
+    .s-name { font-family:'Onest',system-ui,sans-serif; font-size:22px; font-weight:400; line-height:1.1; }
     .s-desc { font-size:13px; color:var(--ink-60); font-weight:300; line-height:1.6; }
     .card-bottom { display:flex; align-items:center; justify-content:space-between; padding-top:16px; border-top:1px solid var(--line); margin-top:auto; flex-wrap:wrap; gap:10px; }
     .s-city { font-size:12px; color:var(--ink-30); }
@@ -67,7 +67,7 @@
     .empty-state { padding:60px 48px; text-align:center; color:var(--ink-30); font-size:15px; font-weight:300; grid-column:1/-1; }
 
     footer { padding:36px 48px; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; }
-    .footer-logo { font-family:'Cormorant Garamond',serif; font-size:18px; color:var(--ink-60); text-decoration:none; }
+    .footer-logo { font-family:'Onest',system-ui,sans-serif; font-size:18px; color:var(--ink-60); text-decoration:none; }
     .footer-logo span { color:var(--accent); }
     .footer-copy { font-size:12px; color:var(--ink-30); }
     
@@ -168,7 +168,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://xpat4.org/og-image.jpg">
-  <link rel="stylesheet" href="/site.css?v=202612221">
+  <link rel="stylesheet" href="/site.css?v=202612241">
 </head>
 <body>
 <a class="skip-link" href="#main" data-ru="Перейти к содержанию" data-en="Skip to content" data-zh="跳到正文">Skip to content</a>
@@ -253,7 +253,7 @@
 <div style="max-width:900px;margin:0 auto 60px;padding:0 48px;">
   <div style="border:1px solid var(--line);padding:32px 36px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--sand);">
     <div>
-      <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:300;margin-bottom:6px;"
+      <div style="font-family:'Onest',system-ui,sans-serif;font-size:24px;font-weight:300;margin-bottom:6px;"
         data-ru="Вы специалист по экспат-вопросам?" data-en="Are you an expat specialist?" data-zh="您是外籍事务专家吗？">Are you an expat specialist?</div>
       <div style="font-size:13px;color:var(--ink-60);font-weight:300;line-height:1.6;"
         data-ru="Подайте заявку на включение в каталог — бесплатно, после проверки." data-en="Apply for a free listing — reviewed and published after verification." data-zh="免费申请入驻目录——审核通过后发布。">Apply for a free listing — reviewed and published after verification.</div>
@@ -280,7 +280,7 @@
   <span class="footer-copy">© 2026 xpat4.org</span>
 </footer>
 
-<script src="/xpat4.js?v=202612221"></script>
+<script src="/xpat4.js?v=202612241"></script>
 <script>
   let currentFilter = 'all';
   let specialists = [];

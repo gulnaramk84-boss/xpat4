@@ -50,7 +50,7 @@ function endOf(html, start, tagName) {
   return -1;
 }
 
-const STYLE = '<style>.xs-sec{max-width:880px;margin:56px auto 0;padding:0 48px;box-sizing:border-box}.xs-sec h2{font-family:\'Cormorant Garamond\',serif;font-weight:400;font-size:28px;margin:0 0 18px}.xs-sec-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.xs-sec-list a{display:block;height:100%;box-sizing:border-box;padding:14px 16px;border:1px solid rgba(26,24,20,.12);color:#1a1814;text-decoration:none;font-size:15px;line-height:1.45}.xs-sec-list a:hover{background:#f5f0e8;border-color:transparent}.xs-sec-hub{display:inline-block;margin-top:16px;color:#2d5a3d;font-size:14px}@media(max-width:700px){.xs-sec{padding:0 20px}.xs-sec-list{grid-template-columns:1fr}}</style>';
+const STYLE = '<style>.xs-sec{max-width:880px;margin:56px auto 0;padding:0 48px;box-sizing:border-box}.xs-sec h2{font-family:\'Onest\',system-ui,sans-serif;font-weight:400;font-size:28px;margin:0 0 18px}.xs-sec-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.xs-sec-list a{display:block;height:100%;box-sizing:border-box;padding:14px 16px;border:1px solid rgba(16,39,61,.12);color:#10273d;text-decoration:none;font-size:15px;line-height:1.45}.xs-sec-list a:hover{background:#eaf4fb;border-color:transparent}.xs-sec-hub{display:inline-block;margin-top:16px;color:#14679c;font-size:14px}@media(max-width:700px){.xs-sec{padding:0 20px}.xs-sec-list{grid-template-columns:1fr}}</style>';
 
 const L = (t) => ({ ru: t.ru, en: t.en, zh: t.zh });
 const titleCache = {};
