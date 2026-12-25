@@ -276,7 +276,7 @@
 <main id="main">
 <div class="page-hero">
   <div class="eyebrow" data-ru="Инструменты" data-en="Tools" data-zh="工具">Tools</div>
-  <h1 data-ru="Счётчик дней пребывания в Кыргызстане" data-en="Kyrgyzstan stay day counter" data-zh="吉尔吉斯斯坦停留天数计算器">Kyrgyzstan stay day counter</h1>
+  <h1 data-ru="Мои сроки: виза и регистрация в Кыргызстане" data-en="My dates: visa and registration in Kyrgyzstan" data-zh="我的期限：吉尔吉斯斯坦签证与登记">My dates: visa and registration in Kyrgyzstan</h1>
   <p class="page-sub" data-ru="Укажите гражданство и дату въезда. Покажем последний день без визы и до какого дня нужно зарегистрироваться." data-en="Enter your citizenship and entry date. We show the last day you can stay without a visa and the last day to register." data-zh="输入您的国籍和入境日期。我们会显示免签停留的最后一天和最迟登记日期。">Enter your citizenship and entry date. We show the last day you can stay without a visa and the last day to register.</p>
 </div>
 <div class="tool-wrap">
@@ -293,6 +293,10 @@
       <label for="sc-used" id="sc-used-label" data-ru="Сколько дней вы уже были в Кыргызстане за последние 60 дней до этого въезда" data-en="How many days you already spent in Kyrgyzstan in the 60 days before this entry" data-zh="本次入境前60天内您已在吉尔吉斯斯坦停留的天数">How many days you already spent in Kyrgyzstan in the 60 days before this entry</label>
       <input type="number" id="sc-used" min="0" max="365" value="0" inputmode="numeric">
       <p class="sc-hint" data-ru="Если не приезжали, оставьте 0." data-en="If you were not here, leave 0." data-zh="如果没有来过，填0。">If you were not here, leave 0.</p>
+    </div>
+    <div>
+      <label for="sc-visa" data-ru="Дата окончания визы, если она у вас есть" data-en="Visa expiry date, if you have a visa" data-zh="签证到期日（如有签证）">Visa expiry date, if you have a visa</label>
+      <input type="date" id="sc-visa">
     </div>
   </form>
   <div class="sc-result" id="sc-result" aria-live="polite"></div>
@@ -325,14 +329,14 @@
   <span class="footer-copy">© 2026 xpat4.org</span>
 </footer>
 
-<script src="/xpat4.js?v=202612254"></script>
+<script src="/xpat4.js?v=202612255"></script>
 <script>
 (function () {
   var L = XPAT4.currentLang || 'ru';
   var T = {
-    ru: { nolimit: 'Портал МИД evisa.e-gov.kg указывает для вашей страны безвизовый режим без срока. Срок без регистрации в проверенных источниках не назван: уточните в «Кызмат». Подробнее в <a href=/en/visa-free-and-registration-days-by-country-2026>таблице</a>.', lastFree: 'Последний день без визы', left: 'осталось дней', regBy: 'Зарегистрироваться не позже', noReg: 'Если уедете не позже этой даты, регистрация не нужна', regUnknown: 'Срок без регистрации для вашей страны в проверенных источниках не назван. Уточните в «Кызмат», если остаётесь дольше нескольких дней.', today: 'Сегодня {n}-й день пребывания.', over: 'Безвизовые дни на этот период закончились: въехать без визы, скорее всего, не получится. Нужна виза.', passed: 'Срок уже прошёл. Читайте <a href=/en/overstay-kyrgyzstan-2026>гайд про просрочку</a>.', visa: 'Для этого гражданства безвиза в постановлении нет: нужна виза (<a href=/en/evisa-kyrgyzstan>электронная виза</a>), если договор вашей страны с Кыргызстаном не говорит иное. Срок пребывания указан в визе.', reentry: 'Снова въехать по этому порядку можно не раньше чем через 21 день после выезда. Продлить срок визой нельзя, кроме форс-мажора.', noExt: 'Продлить такой срок визой нельзя, кроме форс-мажора.', ics: 'Добавить в календарь (.ics)', usedLabel: 'Сколько дней вы уже были в Кыргызстане за последние {n} дней до этого въезда', overstay: 'Если не успеваете уехать, решайте вопрос до последнего дня: после просрочки в следующий раз без визы не впустят (<a href=/en/overstay-kyrgyzstan-2026>подробнее</a>).', icsFree: 'Последний день без визы в Кыргызстане', icsReg: 'Последний день для регистрации в Кыргызстане' },
-    en: { nolimit: 'The Foreign Ministry portal evisa.e-gov.kg lists visa-free entry for your country with no time limit. The sources we checked give no registration-free period: ask Kyzmat. See the <a href=/en/visa-free-and-registration-days-by-country-2026>table</a>.', lastFree: 'Last day without a visa', left: 'days left', regBy: 'Register no later than', noReg: 'If you leave by this date, you do not need to register', regUnknown: 'The sources we checked do not name a registration-free period for your country. Ask Kyzmat if you stay more than a few days.', today: 'Today is day {n} of your stay.', over: 'Your visa-free days for this period are used up: you will most likely not be able to enter without a visa. You need a visa.', passed: 'This date has passed. Read the <a href=/en/overstay-kyrgyzstan-2026>overstay guide</a>.', visa: 'The resolution gives no visa-free stay for this citizenship: you need a visa (<a href=/en/evisa-kyrgyzstan>e-Visa</a>) unless a treaty between your country and Kyrgyzstan says otherwise. Your visa states how long you may stay.', reentry: 'You can enter under this scheme again no earlier than 21 days after leaving. It cannot be extended with a visa except in force majeure.', noExt: 'This period cannot be extended with a visa except in force majeure.', ics: 'Add to calendar (.ics)', usedLabel: 'How many days you already spent in Kyrgyzstan in the {n} days before this entry', overstay: 'If you cannot leave in time, sort it out before the last day: after an overstay you will be refused visa-free entry next time (<a href=/en/overstay-kyrgyzstan-2026>more</a>).', icsFree: 'Last day in Kyrgyzstan without a visa', icsReg: 'Last day to register in Kyrgyzstan' },
-    zh: { nolimit: '外交部门户网站evisa.e-gov.kg显示您的国家免签且未注明期限。我们查阅的来源中没有免登记期限，请向Kyzmat确认。详见<a href=/zh/visa-free-and-registration-days-by-country-2026>列表</a>。', lastFree: '免签停留最后一天', left: '剩余天数', regBy: '最迟登记日期', noReg: '如果在此日期前离境，无需登记', regUnknown: '我们查阅的来源中没有您国家的免登记期限。如果停留超过几天，请向Kyzmat确认。', today: '今天是停留第{n}天。', over: '本期免签天数已用完：很可能无法免签入境，需要签证。', passed: '期限已过。请阅读<a href=/en/overstay-kyrgyzstan-2026>超期停留指南</a>。', visa: '决议中没有给予该国籍免签：需要签证（<a href=/en/evisa-kyrgyzstan>电子签证</a>），除非您的国家与吉尔吉斯斯坦的条约另有规定。停留期限以签证为准。', reentry: '离境21天后才能再次按此方式入境。除不可抗力外，不能通过签证延长。', noExt: '除不可抗力外，此期限不能通过签证延长。', ics: '添加到日历（.ics）', usedLabel: '本次入境前{n}天内您已在吉尔吉斯斯坦停留的天数', overstay: '如果来不及离境，请在最后一天之前解决：超期后下次将不能免签入境（<a href=/en/overstay-kyrgyzstan-2026>详情</a>）。', icsFree: '在吉尔吉斯斯坦免签停留的最后一天', icsReg: '在吉尔吉斯斯坦登记的最后一天' }
+    ru: { nolimit: 'Портал МИД evisa.e-gov.kg указывает для вашей страны безвизовый режим без срока. Срок без регистрации в проверенных источниках не назван: уточните в «Кызмат». Подробнее в <a href=/en/visa-free-and-registration-days-by-country-2026>таблице</a>.', lastFree: 'Последний день без визы', left: 'осталось дней', regBy: 'Зарегистрироваться не позже', noReg: 'Если уедете не позже этой даты, регистрация не нужна', regUnknown: 'Срок без регистрации для вашей страны в проверенных источниках не назван. Уточните в «Кызмат», если остаётесь дольше нескольких дней.', today: 'Сегодня {n}-й день пребывания.', over: 'Безвизовые дни на этот период закончились: въехать без визы, скорее всего, не получится. Нужна виза.', passed: 'Срок уже прошёл. Читайте <a href=/en/overstay-kyrgyzstan-2026>гайд про просрочку</a>.', visa: 'Для этого гражданства безвиза в постановлении нет: нужна виза (<a href=/en/evisa-kyrgyzstan>электронная виза</a>), если договор вашей страны с Кыргызстаном не говорит иное. Срок пребывания указан в визе.', reentry: 'Снова въехать по этому порядку можно не раньше чем через 21 день после выезда. Продлить срок визой нельзя, кроме форс-мажора.', noExt: 'Продлить такой срок визой нельзя, кроме форс-мажора.', ics: 'Добавить в календарь (.ics)', usedLabel: 'Сколько дней вы уже были в Кыргызстане за последние {n} дней до этого въезда', overstay: 'Если не успеваете уехать, решайте вопрос до последнего дня: после просрочки в следующий раз без визы не впустят (<a href=/en/overstay-kyrgyzstan-2026>подробнее</a>).', icsFree: 'Последний день без визы в Кыргызстане', visaEnd: 'Виза действует до', icsVisa: 'Заканчивается виза в Кыргызстан', remind: 'Календарь напомнит за 7 и 2 дня, о визе за 50, 40 и 30 дней. Даты никуда не отправляются.', icsReg: 'Последний день для регистрации в Кыргызстане' },
+    en: { nolimit: 'The Foreign Ministry portal evisa.e-gov.kg lists visa-free entry for your country with no time limit. The sources we checked give no registration-free period: ask Kyzmat. See the <a href=/en/visa-free-and-registration-days-by-country-2026>table</a>.', lastFree: 'Last day without a visa', left: 'days left', regBy: 'Register no later than', noReg: 'If you leave by this date, you do not need to register', regUnknown: 'The sources we checked do not name a registration-free period for your country. Ask Kyzmat if you stay more than a few days.', today: 'Today is day {n} of your stay.', over: 'Your visa-free days for this period are used up: you will most likely not be able to enter without a visa. You need a visa.', passed: 'This date has passed. Read the <a href=/en/overstay-kyrgyzstan-2026>overstay guide</a>.', visa: 'The resolution gives no visa-free stay for this citizenship: you need a visa (<a href=/en/evisa-kyrgyzstan>e-Visa</a>) unless a treaty between your country and Kyrgyzstan says otherwise. Your visa states how long you may stay.', reentry: 'You can enter under this scheme again no earlier than 21 days after leaving. It cannot be extended with a visa except in force majeure.', noExt: 'This period cannot be extended with a visa except in force majeure.', ics: 'Add to calendar (.ics)', usedLabel: 'How many days you already spent in Kyrgyzstan in the {n} days before this entry', overstay: 'If you cannot leave in time, sort it out before the last day: after an overstay you will be refused visa-free entry next time (<a href=/en/overstay-kyrgyzstan-2026>more</a>).', icsFree: 'Last day in Kyrgyzstan without a visa', visaEnd: 'Visa valid until', icsVisa: 'Your Kyrgyzstan visa expires', remind: 'Your calendar will remind you 7 and 2 days before, and 50, 40 and 30 days before the visa ends. Your dates are not sent anywhere.', icsReg: 'Last day to register in Kyrgyzstan' },
+    zh: { nolimit: '外交部门户网站evisa.e-gov.kg显示您的国家免签且未注明期限。我们查阅的来源中没有免登记期限，请向Kyzmat确认。详见<a href=/zh/visa-free-and-registration-days-by-country-2026>列表</a>。', lastFree: '免签停留最后一天', left: '剩余天数', regBy: '最迟登记日期', noReg: '如果在此日期前离境，无需登记', regUnknown: '我们查阅的来源中没有您国家的免登记期限。如果停留超过几天，请向Kyzmat确认。', today: '今天是停留第{n}天。', over: '本期免签天数已用完：很可能无法免签入境，需要签证。', passed: '期限已过。请阅读<a href=/en/overstay-kyrgyzstan-2026>超期停留指南</a>。', visa: '决议中没有给予该国籍免签：需要签证（<a href=/en/evisa-kyrgyzstan>电子签证</a>），除非您的国家与吉尔吉斯斯坦的条约另有规定。停留期限以签证为准。', reentry: '离境21天后才能再次按此方式入境。除不可抗力外，不能通过签证延长。', noExt: '除不可抗力外，此期限不能通过签证延长。', ics: '添加到日历（.ics）', usedLabel: '本次入境前{n}天内您已在吉尔吉斯斯坦停留的天数', overstay: '如果来不及离境，请在最后一天之前解决：超期后下次将不能免签入境（<a href=/en/overstay-kyrgyzstan-2026>详情</a>）。', icsFree: '在吉尔吉斯斯坦免签停留的最后一天', visaEnd: '签证有效期至', icsVisa: '吉尔吉斯斯坦签证到期', remind: '日历将提前7天和2天提醒，签证到期前50、40、30天提醒。您的日期不会发送到任何地方。', icsReg: '在吉尔吉斯斯坦登记的最后一天' }
   }[L] || null;
   var t = T || {};
   var sel = document.getElementById('sc-country'), entry = document.getElementById('sc-entry'), used = document.getElementById('sc-used'), usedWrap = document.getElementById('sc-used-wrap'), usedLabel = document.getElementById('sc-used-label'), out = document.getElementById('sc-result');
@@ -344,10 +348,12 @@
   entry.value = today;
   fetch('/stay-rules.json').then(function (r) { return r.json(); }).then(function (d) {
     groups = d.groups; var opts = [];
-    groups.forEach(function (g, gi) { g.members.forEach(function (m, mi) { var k = gi + ':' + mi; byKey[k] = g; opts.push({ k: k, n: m[L] || m.en, last: !!(g.visa && mi === g.members.length - 1) }); }); });
+    groups.forEach(function (g, gi) { g.members.forEach(function (m, mi) { var k = gi + ':' + mi; byKey[k] = g; opts.push({ k: k, n: m[L] || m.en, en: m.en, last: !!(g.visa && mi === g.members.length - 1) }); }); });
     opts.sort(function (a, b) { return a.last - b.last || a.n.localeCompare(b.n, L); });
-    opts.forEach(function (o) { var op = document.createElement('option'); op.value = o.k; op.textContent = o.n; sel.appendChild(op); });
-    try { var s = localStorage.getItem('xpat4-sc'); if (s) { s = JSON.parse(s); if (byKey[s.k]) sel.value = s.k; } } catch (e) {}
+    opts.forEach(function (o) { var op = document.createElement('option'); op.value = o.k; op.textContent = o.n; op.setAttribute('data-en', o.en); sel.appendChild(op); });
+    try { var s = localStorage.getItem('xpat4-sc'); if (s) { s = JSON.parse(s); if (byKey[s.k]) { sel.value = s.k; if (s.d) entry.value = s.d; if (s.v) visa.value = s.v; } } } catch (e) {}
+    var want = new URLSearchParams(location.search).get('c');
+    opts.forEach(function (o) { if (o.en === want) { sel.value = o.k; entry.value = today; visa.value = ''; } });
     calc();
   });
   var last = {};
@@ -355,15 +361,17 @@
   function calc() {
     var g = byKey[sel.value];
     if (!g) { out.classList.remove('show'); usedWrap.style.display = ''; return; }
-    try { localStorage.setItem('xpat4-sc', JSON.stringify({ k: sel.value })); } catch (e) {}
+    try { localStorage.setItem('xpat4-sc', JSON.stringify({ k: sel.value, d: entry.value, v: visa.value })); } catch (e) {}
     usedWrap.style.display = g.win ? '' : 'none';
     if (g.win) usedLabel.textContent = t.usedLabel.replace('{n}', g.win);
     var h = '';
     last = {};
-    if (g.visa) { out.innerHTML = '<p class="sc-msg">' + t.visa + '</p>'; out.classList.add('show'); return; }
-    if (g.nolimit) { out.innerHTML = '<p class="sc-msg">' + t.nolimit + '</p>'; out.classList.add('show'); return; }
+    var vd = visa.value;
+    if (vd) { last.visa = vd; var vl = diff(today, vd); h += row(t.visaEnd, fmt(vd), vl >= 0 ? t.left + ': ' + (vl + 1) : ''); if (vl < 0) h += '<div class="sc-warn">' + t.passed + '</div>'; }
+    if (g.visa) return done(h + '<p class="sc-msg">' + t.visa + '</p>');
+    if (g.nolimit) return done(h + '<p class="sc-msg">' + t.nolimit + '</p>');
     var e = entry.value || today, u = g.win ? Math.max(0, parseInt(used.value, 10) || 0) : 0, rem = g.free - u;
-    if (rem <= 0) { out.innerHTML = '<div class="sc-warn">' + t.over + '</div>'; out.classList.add('show'); return; }
+    if (rem <= 0) return done(h + '<div class="sc-warn">' + t.over + '</div>');
     var lf = add(e, rem - 1); last.free = lf;
     var leftF = diff(today, lf);
     h += row(t.lastFree, fmt(lf), leftF >= 0 && today >= e ? t.left + ': ' + (leftF + 1) : '');
@@ -376,17 +384,25 @@
     if (today > lf) h += '<div class="sc-warn">' + t.passed + '</div>';
     if (g.reentry) h += '<p class="sc-msg">' + t.reentry + '</p>'; else if (g.noext) h += '<p class="sc-msg">' + t.noExt + '</p>';
     h += '<div class="sc-warn">' + t.overstay + '</div>';
-    h += '<div class="sc-actions"><button type="button" id="sc-ics">' + t.ics + '</button></div>';
+    done(h);
+  }
+  function done(h) {
+    if (last.free || last.reg || last.visa) h += '<div class="sc-actions"><button type="button" id="sc-ics">' + t.ics + '</button></div><p class="sc-msg">' + t.remind + '</p>';
     out.innerHTML = h; out.classList.add('show');
+    var op = sel.options[sel.selectedIndex];
+    XPAT4.shareButton(out, location.origin + location.pathname + '?c=' + encodeURIComponent(op.getAttribute('data-en')));
   }
   function ics() {
     var ev = [];
-    function one(d, s) { ev.push(['BEGIN:VEVENT', 'UID:' + d + '-' + s.length + '@xpat4.org', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z', 'DTSTART;VALUE=DATE:' + d.replace(/-/g, ''), 'SUMMARY:' + s, 'URL:' + location.href, 'BEGIN:VALARM', 'TRIGGER:-P3D', 'ACTION:DISPLAY', 'DESCRIPTION:' + s, 'END:VALARM', 'END:VEVENT'].join('\r\n')); }
-    if (last.free) one(last.free, t.icsFree);
-    if (last.reg) one(last.reg, t.icsReg);
+    function one(d, s, days) { ev.push(['BEGIN:VEVENT', 'UID:' + d + '-' + s.length + '@xpat4.org', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z', 'DTSTART;VALUE=DATE:' + d.replace(/-/g, ''), 'SUMMARY:' + s, 'URL:' + location.origin + location.pathname].concat(days.reduce(function (a, n) { return a.concat(['BEGIN:VALARM', 'TRIGGER:-P' + n + 'D', 'ACTION:DISPLAY', 'DESCRIPTION:' + s, 'END:VALARM']); }, []), ['END:VEVENT']).join('\r\n')); }
+    if (last.free) one(last.free, t.icsFree, [7, 2]);
+    if (last.visa) one(last.visa, t.icsVisa, [50, 40, 30]);
+    if (last.reg) one(last.reg, t.icsReg, [7, 2]);
     var txt = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//xpat4.org//stay-counter//EN'].concat(ev).concat(['END:VCALENDAR']).join('\r\n');
     var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'text/calendar' })); a.download = 'xpat4-stay.ics'; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
   }
+  var visa = document.getElementById('sc-visa');
+  visa.addEventListener('input', calc);
   sel.addEventListener('change', calc); entry.addEventListener('input', calc); used.addEventListener('input', calc);
   out.addEventListener('click', function (e) { if (e.target.id === 'sc-ics') ics(); });
 })();

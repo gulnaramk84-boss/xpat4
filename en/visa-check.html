@@ -327,7 +327,7 @@
   <span class="footer-copy">© 2026 xpat4.org</span>
 </footer>
 
-<script src="/xpat4.js?v=202612254"></script>
+<script src="/xpat4.js?v=202612255"></script>
 <script>
 (function () {
   var L = XPAT4.currentLang === 'ru' ? 'ru' : 'en';
@@ -405,6 +405,7 @@
     var msg = T.msg.replace('{c}', c[L]).replace('{p}', pur.options[pur.selectedIndex].textContent.trim());
     h += '<a class="vc-wa" href="https://wa.me/996700522667?text=' + encodeURIComponent(msg) + '" rel="noopener" target="_blank">' + T.wa + '</a>';
     out.innerHTML = h; out.classList.add('show');
+    XPAT4.shareButton(out, location.href);
   }
   fetch('/visa-check.json').then(function (r) { return r.json(); }).then(function (d) {
     price = d.price;

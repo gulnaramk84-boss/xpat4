@@ -1340,3 +1340,27 @@ if (document.readyState === 'loading') {
     src.parentNode.insertBefore(p, src);
   }
 })();
+
+/* "Send to a friend" under guides and tool results. Links carry no personal data. */
+(function () {
+  var X = window.XPAT4 = window.XPAT4 || {};
+  var T = { ru: ['Отправить другу', 'Скопировать ссылку', 'Ссылка скопирована'], en: ['Send to a friend', 'Copy link', 'Link copied'], zh: ['发送给朋友', '复制链接', '链接已复制'] };
+  X.shareButton = function (parent, url, after) {
+    var t = T[X.currentLang] || T.ru;
+    var box = document.createElement('div'); box.className = 'xshare'; box.style.cssText = 'display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0';
+    var css = 'font:inherit;font-size:14px;cursor:pointer;background:transparent;border:1px solid currentColor;border-radius:999px;padding:9px 18px;color:inherit;text-decoration:none';
+    function item(tag, text) { var e = document.createElement(tag); e.textContent = text; e.style.cssText = css; box.appendChild(e); return e; }
+    var title = document.title.replace(' | xpat4.org', '');
+    var main = item('button', t[0]); main.type = 'button';
+    main.onclick = function () {
+      if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+      main.style.display = 'none';
+      [['WhatsApp', 'https://wa.me/?text=' + encodeURIComponent(title + ' ' + url)], ['Telegram', 'https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(title)]].forEach(function (l) { var a = item('a', l[0]); a.href = l[1]; a.target = '_blank'; a.rel = 'noopener'; });
+      var c = item('button', t[1]); c.type = 'button';
+      c.onclick = function () { navigator.clipboard.writeText(url).then(function () { c.textContent = t[2]; }); };
+    };
+    if (after) parent.parentNode.insertBefore(box, parent.nextSibling); else parent.appendChild(box);
+  };
+  function place() { var s = document.querySelector('.short'); if (s) X.shareButton(s, location.origin + location.pathname, true); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', place); else place();
+})();
