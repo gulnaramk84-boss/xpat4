@@ -362,34 +362,34 @@ XPAT4.WIDGET_I18N = {
 
 XPAT4.WIDGET_HUMAN = {
   ru: {
-    title: 'Вопрос Гульнаре',
-    subtitle: 'Ответит лично, в WhatsApp',
+    title: 'Помощник xpat4',
+    subtitle: 'Частые вопросы и связь с Гульнарой',
     placeholder: 'Ваш вопрос, гражданство и сроки…',
-    greeting: 'Опишите ситуацию: гражданство, сколько вы уже в Кыргызстане и что нужно сделать. Мы подготовим сообщение Гульнаре Мамбеталиевой, миграционному консультанту, и откроем WhatsApp. Многие ответы уже есть в гайдах: xpat4.org/guides',
+    greeting: 'Задайте вопрос словами или выберите ниже: на частые вопросы отвечаю выдержками из гайдов. Сложный случай передам Гульнаре Мамбеталиевой, миграционному консультанту. Она отвечает только в рабочие дни и часы.',
     no_key_msg: 'Готово. Нажмите кнопку: откроется WhatsApp с вашим вопросом, его останется только отправить.',
     wa_greeting: 'Здравствуйте, Гульнара! Вопрос с сайта xpat4.org',
     wa_suffix: '',
-    powered: 'Отвечает человек, а не бот · xpat4.org'
+    powered: 'Автоответы из гайдов, не ИИ · xpat4.org'
   },
   en: {
-    title: 'Ask Gulnara',
-    subtitle: 'She replies personally on WhatsApp',
+    title: 'xpat4 helper',
+    subtitle: 'Common questions and Gulnara',
     placeholder: 'Your question, citizenship and dates…',
-    greeting: 'Describe your situation: citizenship, how long you have been in Kyrgyzstan and what you need to do. We will prepare a message to Gulnara Mambetaliyeva, a migration consultant, and open WhatsApp. Many answers are already in the guides: xpat4.org/guides',
+    greeting: 'Ask a question or pick one below: I answer common ones with extracts from our guides. For a harder case you can message Gulnara Mambetaliyeva, a migration consultant. Replies on working days and hours only.',
     no_key_msg: 'Done. Tap the button: WhatsApp opens with your question ready to send.',
     wa_greeting: 'Hello Gulnara! A question from xpat4.org',
     wa_suffix: '',
-    powered: 'A person replies, not a bot · xpat4.org'
+    powered: 'Automatic answers from our guides, not AI · xpat4.org'
   },
   zh: {
-    title: '向古尔纳拉提问',
-    subtitle: '她会在WhatsApp上亲自回复',
+    title: 'xpat4 小助手',
+    subtitle: '常见问题与人工咨询',
     placeholder: '您的问题、国籍和时间…',
-    greeting: '请描述您的情况：国籍、已在吉尔吉斯斯坦停留多久、需要办理什么。我们会为移民顾问古尔纳拉·马姆别塔利耶娃准备好消息并打开WhatsApp。许多答案已在指南中：xpat4.org/guides',
+    greeting: '请提问或从下面选择：常见问题我会用指南摘要回答。复杂情况可以联系移民顾问古尔纳拉·马姆别塔利耶娃，仅在工作日的工作时间回复。',
     no_key_msg: '准备好了。点击按钮，WhatsApp将打开并附上您的问题，直接发送即可。',
     wa_greeting: '您好，古尔纳拉！来自xpat4.org的问题',
     wa_suffix: '',
-    powered: '由真人回复，而非机器人 · xpat4.org'
+    powered: '指南自动回复，非AI · xpat4.org'
   }
 };
 XPAT4.widgetText = function (lang) {
@@ -439,6 +439,62 @@ KEY FACTS:
 - Expert: Gulnara Mambetaliyeva, xpat4.org specialist
 
 Always be warm, concise, and helpful. Never give detailed legal advice on complex matters.`;
+
+/* ── FAQ ANSWERS (free, no AI, no API key) ──
+   A question is matched to a page of the site and answered with that page's own
+   summary, so the answer changes when the guide changes. No facts live here. */
+XPAT4.FAQ = [
+  [/статус|проверить виз|check.{0,20}visa|visa status|查询/, 'check-kyrgyzstan-evisa-status-online'],
+  [/просроч|штраф|overstay|超期|逾期/, 'overstay-kyrgyzstan-2026'],
+  [/депорт|выдвор|запрет на въезд|deport|entry ban|禁止入境/, 'entry-ban-kyrgyzstan-foreigners-2026'],
+  [/продл|extend|extension|延期/, 'extend-kyrgyzstan-visa-2026'],
+  [/imei| телефон|phone regist/, 'register-phone-imei-kyrgyzstan-2026'],
+  [/ симк| сим карт| сим-карт| sim |sim card|интернет|internet|手机卡/, 'mobile-internet-kyrgyzstan-2026'],
+  [/ осоо|открыть компани|регистрац\S* компани| llc|company|公司/, 'open-osoo-foreigner-kyrgyzstan-2026'],
+  [/ ип |патент|sole propriet|sole trader|个体/, 'open-sole-proprietor-foreigner-kyrgyzstan-2026'],
+  [/ пин| инн| pin |tax number/, 'pin-inn-foreigner-kyrgyzstan-2026'],
+  [/предложил\S* работ|job offer/, 'job-offer-foreigner-kyrgyzstan-2026'],
+  [/разрешени\S* на работ|work permit|работ|вакан| job|工作/, 'work-permit-foreigners-kyrgyzstan-2026'],
+  [/кочевник|nomad|удал[её]нн|remote work|数字游民/, 'digital-nomad-status-kyrgyzstan-2026'],
+  [/ внж|вид на жительство|residence permit|居留/, 'residence-permit-kyrgyzstan'],
+  [/получить гражданство|паспорт кыргыз|citizenship|入籍/, 'kyrgyzstan-citizenship-foreigners'],
+  [/уч[её]б|студент|универс|study|student|universit|留学/, 'study-in-kyrgyzstan-student-visa-registration-2026'],
+  [/по прил[её]ту|on arrival|落地签/, 'visa-on-arrival-kyrgyzstan-2026'],
+  [/дольше|больше 30|остаться|stay longer|more than 30/, 'stay-longer-than-30-days-kyrgyzstan'],
+  [/снял\S* квартир.*регистр|register.*rent/, 'register-after-renting-bishkek-2026'],
+  [/регистрац|зарегистр|прописк|овпг| regist|登记/, 'register-after-renting-bishkek-2026'],
+  [/аренд|квартир|снять жиль| rent|apartment|租房/, 'rent-apartment-bishkek'],
+  [/банк|счет |счёт|банковск| bank|account|银行/, 'open-bank-account-kyrgyzstan-step-by-step'],
+  [/налог| tax|税/, 'tax-foreigners-kyrgyzstan'],
+  [/брак|жениться|замуж|marriage| marry|结婚/, 'marriage-kyrgyzstan-foreigner'],
+  [/водит|водительск|driv|licen[cs]e|驾/, 'drive-in-kyrgyzstan-foreign-licence-2026'],
+  [/стоит жить|стоимость жизни|cost of living|生活费/, 'cost-of-living-bishkek-2025'],
+  [/врач|клиник|больниц|медиц|страхов|аптек|doctor|hospital|clinic|insurance|pharmac|医/, 'healthcare-bishkek-expats'],
+  [/школ|school|学校/, 'international-schools-bishkek'],
+  [/электронн\S* виз|e-?visa|电子签/, 'evisa-kyrgyzstan']
+];
+XPAT4.FAQ_T = {
+  ru: { from: 'Коротко из гайда:', full: 'Читать гайд →', more: 'Не нашли ответ? Напишите Гульнаре. Отвечает только в рабочие дни и часы.', none: 'Готового ответа у меня нет. Можно спросить Гульнару: кнопка откроет WhatsApp с вашим вопросом. Отвечает только в рабочие дни и часы.', check: 'Проверить по гражданству →', older: 'По этой теме на сайте есть статья, но проверенного короткого ответа в ней пока нет.', pick: 'Это зависит от гражданства. Выберите свою страну: проверка покажет, нужна ли виза, сколько она стоит и что с регистрацией.', free: 'без визы до {n} дней', unlimited: 'без визы и без ограничения срока', need: 'нужна виза', say: 'Озвучить', stop: 'Стоп', mic: 'Сказать голосом', micNote: 'Голос распознаёт ваш браузер: запись может обрабатываться его разработчиком.', chips: ['Нужна ли мне виза?', 'Как зарегистрироваться?', 'Что за просрочку?', 'Разрешение на работу'] },
+  en: { from: 'In short, from our guide:', full: 'Read the guide →', more: 'Not what you needed? Message Gulnara. Replies on working days and hours only.', none: 'I have no ready answer to this. You can ask Gulnara: the button opens WhatsApp with your question. Replies on working days and hours only.', check: 'Check by citizenship →', older: 'We have an article on this, but it has no checked short answer yet.', pick: 'It depends on your citizenship. Choose your country: the check shows whether you need a visa, what it costs and how registration works.', free: 'no visa for up to {n} days', unlimited: 'no visa and no time limit', need: 'a visa is required', say: 'Read aloud', stop: 'Stop', mic: 'Speak', micNote: 'Your browser recognises the speech and its vendor may process the audio.', chips: ['Do I need a visa?', 'How do I register?', 'What if I overstay?', 'Work permit'] },
+  zh: { from: '指南要点：', full: '阅读指南 →', more: '没有找到答案？请给古尔纳拉发消息。仅在工作日的工作时间回复。', none: '我没有现成的答案。您可以问古尔纳拉：点击按钮将打开WhatsApp并附上您的问题。仅在工作日的工作时间回复。', check: '按国籍查询 →', older: '网站上有相关文章，但尚无经过核实的简短答案。', pick: '取决于您的国籍。请选择国家：查询会显示是否需要签证、费用以及登记要求。', free: '免签最长{n}天', unlimited: '免签且无期限限制', need: '需要签证', say: '朗读', stop: '停止', mic: '语音输入', micNote: '语音由您的浏览器识别，浏览器厂商可能会处理录音。', chips: ['我需要签证吗？', '如何办理登记？', '超期会怎样？', '工作许可'] }
+};
+// ways people name a country that differ from the official name in visa-check.json
+XPAT4.FAQ_ALIAS = [['US', / usa | u\.?s\.? citizen|united states|america| америк/], ['GB', / uk | britain| british| england| англи| британ/], ['KR', /korea| коре[еийя]/], ['AE', / uae |emirates| эмират| оаэ /]];
+XPAT4.faqCountry = function (text, list) {
+  const alias = XPAT4.FAQ_ALIAS.find(([, re]) => re.test(text));
+  if (alias) return list.find((c) => c.c === alias[0]) || null;
+  const words = text.split(/[^a-zа-яё\u4e00-\u9fff-]+/i).filter(Boolean);
+  let best = null, len = 0;
+  list.forEach((c) => {
+    const ru = c.ru.toLowerCase(), en = c.en.toLowerCase();
+    if (c.c === 'TG') return; // «того» is an everyday Russian word
+    const stem = ru.replace(/[аяйыиь]$/, '');
+    const hit = (ru.indexOf(' ') < 0 && words.some((w) => w === ru || (stem.length > 3 && w.startsWith(stem) && w.length <= stem.length + 3))) ||
+      (' ' + words.join(' ') + ' ').includes(' ' + en + ' ') || (' ' + words.join(' ') + ' ').includes(' ' + ru + ' ');
+    if (hit && ru.length > len) { best = c; len = ru.length; }
+  });
+  return best;
+};
 
 XPAT4.initWidget = function() {
   const lang = XPAT4.currentLang;
@@ -543,6 +599,19 @@ XPAT4.initWidget = function() {
       padding:6px; background:#fff; border-top:1px solid rgba(16,39,61,0.06);
       letter-spacing:0.04em;
     }
+    .xpat-msg ul { margin:6px 0 8px; padding-left:18px; }
+    .xpat-msg li { margin-bottom:4px; }
+    .xpat-from { font-weight:500; }
+    .xpat-link { display:inline-block; color:#14679c; font-weight:500; margin-top:2px; }
+    .xpat-say { display:block; margin-top:8px; background:none; border:1px solid rgba(20,103,156,.35); border-radius:100px; padding:4px 12px; font:400 12px 'Onest',system-ui,sans-serif; color:#14679c; cursor:pointer; }
+    .xpat-more { display:block; margin-top:10px; padding-top:8px; border-top:1px solid rgba(16,39,61,.12); color:#10273d; font-size:12px; }
+    .xpat-chips { display:flex; flex-wrap:wrap; gap:6px; flex-shrink:0; }
+    .xpat-chips button { background:#fff; border:1px solid rgba(20,103,156,.35); border-radius:100px; padding:6px 11px; font:400 12px 'Onest',system-ui,sans-serif; color:#10273d; cursor:pointer; }
+    #xpat-mic { background:#fff; border:1px solid rgba(20,103,156,.4); border-radius:4px; width:36px; height:36px; cursor:pointer; display:flex; align-items:center; justify-content:center; flex-shrink:0; align-self:flex-end; }
+    #xpat-mic svg { width:18px; height:18px; fill:none; stroke:#14679c; stroke-width:2; stroke-linecap:round; }
+    #xpat-mic.on { background:#b4481f; border-color:#b4481f; }
+    #xpat-mic.on svg { stroke:#fff; }
+    .xpat-msg { flex-shrink:0; }
     @media(max-width:400px) {
       #xpat-panel { width:calc(100vw - 20px); right:10px; bottom:84px; }
     }
@@ -611,6 +680,10 @@ XPAT4.initWidget = function() {
     greeted = true;
     const g = getI18n().greeting.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace('xpat4.org/guides', '<a href="/guides">xpat4.org/guides</a>');
     addMsg(g, 'bot', true);
+    if (getActiveApiKey()) return;
+    const chips = el('div', 'xpat-chips');
+    faqT().chips.forEach((c) => { const b = el('button', '', c); b.type = 'button'; b.addEventListener('click', () => { input.value = c; sendMsg(); }); chips.appendChild(b); });
+    msgs.appendChild(chips);
   }
 
   function togglePanel() {
@@ -648,7 +721,13 @@ XPAT4.initWidget = function() {
     conversation.push({ role: 'user', content: text });
 
     if (!getActiveApiKey()) {
-      handleEscalate(text, getI18n().no_key_msg);
+      isTyping = true;
+      const wait = addMsg(getI18n().thinking, 'thinking');
+      let done = false;
+      try { done = await answerFromSite(text); } catch (e) { console.error('xpat4 FAQ:', e); }
+      wait.remove();
+      if (!done) handleEscalate(text, faqT().none);
+      isTyping = false;
       return;
     }
 
@@ -682,6 +761,78 @@ XPAT4.initWidget = function() {
     }
 
     isTyping = false;
+  }
+
+  function faqT() { return XPAT4.FAQ_T[getLang()] || XPAT4.FAQ_T.en; }
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  function link(path, text) { const a = el('a', 'xpat-link', text); a.href = XPAT4.localPath(path); return a; }
+
+  async function answerFromSite(question) {
+    const t = faqT(), lang = getLang();
+    const q = ' ' + question.toLowerCase().replace(/[?!.,;:()"«»]/g, ' ') + ' ';
+    const found = XPAT4.FAQ.find(([re]) => re.test(q));
+    const visaData = await fetch('/visa-check.json').then((r) => r.json()).catch(() => null);
+    const country = visaData ? XPAT4.faqCountry(q, visaData.countries) : null;
+    const aboutVisa = /виз|visa|签证|въезд|entry/.test(q);
+    const card = el('div');
+
+    // a visa question that names a country, or is only about needing a visa
+    if ((!found || found[1] === 'evisa-kyrgyzstan') && (aboutVisa || country)) {
+      if (country) {
+        const rule = country.free === 0 ? t.need : country.free > 0 ? t.free.replace('{n}', country.free) : t.unlimited;
+        card.appendChild(el('div', '', (country[lang] || country.en) + ': ' + rule + '.'));
+        card.appendChild(link('/visa-check?c=' + country.c, t.check));
+      } else { card.appendChild(el('div', '', t.pick)); card.appendChild(link('/visa-check', t.check)); }
+    } else if (found) {
+      const url = XPAT4.localPath('/' + found[1]);
+      const res = await fetch(url);
+      if (!res.ok) return false;
+      const page = new DOMParser().parseFromString(await res.text(), 'text/html');
+      // older pages open with a note about the article itself instead of an answer: use their description
+      let points = [...page.querySelectorAll('.short li')].map((li) => (li.getAttribute('data-' + lang) || li.textContent).trim()).filter((x) => !/до того, как мы начали|before we (started|began)|开始.{0,12}之前/i.test(x)).slice(0, 3);
+      if (!points.length) { const m = page.querySelector('meta[name="description"]'); if (m && !/до того, как мы начали|before we (started|began)/i.test(m.content)) points = [m.content]; }
+      card.appendChild(el('div', 'xpat-from', points.length ? t.from : t.older));
+      const ul = el('ul'); points.forEach((p) => ul.appendChild(el('li', '', p.replace(/<[^>]+>/g, '')))); card.appendChild(ul);
+      card.appendChild(link('/' + found[1], t.full));
+    } else return false;
+
+    const bubble = el('div', 'xpat-msg bot'); bubble.appendChild(card);
+    if (window.speechSynthesis) {
+      const say = el('button', 'xpat-say', t.say); say.type = 'button';
+      say.addEventListener('click', () => {
+        if (speechSynthesis.speaking) { speechSynthesis.cancel(); say.textContent = t.say; return; }
+        const u = new SpeechSynthesisUtterance([...card.querySelectorAll('div:not(.xpat-from), li')].map((n) => n.textContent).join('. '));
+        u.lang = VOICE[lang] || 'en-US'; u.onend = () => { say.textContent = t.say; };
+        say.textContent = t.stop; speechSynthesis.speak(u);
+      });
+      bubble.appendChild(say);
+    }
+    const page = (document.title || '').split(' — ')[0];
+    const wa = el('a', 'xpat-more', t.more); wa.target = '_blank'; wa.rel = 'noopener';
+    wa.href = 'https://wa.me/' + XPAT4_CONFIG.GULNARA_WA + '?text=' + encodeURIComponent(getI18n().wa_greeting + ' (' + page + '):\n\n' + question);
+    bubble.appendChild(wa);
+    msgs.appendChild(bubble);
+    // show the start of the answer, not its end
+    msgs.scrollTop = bubble.offsetTop - msgs.offsetTop - 8;
+    return true;
+  }
+
+  const VOICE = { ru: 'ru-RU', en: 'en-US', zh: 'zh-CN' };
+  const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (Rec) {
+    const mic = el('button'); mic.id = 'xpat-mic'; mic.type = 'button';
+    mic.setAttribute('aria-label', faqT().mic); mic.title = faqT().mic;
+    mic.innerHTML = '<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+    sendBtn.parentNode.insertBefore(mic, sendBtn);
+    let rec = null, noted = false;
+    mic.addEventListener('click', () => {
+      if (rec) { rec.stop(); return; }
+      if (!noted) { noted = true; addMsg(faqT().micNote, 'bot'); }
+      rec = new Rec(); rec.lang = VOICE[getLang()] || 'en-US'; rec.interimResults = false;
+      rec.onresult = (e) => { input.value = e.results[0][0].transcript; sendMsg(); };
+      rec.onend = rec.onerror = () => { rec = null; mic.classList.remove('on'); };
+      mic.classList.add('on'); rec.start();
+    });
   }
 
   function handleEscalate(summary, message) {
