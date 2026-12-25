@@ -859,7 +859,33 @@ XPAT4.SEARCH_I18N = {
     if (w.length > 5) return w.replace(/(ing|ed|es|s)$/, '');
     return w;
   };
-  const tokens = (q) => norm(q).split(/\s+/).filter((w) => w.length >= 2).map(stem);
+  // Words visitors type that differ from the words on the pages. Page text in the index is Russian,
+  // so English words point to Russian stems. Key: start of the typed word; value: what to look for.
+  const SYN = [
+    ['симк|simcard', 'сим карт|сим-карт|sim|мобильн'],
+    ['депорт|deport|выдвор', 'выдвор|депорт|запрет на въезд|entry ban'],
+    ['job|vacanc|вакан', 'вакан|job|разрешение на работу|work permit'],
+    ['teach|преподав', 'преподав|учител|teach'],
+    ['police|полиц|милиц', 'police|полиц|милиц'],
+    ['embass|consul|посольств|консульств', 'посольств|консульств'],
+    ['lost|stolen|потер|утер|украл', 'потер|утер|утрат|lost'],
+    ['passport', 'паспорт|passport'],
+    ['pharmac|medicine|аптек|лекарств', 'аптек|лекарств|pharmac'],
+    ['pet$|pets$|dog|cat$|cats$|собак|кошк|питом', 'животн'],
+    ['alcohol|алкогол', 'алкогол|alcohol'],
+    ['halal|халал', 'халал|halal'],
+    ['apostil|апостил', 'апостил|apostil'],
+    ['translat|перевест|переводчик', 'перевод|translat'],
+    ['trek|hik|треккинг|поход', 'треккинг|поход|горы|ала арч|ала-арч'],
+    ['hostel|hotel|хостел|гостиниц|отель', 'хостел|гостиниц|hostel|hotel'],
+    ['touris|туриз', 'туриз|турист|touris'],
+    ['hiv|вич', 'вич-|hiv'],
+    ['safe|безопасн', 'безопасн|safety'],
+    ['cash|наличн|вывоз', 'наличн|вывоз|вывез|cash'],
+    ['money|денег|деньг', 'денег|деньг|наличн|money']
+  ].map(([k, v]) => [new RegExp('^(' + k + ')'), v.split('|')]);
+  const variants = (w) => { const g = SYN.find(([re]) => re.test(w)); return g ? g[1] : [stem(w)]; };
+  const tokens = (q) => norm(q).split(/\s+/).filter((w) => w.length >= 2).map(variants);
 
   function load() {
     if (index) return Promise.resolve(index);
@@ -881,10 +907,11 @@ XPAT4.SEARCH_I18N = {
       let score = 0, hit = 0;
       for (const t of ts) {
         let s = 0;
-        if (x._t.includes(t)) s += 10;
-        if (x._h.includes(t)) s += 4;
-        if (x._d.includes(t)) s += 3;
-        if (x._b.includes(t)) s += 1 + Math.min(3, (x._b.split(t).length - 1) * 0.3);
+        const has = (f) => t.some((v) => f.includes(v));
+        if (has(x._t)) s += 10;
+        if (has(x._h)) s += 4;
+        if (has(x._d)) s += 3;
+        if (has(x._b)) s += 1 + Math.min(3, t.reduce((n, v) => n + x._b.split(v).length - 1, 0) * 0.3);
         if (s) hit++;
         score += s;
       }
@@ -899,7 +926,7 @@ XPAT4.SEARCH_I18N = {
   }
 
   function snippet(x, q) {
-    const ts = tokens(q);
+    const ts = tokens(q).flat();
     const text = x.b || x.d || '';
     const low = norm(text);
     let at = -1;
@@ -1052,7 +1079,7 @@ XPAT4.SEARCH_I18N = {
     s.textContent = `
       .tg-invite { display:flex; gap:20px; align-items:center; justify-content:space-between; flex-wrap:wrap; box-sizing:border-box; }
       .tg-invite-band { max-width:1100px; margin:48px auto 0; padding:28px 32px; background:#14679c; color:#ffffff; }
-      .tg-invite-card { margin:0 0 24px; padding:20px 22px; border:1px solid rgba(20,103,156,.35); background:rgba(20,103,156,.06); color:#10273d; }
+      .tg-invite-card { margin:24px 0; padding:20px 22px; border:1px solid rgba(20,103,156,.35); background:rgba(20,103,156,.06); color:#10273d; }
       .tg-invite-body { flex:1 1 380px; min-width:0; }
       .tg-invite-title { display:flex; align-items:center; gap:10px; font-family:'Onest',system-ui,sans-serif; font-size:24px; line-height:1.2; margin:0 0 6px; }
       .tg-invite-card .tg-invite-title { font-size:21px; color:#14679c; }
@@ -1103,7 +1130,16 @@ XPAT4.SEARCH_I18N = {
       const card = document.createElement('aside');
       card.className = 'tg-invite tg-invite-card';
       card.setAttribute('aria-label', 'Telegram');
-      feed.parentNode.insertBefore(card, feed);
+      // the card sits under the third news item; the list is re-drawn on load and on filter clicks
+      const list = document.getElementById('own-news');
+      if (list) {
+        const place = () => {
+          const before = list.querySelectorAll(':scope > article')[3] || null;
+          if (card.parentNode !== list || card.nextElementSibling !== before) list.insertBefore(card, before);
+        };
+        place();
+        new MutationObserver(place).observe(list, { childList: true });
+      } else feed.parentNode.insertBefore(card, feed);
     }
     document.querySelectorAll('.tg-invite').forEach((el) => { el.innerHTML = html(); });
   }
