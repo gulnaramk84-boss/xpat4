@@ -1,0 +1,116 @@
+{
+  "slug": "open-bank-account-kyrgyzstan-step-by-step",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "living",
+  "title": {
+    "ru": "Как иностранцу открыть счёт в банке Кыргызстана",
+    "en": "How a foreigner opens a bank account in Kyrgyzstan"
+  },
+  "summary": {
+    "ru": "Какие документы взять, что спросить в отделении и что учесть из-за санкций.",
+    "en": "What to bring, what to ask at the branch and what sanctions change."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Что взять с собой",
+        "en": "What to bring"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Паспорт.",
+          "en": "Your passport."
+        },
+        {
+          "ru": "Документ о законности пребывания в стране: регистрация или вид на жительство.",
+          "en": "Proof that you are in the country legally: registration or a residence permit."
+        },
+        {
+          "ru": "Если паспорт на иностранном языке, перевод, заверенный бюро переводов.",
+          "en": "If your passport is in a foreign language, a translation certified by a translation bureau."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Так указано в перечне Бакай Банка. У другого банка список может отличаться, поэтому позвоните заранее. Если ваша страна освобождена от регистрации на определённый срок, банк это учитывает: спросите, чем подтвердить дату въезда.",
+        "en": "This is Bakai Bank’s list. Another bank may ask for something different, so call first. If your nationality is exempt from registration for a period, the bank takes that into account: ask how to prove your entry date."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что спросить в отделении",
+        "en": "What to ask at the branch"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Открывают ли счёт гражданам вашей страны и сколько длится проверка.",
+          "en": "Whether they open accounts for your nationality and how long the check takes."
+        },
+        {
+          "ru": "Стоимость карты и годового обслуживания, комиссии за снятие.",
+          "en": "Card price, annual fee and withdrawal charges."
+        },
+        {
+          "ru": "Приходят ли и уходят ли переводы в нужную вам страну и в какой валюте.",
+          "en": "Whether transfers to and from your country work, and in which currency."
+        },
+        {
+          "ru": "Что нужно для поступлений из-за рубежа: договор, инвойс.",
+          "en": "What they want for incoming money from abroad: a contract, an invoice."
+        }
+      ]
+    },
+    {
+      "h2": {
+        "ru": "Санкции",
+        "en": "Sanctions"
+      }
+    },
+    {
+      "p": {
+        "ru": "В декабре 2026 года Евросоюз внёс MBANK в санкционный список. По словам банка, под ограничения попадают переводы в Европу и оплата картой в странах ЕС, а расчёты внутри страны работают. Если вам нужны платежи с Европой, спросите об этом любой банк до открытия счёта.",
+        "en": "In December 2026 the EU put MBANK on its sanctions list. According to the bank, transfers to Europe and card payments in EU countries are affected, while payments inside Kyrgyzstan work. If you need to pay to or from Europe, ask any bank about it before you open the account."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Бакай Банк: перечень документов для открытия счёта иностранным гражданам",
+      "url": "https://bakai.kg/media/%D0%94%D0%BB%D1%8F_%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D1%8F_%D0%B1%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D1%87%D0%B5%D1%82%D0%B0_%D1%84%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%BC_%D0%BB%D0%B8%D1%86%D0%B0%D0%BC__%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC_%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D0%B0%D0%BC.pdf"
+    },
+    {
+      "title": "Kaktus.media: Евросоюз включил MBANK в пакет ограничений",
+      "url": "https://kaktus.media/doc/558700_evrosouz_vkluchil_mbank_v_paket_ogranicheniy_ne_nazvav_prichin._chto_zaiavili_v_banke.html"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Переписали: оставили только то, что подтверждено источниками.",
+      "en": "Rewritten: we kept only what the sources confirm."
+    }
+  ],
+  "short": [
+    {
+      "ru": "Нужны паспорт и документ о законности пребывания в стране. Так указано в перечне Бакай Банка; в другом банке список может отличаться.",
+      "en": "You need your passport and a document showing your stay is legal. This is Bakai Bank’s list; other banks may ask differently.",
+      "zh": "需要护照和合法停留证明。这是Bakai银行的清单，其他银行的要求可能不同。"
+    },
+    {
+      "ru": "Если паспорт на иностранном языке, нужен перевод, заверенный бюро переводов.",
+      "en": "If the passport is in a foreign language, bring a translation certified by a translation agency.",
+      "zh": "如护照为外文，需提供翻译机构认证的译本。"
+    },
+    {
+      "ru": "Тем, кто освобождён от регистрации на срок по своему гражданству, банк учитывает это освобождение: уточните в отделении, чем подтвердить въезд.",
+      "en": "If your citizenship frees you from registration for a period, the bank takes that into account: ask the branch how to prove your date of entry.",
+      "zh": "如您的国籍在一定期限内免于登记，银行会予以考虑：请向网点确认用什么证明入境日期。"
+    }
+  ]
+}

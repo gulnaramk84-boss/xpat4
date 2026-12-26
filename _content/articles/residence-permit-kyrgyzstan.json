@@ -1,0 +1,142 @@
+{
+  "slug": "residence-permit-kyrgyzstan",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "residence",
+  "title": {
+    "ru": "Вид на жительство в Кыргызстане: кто может получить и куда обращаться",
+    "en": "Residence permit in Kyrgyzstan: who can get one and where to apply"
+  },
+  "summary": {
+    "ru": "Основания и сроки временного ВНЖ по закону, путь к постоянному, что меняется с января 2027 года.",
+    "en": "Legal grounds and terms of a temporary permit, the route to permanent status, and what changes in January 2027."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Временный вид на жительство",
+        "en": "Temporary residence permit"
+      }
+    },
+    {
+      "p": {
+        "ru": "Его могут выдать тому, кто приехал больше чем на шесть месяцев и имеет легальный источник дохода. Оснований три:",
+        "en": "It can be issued to someone who came for more than six months and has a legal source of income. There are three grounds:"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "работа по трудовому договору, вместе с разрешением на работу;",
+          "en": "work under an employment contract, together with a work permit;"
+        },
+        {
+          "ru": "учёба, по ходатайству учебного заведения;",
+          "en": "study, on the request of the educational institution;"
+        },
+        {
+          "ru": "инвестиции, по ходатайству уполномоченного органа по инвестициям.",
+          "en": "investment, on the request of the authorised investment agency."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Срок: не больше года с ежегодным продлением, в пределах пяти лет, либо на срок трудового договора или учебной программы. Такой вид на жительство могут получить и члены семьи.",
+        "en": "Term: up to one year, renewed yearly, within five years, or for the length of the employment contract or study programme. Family members can get the permit too."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Постоянное проживание и статус иммигранта",
+        "en": "Permanent residence and immigrant status"
+      }
+    },
+    {
+      "p": {
+        "ru": "Постоянный вид на жительство дают после получения статуса иммигранта. Преимущественное право на этот статус есть у этнических кыргызов, родителей, супругов и несовершеннолетних детей граждан Кыргызстана и иммигрантов, а также у некоторых других категорий из статьи 33 закона.",
+        "en": "A permanent permit follows immigrant status. Ethnic Kyrgyz, the parents, spouses and minor children of Kyrgyz citizens and of immigrants, and some other groups listed in Article 33 of the law have priority for that status."
+      }
+    },
+    {
+      "p": {
+        "ru": "К ходатайству об иммиграции прикладывают нотариально заверенные копии паспорта и свидетельства о рождении, справку о составе семьи и копию свидетельства о браке, справки о доходе, медицинском освидетельствовании и отсутствии судимости.",
+        "en": "An immigration application needs notarised copies of your passport and birth certificate, a family composition certificate and marriage certificate copy, proof of income, a medical certificate and a police clearance."
+      }
+    },
+    {
+      "p": {
+        "ru": "Откажут, например, если человек находится в стране незаконно, не может содержать себя и семью или под запретом на въезд. После отказа в виде на жительство повторно можно обращаться через год.",
+        "en": "Grounds for refusal include being in the country illegally, being unable to support yourself and your family, or being under an entry ban. After a refusal you can apply again in a year."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Граждане России и других стран ЕАЭС",
+        "en": "Citizens of Russia and other EAEU states"
+      }
+    },
+    {
+      "p": {
+        "ru": "Отдельного порядка ВНЖ для россиян в этих статьях закона нет. Для работы гражданам стран ЕАЭС разрешение не нужно, подробности в материале [о гражданах ЕАЭС](/eaeu-citizens-kyrgyzstan).",
+        "en": "These articles set no separate residence procedure for Russians. EAEU citizens need no work permit; see our page on [EAEU citizens](/eaeu-citizens-kyrgyzstan)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Сколько стоит, как выглядит и куда идти",
+        "en": "Fee, format and where to go"
+      }
+    },
+    {
+      "p": {
+        "ru": "Размер пошлины, срок рассмотрения и вид самого документа в этих статьях закона не названы. Спросите их при подаче и попросите квитанцию. На практике список документов может быть шире, чем в законе.",
+        "en": "These articles give no fee, processing time or description of the document itself. Ask when you file and get a receipt. In practice the list of documents can be longer than the law says."
+      }
+    },
+    {
+      "p": {
+        "ru": "С 1 января 2027 года видами на жительство занимается Министерство труда, социального обеспечения и миграции. Что [меняется с января](/changes-for-foreigners-kyrgyzstan-january-2027), мы собрали отдельно.",
+        "en": "From 1 January 2027 residence permits are handled by the Ministry of Labour, Social Security and Migration. See [what changes in January](/changes-for-foreigners-kyrgyzstan-january-2027)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Закон КР «О внешней миграции» № 61, ст. 26, 32–34 (Минюст)",
+      "url": "https://cbd.minjust.gov.kg/4-332/edition/53537/ru"
+    },
+    {
+      "title": "24.kg: Кабмин меняет правила для иностранцев (департамент по миграции)",
+      "url": "https://24.kg/article/ot-grazhdanstva-do-trudoustrojstva-inostrancev-kabmin-menyaet-pravila"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Переписали: оставили только то, что подтверждено источниками.",
+      "en": "Rewritten: we kept only what the sources confirm."
+    }
+  ],
+  "short": [
+    {
+      "ru": "Временный ВНЖ выдают тем, кто приехал больше чем на 6 месяцев и имеет легальный доход: для работы по трудовому договору (вместе с разрешением на работу), учёбы или инвестиций. Его могут получить и члены семьи.",
+      "en": "A temporary residence permit is for people who come for more than 6 months and have a legal income: for work under an employment contract (with a work permit), study or investment. Family members can get it too.",
+      "zh": "临时居留许可面向停留超过6个月且有合法生活来源的人：凭劳动合同工作（同时需工作许可）、学习或投资。家庭成员也可办理。"
+    },
+    {
+      "ru": "Срок: не больше года с ежегодным продлением, всего до 5 лет, либо на срок трудового договора или учёбы.",
+      "en": "Term: up to one year, renewed yearly for no more than 5 years in total, or the length of the employment contract or study.",
+      "zh": "期限：不超过一年，每年续期，累计最长5年；或按劳动合同、学习计划的期限。"
+    },
+    {
+      "ru": "Постоянный ВНЖ дают тем, кто живёт в стране больше 5 лет и получил статус иммигранта. У супруга гражданина Кыргызстана есть преимущественное право на этот статус.",
+      "en": "A permanent permit is for people who have been in the country for more than 5 years and hold immigrant status. A spouse of a Kyrgyz citizen has priority for that status.",
+      "zh": "长期居留许可面向在该国居住超过5年并取得移民身份的人。吉尔吉斯公民的配偶在取得该身份上享有优先权。"
+    },
+    {
+      "ru": "С 1 января 2027 года видами на жительство занимается Минтруда. На практике список документов может быть шире, чем в законе.",
+      "en": "From 1 January 2027 the Labour Ministry handles residence permits. In practice the document list can be longer than the law says."
+    }
+  ]
+}

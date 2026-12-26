@@ -1,0 +1,106 @@
+{
+  "slug": "tax-foreigners-kyrgyzstan",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "residence",
+  "title": {
+    "ru": "Налоги для иностранцев в Кыргызстане",
+    "en": "Taxes for foreigners in Kyrgyzstan"
+  },
+  "summary": {
+    "ru": "Резидентство, подоходный налог, единый налог, НДС и продажа жилья по Налоговому кодексу.",
+    "en": "Tax residency, income tax, the single tax, VAT and selling a home under the Tax Code."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Кто резидент и с каких доходов платит",
+        "en": "Who is resident and what is taxed"
+      }
+    },
+    {
+      "p": {
+        "ru": "Налоговый резидент тот, кто находится в Кыргызстане 183 дня и больше за любые 12 месяцев подряд (ст. 24). Резидент с видом на жительство или статусом кайрылмана платит и с доходов из-за границы. Резидент без них и нерезидент платят только с доходов из источников в Кыргызстане (ст. 186).",
+        "en": "You are tax resident if you spend 183 days or more in Kyrgyzstan in any 12 months in a row (Art. 24). A resident with a residence permit or kairylman status is also taxed on foreign income. A resident without them, and a non-resident, are taxed only on income from Kyrgyz sources (Art. 186)."
+      }
+    },
+    {
+      "p": {
+        "ru": "Считается ли источником в Кыргызстане удалённая работа на иностранного работодателя, мы не проверили: спросите налогового консультанта.",
+        "en": "We have not checked whether remote work for a foreign employer counts as a Kyrgyz source: ask a tax adviser."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Ставки",
+        "en": "Rates"
+      }
+    },
+    {
+      "p": {
+        "ru": "Подоходный налог 10% (ст. 197). Для некоторых работников ниже: 5% в преференциальных приграничных сёлах и у резидентов Парка высоких технологий и Парка креативных индустрий, 1% в швейной и текстильной отрасли до 1 января 2030 года.",
+        "en": "Income tax is 10% (Art. 197). Some employees pay less: 5% in preferential border settlements and for residents of the High Technology Park and the Creative Industries Park, and 1% in sewing and textiles until 1 January 2030."
+      }
+    },
+    {
+      "p": {
+        "ru": "Малый бизнес может платить единый налог с выручки вместо налога на прибыль, НДС на облагаемые поставки и налога с продаж (ст. 423). Услуги: 4% при безналичной оплате и 6% при наличной. Разработка ПО вне Парка высоких технологий: 2% и 4%. Розница до 50 миллионов сомов: 0,5%.",
+        "en": "A small business can pay a single tax on turnover instead of profit tax, VAT on taxable supplies and sales tax (Art. 423). Services: 4% on non-cash and 6% on cash payments. Software outside the High Technology Park: 2% and 4%. Retail up to 50 million som: 0.5%."
+      }
+    },
+    {
+      "p": {
+        "ru": "На общем режиме НДС составляет 12% (ст. 254), регистрация по нему идёт вместе с налоговой регистрацией (ст. 255).",
+        "en": "Under the general regime VAT is 12% (Art. 254) and you are registered for it with your tax registration (Art. 255)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Продажа жилья",
+        "en": "Selling a home"
+      }
+    },
+    {
+      "p": {
+        "ru": "Если вы владели жильём больше года с регистрации права, налога с продажи нет, кроме жилья в курортно-рекреационных зонах (ст. 191, ч. 6). Иначе облагается разница между выручкой и расходами на покупку, строительство и ремонт (ст. 189).",
+        "en": "If you owned the home for more than a year from registration of title, the sale is not taxed, except in resort and recreation zones (Art. 191, part 6). Otherwise tax is due on the sale price less purchase, construction and repair costs (Art. 189)."
+      }
+    },
+    {
+      "p": {
+        "ru": "Чтобы платить и отчитываться, нужен ПИН: [как его получить](/pin-inn-foreigner-kyrgyzstan-2026). Про ИП есть [отдельный гайд](/open-sole-proprietor-foreigner-kyrgyzstan-2026).",
+        "en": "To pay and file you need a PIN: [how to get one](/pin-inn-foreigner-kyrgyzstan-2026). See also our [guide to sole proprietorship](/open-sole-proprietor-foreigner-kyrgyzstan-2026)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Налоговый кодекс КР № 3, ст. 24, 186, 189, 191, 197, 254, 255, 423 (Минюст)",
+      "url": "https://cbd.minjust.gov.kg/3-39/edition/57656/ru"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Переписали: оставили только то, что подтверждено источниками.",
+      "en": "Rewritten: we kept only what the sources confirm."
+    }
+  ],
+  "short": [
+    {
+      "ru": "Налоговый резидент: тот, кто находится в Кыргызстане 183 дня и больше за любые 12 месяцев подряд.",
+      "en": "You are tax resident if you spend 183 days or more in Kyrgyzstan within any 12 consecutive months.",
+      "zh": "在任意连续12个月内于吉尔吉斯斯坦停留183天及以上即为税务居民。"
+    },
+    {
+      "ru": "Подоходный налог 10%, для некоторых категорий работников ниже.",
+      "en": "Personal income tax is 10%, lower for some groups of employees.",
+      "zh": "个人所得税为10%，部分类别的员工适用更低税率。"
+    },
+    {
+      "ru": "Без ВНЖ или статуса кайрылмана налогом облагаются только доходы из источников в Кыргызстане, даже если вы резидент.",
+      "en": "Without a residence permit or kairylman status only income from Kyrgyz sources is taxed, even if you are resident.",
+      "zh": "如无居留许可或“回归同胞”身份，即使是税务居民，也仅对来源于吉尔吉斯斯坦的收入征税。"
+    }
+  ]
+}

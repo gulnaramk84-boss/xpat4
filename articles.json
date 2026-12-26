@@ -42,6 +42,51 @@
     "sources": 6
   },
   {
+    "slug": "residence-permit-kyrgyzstan",
+    "date": "2026-12-26",
+    "category": "residence",
+    "title_ru": "Вид на жительство в Кыргызстане: кто может получить и куда обращаться",
+    "title_en": "Residence permit in Kyrgyzstan: who can get one and where to apply",
+    "summary_ru": "Основания и сроки временного ВНЖ по закону, путь к постоянному, что меняется с января 2027 года.",
+    "summary_en": "Legal grounds and terms of a temporary permit, the route to permanent status, and what changes in January 2027."
+  },
+  {
+    "slug": "open-bank-account-kyrgyzstan-step-by-step",
+    "date": "2026-12-26",
+    "category": "living",
+    "title_ru": "Как иностранцу открыть счёт в банке Кыргызстана",
+    "title_en": "How a foreigner opens a bank account in Kyrgyzstan",
+    "summary_ru": "Какие документы взять, что спросить в отделении и что учесть из-за санкций.",
+    "summary_en": "What to bring, what to ask at the branch and what sanctions change."
+  },
+  {
+    "slug": "tax-foreigners-kyrgyzstan",
+    "date": "2026-12-26",
+    "category": "residence",
+    "title_ru": "Налоги для иностранцев в Кыргызстане",
+    "title_en": "Taxes for foreigners in Kyrgyzstan",
+    "summary_ru": "Резидентство, подоходный налог, единый налог, НДС и продажа жилья по Налоговому кодексу.",
+    "summary_en": "Tax residency, income tax, the single tax, VAT and selling a home under the Tax Code."
+  },
+  {
+    "slug": "marriage-kyrgyzstan-foreigner",
+    "date": "2026-12-26",
+    "category": "residence",
+    "title_ru": "Брак с иностранцем в Кыргызстане: как зарегистрировать и что это даёт",
+    "title_en": "Marrying in Kyrgyzstan as a foreigner: how to register and what it gives you",
+    "summary_ru": "ЗАГС, сроки, документы из вашей страны, медсправка и право на проживание.",
+    "summary_en": "The registry office, timing, documents from home, the medical certificate and residence rights."
+  },
+  {
+    "slug": "rent-apartment-bishkek",
+    "date": "2026-12-26",
+    "category": "living",
+    "title_ru": "Аренда квартиры в Бишкеке: цены, договор и регистрация",
+    "title_en": "Renting a flat in Bishkek: prices, contract and registration",
+    "summary_ru": "Какие цены называют сейчас, что проверить у хозяина и как не остаться без регистрации.",
+    "summary_en": "Current price estimates, what to check with the landlord and how not to lose your registration."
+  },
+  {
     "slug": "drive-in-kyrgyzstan-foreign-licence-2026",
     "date": "2026-12-21",
     "category": "living",

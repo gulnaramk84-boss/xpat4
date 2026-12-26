@@ -1,0 +1,98 @@
+{
+  "slug": "marriage-kyrgyzstan-foreigner",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "residence",
+  "title": {
+    "ru": "Брак с иностранцем в Кыргызстане: как зарегистрировать и что это даёт",
+    "en": "Marrying in Kyrgyzstan as a foreigner: how to register and what it gives you"
+  },
+  "summary": {
+    "ru": "ЗАГС, сроки, документы из вашей страны, медсправка и право на проживание.",
+    "en": "The registry office, timing, documents from home, the medical certificate and residence rights."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Как регистрируют брак",
+        "en": "How a marriage is registered"
+      }
+    },
+    {
+      "p": {
+        "ru": "Брак регистрируют в органе ЗАГС. Оба приходят лично, регистрация через месяц после подачи заявления. По уважительной причине этот срок могут сократить или продлить не более чем на месяц.",
+        "en": "Marriage is registered at the civil registry office (ZAGS). Both people attend in person, one month after applying. For a valid reason the month can be shortened or extended by up to one more month."
+      }
+    },
+    {
+      "p": {
+        "ru": "Условия брака для иностранца определяет закон его страны, при этом действуют запреты кыргызского Семейного кодекса, например на брак того, кто уже женат или замужем. Поэтому сначала спросите в ЗАГСе, какой документ из вашей страны нужен и как его заверить: обычно речь о справке, что вы не состоите в браке, с апостилем или легализацией и переводом.",
+        "en": "The law of your own country sets your conditions for marriage, while the bans in the Kyrgyz Family Code still apply, for example on someone already married. So first ask the registry which document from your country it needs and how to certify it: usually proof that you are not married, with an apostille or legalisation and a translation."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Медицинская справка",
+        "en": "Medical certificate"
+      }
+    },
+    {
+      "p": {
+        "ru": "По кодексу обследование добровольное и бесплатное. Но на практике без справки часто отказывают, поэтому пройдите его заранее.",
+        "en": "Under the Code the examination is voluntary and free. In practice applications without the certificate are often refused, so get it in advance."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что брак даёт",
+        "en": "What marriage gives you"
+      }
+    },
+    {
+      "p": {
+        "ru": "Брак сам по себе не выдаёт вид на жительство. Супруг гражданина Кыргызстана пользуется преимущественным правом на статус иммигранта, с которого начинается постоянное проживание (ст. 33 закона «О внешней миграции»). Подробнее в статье [о виде на жительство](/residence-permit-kyrgyzstan). До оформления документов визу и регистрацию нужно держать действующими.",
+        "en": "Marriage does not by itself give you a residence permit. The spouse of a Kyrgyz citizen has priority for immigrant status, which leads to permanent residence (Art. 33 of the Law on External Migration). See our [residence permit page](/residence-permit-kyrgyzstan). Until your papers are done, keep your visa and registration valid."
+      }
+    },
+    {
+      "p": {
+        "ru": "Чтобы брак признали дома, обычно нужны апостиль на свидетельстве и перевод. Требования уточните в консульстве своей страны.",
+        "en": "For the marriage to be recognised at home you usually need an apostille on the certificate and a translation. Check the requirements with your consulate."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Семейный кодекс КР, ст. 12, 15, 16, 163 (Минюст)",
+      "url": "https://cbd.minjust.gov.kg/3-21/edition/36036/ru"
+    },
+    {
+      "title": "Закон КР «О внешней миграции» № 61, ст. 26, 32–34 (Минюст)",
+      "url": "https://cbd.minjust.gov.kg/4-332/edition/53537/ru"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Переписали: оставили только то, что подтверждено источниками.",
+      "en": "Rewritten: we kept only what the sources confirm."
+    }
+  ],
+  "short": [
+    {
+      "ru": "Брак регистрируют в органе ЗАГС, лично обоими, через месяц после подачи заявления. По уважительной причине срок могут сократить или продлить не более чем на месяц.",
+      "en": "Marriage is registered at the civil registry office, with both of you present, one month after you apply. For good reason the period can be shortened, or extended by up to a month.",
+      "zh": "结婚须双方亲自到民事登记机关办理，提交申请一个月后登记。有正当理由可缩短期限，或最多延长一个月。"
+    },
+    {
+      "ru": "Условия брака для иностранца определяет закон его страны, при этом действуют запреты кыргызского кодекса (например, уже зарегистрированный брак). Поэтому спросите в ЗАГСе, какой документ из вашей страны нужен.",
+      "en": "A foreigner’s conditions for marriage follow the law of their own country, plus the Kyrgyz bans (for example, an existing marriage). Ask the registry which document from your country they need.",
+      "zh": "外国人的结婚条件适用其本国法律，同时须遵守吉尔吉斯法典的禁止性规定（如已有婚姻）。请向登记机关确认需要本国哪种文件。"
+    },
+    {
+      "ru": "По кодексу медицинское обследование добровольное и бесплатное. Но на практике без справки о нём часто отказывают, поэтому пройдите его заранее.",
+      "en": "Under the Family Code the medical examination is voluntary and free. In practice, though, applications are often refused without the certificate, so get it in advance.",
+      "zh": "根据《家庭法典》，婚前体检自愿且免费。但实际办理中，没有体检证明常常被拒，建议提前办好。"
+    }
+  ]
+}

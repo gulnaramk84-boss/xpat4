@@ -117,11 +117,12 @@ const jsonld = JSON.stringify({
 const g = art.guide || null;
 const guides = fs.existsSync(path.join(root, 'articles.json')) ? JSON.parse(read(path.join(root, 'articles.json'))).filter((a) => a.guide && a.slug !== slug).concat(g ? [{ slug, guide: g, title_ru: plain(title.ru), title_en: plain(title.en), title_zh: title.zh ? plain(title.zh) : '' }] : []).sort((a, b) => a.guide.num - b.guide.num) : [];
 const nextG = g ? guides.find((a) => a.guide.num > g.num) || guides[0] : null;
-const shortBox = (g && g.short && g.short.length)
+const shortList = (g && g.short) || art.short;
+const shortBox = (shortList && shortList.length)
   ? `  <div class="short">
     <div class="short-title" data-ru="Коротко" data-en="In short" data-zh="要点">Коротко</div>
     <ul>
-${g.short.map((s) => '      ' + el('li', s)).join('\n')}
+${shortList.map((s) => '      ' + el('li', s)).join('\n')}
     </ul>
   </div>`
   : '';
