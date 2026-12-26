@@ -130,29 +130,24 @@
     },
     {
       "h2": {
-        "ru": "Чего в открытых источниках нет",
-        "en": "What the open sources do not say",
-        "zh": "公开来源没有说明的内容"
+        "ru": "Нужно ли разрешение при вашем гражданстве",
+        "en": "Do you need a permit with your passport?",
+        "zh": "您的国籍是否需要许可"
       }
     },
     {
-      "ul": [
-        {
-          "ru": "Обычных, не льготных сборов за единое разрешение. Льготные тарифы для швейной отрасли действовали до 1 ноября 2026 года.",
-          "en": "Regular, non-preferential fees for the single permit. Preferential rates for the garment industry ran until 1 November 2026.",
-          "zh": "统一许可的常规（非优惠）收费。服装业的优惠费率有效至2026年11月1日。"
-        },
-        {
-          "ru": "Полного списка документов и срока действия разрешения.",
-          "en": "The full document list and the permit validity period.",
-          "zh": "完整的文件清单和许可的有效期。"
-        },
-        {
-          "ru": "Что требуется гражданам стран ЕАЭС: в прочитанных нами материалах об этом ничего нет.",
-          "en": "What EAEU citizens need: the materials we read say nothing about it.",
-          "zh": "欧亚经济联盟公民需要什么：我们查阅的材料中没有提到。"
-        }
-      ]
+      "p": {
+        "ru": "Гражданам Армении, Беларуси, Казахстана и России разрешение на работу не нужно по статье 97 Договора о ЕАЭС. Узбекистан, Таджикистан и Бангладеш в ЕАЭС не входят, поэтому для них действует общий порядок. Отдельных льгот для этих стран в прочитанных нами материалах нет.",
+        "en": "Citizens of Armenia, Belarus, Kazakhstan and Russia need no work permit under Article 97 of the EAEU Treaty. Uzbekistan, Tajikistan and Bangladesh are not in the EAEU, so the general rules apply to their citizens. The material we read names no special exemption for them.",
+        "zh": "根据欧亚经济联盟条约第97条，亚美尼亚、白俄罗斯、哈萨克斯坦和俄罗斯公民无需工作许可。乌兹别克斯坦、塔吉克斯坦和孟加拉国不是联盟成员，其公民适用一般规定。"
+      }
+    },
+    {
+      "p": {
+        "ru": "Обычные сборы за единое разрешение, полный список документов и срок оформления в открытых источниках не названы: спросите их при подаче.",
+        "en": "Open sources do not give the standard fee, the full document list or the processing time: ask when you file.",
+        "zh": "公开资料未给出一般收费、完整材料清单和办理时间，请在提交时询问。"
+      }
     },
     {
       "h2": {
@@ -209,9 +204,19 @@
     {
       "title": "24.kg: Документы для иностранцев начнут оформлять через частный сервисный центр (18.12.2026)",
       "url": "https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr"
+    },
+    {
+      "title": "Договор о ЕАЭС, ст. 97",
+      "url": "https://docs.eaeunion.org/documents/236/8429/"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Добавили, кому разрешение не нужно.",
+      "en": "Added who needs no permit.",
+      "zh": "补充了无需许可的人员。"
+    },
     {
       "date": "2026-12-26",
       "ru": "Добавили постановление № 826: оформление через сервисный центр «ВизаПоинт Глобал» в 2027 году.",

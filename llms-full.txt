@@ -292,11 +292,11 @@ Article 431 of the Code of Offences lists the work permit among the documents a 
 
 The employer is liable too, as the Interior Ministry pointed out in 2025. We did not find employer fine amounts in the sources we read.
 
-### What the open sources do not say
+### Do you need a permit with your passport?
 
-- Regular, non-preferential fees for the single permit. Preferential rates for the garment industry ran until 1 November 2026.
-- The full document list and the permit validity period.
-- What EAEU citizens need: the materials we read say nothing about it.
+Citizens of Armenia, Belarus, Kazakhstan and Russia need no work permit under Article 97 of the EAEU Treaty. Uzbekistan, Tajikistan and Bangladesh are not in the EAEU, so the general rules apply to their citizens. The material we read names no special exemption for them.
+
+Open sources do not give the standard fee, the full document list or the processing time: ask when you file.
 
 ### What to do
 
@@ -312,6 +312,7 @@ Sources:
 - Economist.kg: работодателям сняли ограничение в 20% (02.06.2025): https://economist.kg/ekonomika/2025/06/02/rabotodatieliam-v-kyrghyzstanie-sniali-oghranichieniie-v-20-po-chislu-inostrannykh-rabotnikov/
 - Кодекс КР о правонарушениях № 128, статьи 430 и 431 (база Минюста): https://cbd.minjust.gov.kg/112306/edition/1247867/ru
 - 24.kg: Документы для иностранцев начнут оформлять через частный сервисный центр (18.12.2026): https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr
+- Договор о ЕАЭС, ст. 97: https://docs.eaeunion.org/documents/236/8429/
 
 ---
 
@@ -3199,6 +3200,103 @@ Sources:
 - Economist.kg: Резидент-карты в 2027 году будет оформлять частная компания (18.12.2026): https://economist.kg/society/2026/12/18/rezident-karty-dlia-inostrantsev-v-2027-godu-budet-oformliat-chastnaia-kompaniia/
 - Economist.kg: производственный календарь 2027: https://economist.kg/exclusive/2026/12/03/proizvodstvennyy-kalendar-kyrgyzstan-2027/
 - 24.kg: интернет-покупки по новым правилам с 1 января 2027 года: https://24.kg/article/internet-pokupki-po-novym-pravilam-chto-izmenitsya-s-1-yanvarya-2027-goda
+
+---
+
+## Is Kyrgyzstan safe for foreigners?
+
+URL: https://xpat4.org/en/is-kyrgyzstan-safe-for-foreigners-2026  
+Russian: https://xpat4.org/is-kyrgyzstan-safe-for-foreigners-2026  
+Last checked: 2026-12-26
+  
+Status of the rules described: in_force
+
+Pickpockets, protests, carrying your passport, the mountains and emergency numbers, based on UK government advice.
+
+Situation: I am going to Kyrgyzstan and want to know what can go wrong
+Who it is for: For visitors and people moving here.
+
+Short answer:
+- The main risks are pickpockets and street theft, fast-changing mountain weather and the roads.
+- Carry your passport or a notarised copy.
+- Stay away from demonstrations.
+
+The UK Foreign Office advice lists specific risks and asks for the same kind of care you would take at home. Here are the main points and what they mean on the ground.
+
+### In town
+
+Bag-snatching and mugging happen in Bishkek. Take extra care at bazaars, above all Osh Bazaar, and at currency exchanges. At night use a pre-arranged taxi, do not flash cash and be wary of insistent strangers.
+
+In bars and clubs, keep your drink in sight.
+
+### Protests and politics
+
+Demonstrations are frequent. Most are peaceful but can turn violent quickly. In May 2024, 41 people were injured in Bishkek in violence against South Asian workers and students. Follow local news and avoid crowds.
+
+### Rules people get caught on
+
+- You must carry your passport or a notarised copy.
+- Drinking in public is banned.
+- Bringing in e-cigarettes and vape liquids is illegal.
+- Do not photograph or fly drones near military sites, border posts or police stations.
+- Drug offences carry long prison terms.
+
+### Mountains and roads
+
+Avalanches, landslides and rockfalls are real risks, snow can fall even in summer and coverage is patchy. Do not trek alone, tell someone when you will be back and get insurance that covers altitude. Mountain rescue: +996 312 651 404.
+
+Power cuts happen in winter. Keep a power bank charged and check how your home is heated.
+
+See also insurance (https://xpat4.org/insurance-kyrgyzstan-expats) and healthcare in Bishkek (https://xpat4.org/healthcare-bishkek-expats).
+
+Sources:
+- GOV.UK: Kyrgyzstan travel advice, Safety and security: https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security
+
+---
+
+## Jobs and teaching in Kyrgyzstan for foreigners
+
+URL: https://xpat4.org/en/jobs-teaching-kyrgyzstan-foreigners-2026  
+Russian: https://xpat4.org/jobs-teaching-kyrgyzstan-foreigners-2026  
+Last checked: 2026-12-26
+  
+Status of the rules described: in_force
+
+Where to look, when you need a work permit and what to check before you move.
+
+Situation: I am looking for a job or want to teach English in Kyrgyzstan
+Who it is for: For foreign nationals.
+
+Short answer:
+- Get the job offer first, then the permit and visa.
+- EAEU citizens need no work permit.
+- Do not pay for a “guaranteed job”.
+
+Most foreigners first get an offer from an employer and then the permit. The employer takes part, so ask about it in the very first conversation.
+
+### Where to look
+
+Teaching posts come from international schools, language centres and universities in Bishkek and Osh, and from boards such as tefl.com and teachaway.com. General vacancies are on job sites. You can also write directly to international schools (https://xpat4.org/international-schools-bishkek).
+
+### Work permit
+
+Working without a permit risks a fine under Article 431 of the Code of Offences, and expulsion if an order is ignored. Citizens of Armenia, Belarus, Kazakhstan and Russia work without one under the EAEU Treaty. Others, including Uzbek and Tajik citizens, need documents: see the work permit guide (https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026).
+
+From 2027 single permits and resident cards go through a service centre (https://xpat4.org/changes-for-foreigners-kyrgyzstan-january-2027). Allow extra time for the transition.
+
+### Check before you accept
+
+- A written contract with the role, pay, currency and start date.
+- Who files and pays for the permit and visa.
+- Whether housing, insurance and flights are included.
+- Whether the company is in the Ministry of Justice register (https://xpat4.org/find-company-kyrgyzstan-minjust-register-2026).
+
+More: what to check before accepting an offer (https://xpat4.org/job-offer-foreigner-kyrgyzstan-2026).
+
+Sources:
+- Договор о ЕАЭС, ст. 97: https://docs.eaeunion.org/documents/236/8429/
+- Кодекс о правонарушениях № 128, ст. 431 (Минюст): https://cbd.minjust.gov.kg/112306/edition/1247867/ru
+- 24.kg: оформление разрешений через сервисный центр (18.12.2026): https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr
 
 ---
 

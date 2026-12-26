@@ -1,0 +1,146 @@
+{
+  "slug": "is-kyrgyzstan-safe-for-foreigners-2026",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "living",
+  "title": {
+    "ru": "Безопасно ли в Кыргызстане: что учесть иностранцу",
+    "en": "Is Kyrgyzstan safe for foreigners?"
+  },
+  "summary": {
+    "ru": "Карманные кражи, митинги, паспорт с собой, горы и телефоны помощи. По советам британского МИД и местным правилам.",
+    "en": "Pickpockets, protests, carrying your passport, the mountains and emergency numbers, based on UK government advice."
+  },
+  "blocks": [
+    {
+      "p": {
+        "ru": "Британский МИД не называет Кыргызстан местом, куда нельзя ехать из-за преступности, но советует обычную осторожность и перечисляет конкретные риски. Ниже главное из его страницы и то, что это значит на месте.",
+        "en": "The UK Foreign Office advice lists specific risks and asks for the same kind of care you would take at home. Here are the main points and what they mean on the ground."
+      }
+    },
+    {
+      "h2": {
+        "ru": "В городе",
+        "en": "In town"
+      }
+    },
+    {
+      "p": {
+        "ru": "В Бишкеке бывают уличные кражи и ограбления. Особенно внимательны будьте на базарах, прежде всего на Ошском, и у обменных пунктов. Вечером берите заранее заказанное такси, не показывайте крупные суммы и осторожнее с незнакомцами, которые настойчиво предлагают помощь.",
+        "en": "Bag-snatching and mugging happen in Bishkek. Take extra care at bazaars, above all Osh Bazaar, and at currency exchanges. At night use a pre-arranged taxi, do not flash cash and be wary of insistent strangers."
+      }
+    },
+    {
+      "p": {
+        "ru": "В барах и клубах не оставляйте напиток без присмотра.",
+        "en": "In bars and clubs, keep your drink in sight."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Митинги и политика",
+        "en": "Protests and politics"
+      }
+    },
+    {
+      "p": {
+        "ru": "Демонстрации случаются регулярно, большинство мирные, но могут быстро стать опасными. В мае 2024 года в Бишкеке при нападениях на мигрантов из Южной Азии и студентов пострадал 41 человек. Следите за местными новостями и держитесь подальше от толпы.",
+        "en": "Demonstrations are frequent. Most are peaceful but can turn violent quickly. In May 2024, 41 people were injured in Bishkek in violence against South Asian workers and students. Follow local news and avoid crowds."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Правила, за которые наказывают",
+        "en": "Rules people get caught on"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Паспорт или нотариально заверенную копию нужно носить с собой.",
+          "en": "You must carry your passport or a notarised copy."
+        },
+        {
+          "ru": "Пить алкоголь в общественных местах запрещено.",
+          "en": "Drinking in public is banned."
+        },
+        {
+          "ru": "Электронные сигареты и жидкости ввозить нельзя.",
+          "en": "Bringing in e-cigarettes and vape liquids is illegal."
+        },
+        {
+          "ru": "Не снимайте военные объекты, пограничные пункты и отделы милиции, не запускайте рядом дрон.",
+          "en": "Do not photograph or fly drones near military sites, border posts or police stations."
+        },
+        {
+          "ru": "За наркотики грозят длительные сроки.",
+          "en": "Drug offences carry long prison terms."
+        }
+      ]
+    },
+    {
+      "h2": {
+        "ru": "Горы и дороги",
+        "en": "Mountains and roads"
+      }
+    },
+    {
+      "p": {
+        "ru": "В горах возможны лавины, оползни и камнепады, снег бывает даже летом, связь есть не везде. Не ходите в одиночку, скажите кому-то, когда вернётесь, и оформите страховку с высотой. Спасательная служба в горах: +996 312 651 404.",
+        "en": "Avalanches, landslides and rockfalls are real risks, snow can fall even in summer and coverage is patchy. Do not trek alone, tell someone when you will be back and get insurance that covers altitude. Mountain rescue: +996 312 651 404."
+      }
+    },
+    {
+      "p": {
+        "ru": "Зимой бывают отключения электричества. Держите заряженный повербанк и проверьте, чем греется ваше жильё.",
+        "en": "Power cuts happen in winter. Keep a power bank charged and check how your home is heated."
+      }
+    },
+    {
+      "p": {
+        "ru": "Про страховку и клиники есть отдельные материалы: [страхование](/insurance-kyrgyzstan-expats) и [медицина в Бишкеке](/healthcare-bishkek-expats).",
+        "en": "See also [insurance](/insurance-kyrgyzstan-expats) and [healthcare in Bishkek](/healthcare-bishkek-expats)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Kyrgyzstan travel advice, Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security"
+    }
+  ],
+  "guide": {
+    "num": 48,
+    "group": "life",
+    "status": "in_force",
+    "situation": {
+      "ru": "Я еду в Кыргызстан и хочу понять, что может пойти не так",
+      "en": "I am going to Kyrgyzstan and want to know what can go wrong"
+    },
+    "who": {
+      "ru": "Туристам и тем, кто переезжает.",
+      "en": "For visitors and people moving here."
+    },
+    "short": [
+      {
+        "ru": "Основные риски: карманные и уличные кражи, резкие перемены погоды в горах, дороги.",
+        "en": "The main risks are pickpockets and street theft, fast-changing mountain weather and the roads."
+      },
+      {
+        "ru": "Паспорт или его нотариальную копию носите с собой.",
+        "en": "Carry your passport or a notarised copy."
+      },
+      {
+        "ru": "Митинги обходите стороной.",
+        "en": "Stay away from demonstrations."
+      }
+    ]
+  },
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ]
+}

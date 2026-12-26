@@ -87,6 +87,82 @@
     "summary_en": "Current price estimates, what to check with the landlord and how not to lose your registration."
   },
   {
+    "slug": "is-kyrgyzstan-safe-for-foreigners-2026",
+    "date": "2026-12-26",
+    "category": "living",
+    "title_ru": "Безопасно ли в Кыргызстане: что учесть иностранцу",
+    "title_en": "Is Kyrgyzstan safe for foreigners?",
+    "summary_ru": "Карманные кражи, митинги, паспорт с собой, горы и телефоны помощи. По советам британского МИД и местным правилам.",
+    "summary_en": "Pickpockets, protests, carrying your passport, the mountains and emergency numbers, based on UK government advice.",
+    "guide": {
+      "num": 48,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я еду в Кыргызстан и хочу понять, что может пойти не так",
+        "en": "I am going to Kyrgyzstan and want to know what can go wrong"
+      },
+      "who": {
+        "ru": "Туристам и тем, кто переезжает.",
+        "en": "For visitors and people moving here."
+      },
+      "short": [
+        {
+          "ru": "Основные риски: карманные и уличные кражи, резкие перемены погоды в горах, дороги.",
+          "en": "The main risks are pickpockets and street theft, fast-changing mountain weather and the roads."
+        },
+        {
+          "ru": "Паспорт или его нотариальную копию носите с собой.",
+          "en": "Carry your passport or a notarised copy."
+        },
+        {
+          "ru": "Митинги обходите стороной.",
+          "en": "Stay away from demonstrations."
+        }
+      ]
+    },
+    "checked": "2026-12-26",
+    "sources": 1
+  },
+  {
+    "slug": "jobs-teaching-kyrgyzstan-foreigners-2026",
+    "date": "2026-12-26",
+    "category": "work",
+    "title_ru": "Работа и преподавание в Кыргызстане для иностранцев",
+    "title_en": "Jobs and teaching in Kyrgyzstan for foreigners",
+    "summary_ru": "Где искать вакансии, когда нужно разрешение на работу и что проверить до переезда.",
+    "summary_en": "Where to look, when you need a work permit and what to check before you move.",
+    "guide": {
+      "num": 49,
+      "group": "work",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я ищу работу или хочу преподавать английский в Кыргызстане",
+        "en": "I am looking for a job or want to teach English in Kyrgyzstan"
+      },
+      "who": {
+        "ru": "Иностранцам без кыргызского гражданства.",
+        "en": "For foreign nationals."
+      },
+      "short": [
+        {
+          "ru": "Сначала предложение о работе, потом разрешение и виза.",
+          "en": "Get the job offer first, then the permit and visa."
+        },
+        {
+          "ru": "Гражданам стран ЕАЭС разрешение на работу не нужно.",
+          "en": "EAEU citizens need no work permit."
+        },
+        {
+          "ru": "Не платите за «гарантированное трудоустройство».",
+          "en": "Do not pay for a “guaranteed job”."
+        }
+      ]
+    },
+    "checked": "2026-12-26",
+    "sources": 3
+  },
+  {
     "slug": "drive-in-kyrgyzstan-foreign-licence-2026",
     "date": "2026-12-21",
     "category": "living",
@@ -1883,7 +1959,7 @@
       ]
     },
     "checked": "2026-12-26",
-    "sources": 8
+    "sources": 9
   },
   {
     "slug": "land-under-foreigner-property-2026",

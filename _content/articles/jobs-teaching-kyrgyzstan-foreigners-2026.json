@@ -1,0 +1,132 @@
+{
+  "slug": "jobs-teaching-kyrgyzstan-foreigners-2026",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "work",
+  "title": {
+    "ru": "Работа и преподавание в Кыргызстане для иностранцев",
+    "en": "Jobs and teaching in Kyrgyzstan for foreigners"
+  },
+  "summary": {
+    "ru": "Где искать вакансии, когда нужно разрешение на работу и что проверить до переезда.",
+    "en": "Where to look, when you need a work permit and what to check before you move."
+  },
+  "blocks": [
+    {
+      "p": {
+        "ru": "Большинство иностранцев сначала получают предложение от работодателя, а затем оформляют разрешение. Работодатель участвует в оформлении, поэтому спросите об этом на первом же разговоре.",
+        "en": "Most foreigners first get an offer from an employer and then the permit. The employer takes part, so ask about it in the very first conversation."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Где искать",
+        "en": "Where to look"
+      }
+    },
+    {
+      "p": {
+        "ru": "Преподавательские вакансии публикуют международные школы, языковые центры и университеты в Бишкеке и Оше, а также сайты вроде tefl.com и teachaway.com. Общие вакансии есть на сайтах по поиску работы. Напишите напрямую в [международные школы](/international-schools-bishkek).",
+        "en": "Teaching posts come from international schools, language centres and universities in Bishkek and Osh, and from boards such as tefl.com and teachaway.com. General vacancies are on job sites. You can also write directly to [international schools](/international-schools-bishkek)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Разрешение на работу",
+        "en": "Work permit"
+      }
+    },
+    {
+      "p": {
+        "ru": "Работа без разрешения грозит штрафом по статье 431 Кодекса о правонарушениях, а при невыполнении предписания выдворением. Граждане Армении, Беларуси, Казахстана и России работают без разрешения по Договору о ЕАЭС. Остальным, включая граждан Узбекистана и Таджикистана, нужны документы: подробности в [гайде о разрешении](/work-permit-foreigners-kyrgyzstan-2026).",
+        "en": "Working without a permit risks a fine under Article 431 of the Code of Offences, and expulsion if an order is ignored. Citizens of Armenia, Belarus, Kazakhstan and Russia work without one under the EAEU Treaty. Others, including Uzbek and Tajik citizens, need documents: see the [work permit guide](/work-permit-foreigners-kyrgyzstan-2026)."
+      }
+    },
+    {
+      "p": {
+        "ru": "С 2027 года единое разрешение и резидент-карты будут оформлять через [сервисный центр](/changes-for-foreigners-kyrgyzstan-january-2027). Закладывайте время на переходный период.",
+        "en": "From 2027 single permits and resident cards go through a [service centre](/changes-for-foreigners-kyrgyzstan-january-2027). Allow extra time for the transition."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Проверьте до согласия",
+        "en": "Check before you accept"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Письменный договор с должностью, зарплатой, валютой и датой начала.",
+          "en": "A written contract with the role, pay, currency and start date."
+        },
+        {
+          "ru": "Кто оформляет и оплачивает разрешение и визу.",
+          "en": "Who files and pays for the permit and visa."
+        },
+        {
+          "ru": "Жильё, страховка, дорога: включены или нет.",
+          "en": "Whether housing, insurance and flights are included."
+        },
+        {
+          "ru": "Есть ли компания в [реестре Минюста](/find-company-kyrgyzstan-minjust-register-2026).",
+          "en": "Whether the company is in the [Ministry of Justice register](/find-company-kyrgyzstan-minjust-register-2026)."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Подробнее о проверке предложения: [что проверить до согласия](/job-offer-foreigner-kyrgyzstan-2026).",
+        "en": "More: [what to check before accepting an offer](/job-offer-foreigner-kyrgyzstan-2026)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Договор о ЕАЭС, ст. 97",
+      "url": "https://docs.eaeunion.org/documents/236/8429/"
+    },
+    {
+      "title": "Кодекс о правонарушениях № 128, ст. 431 (Минюст)",
+      "url": "https://cbd.minjust.gov.kg/112306/edition/1247867/ru"
+    },
+    {
+      "title": "24.kg: оформление разрешений через сервисный центр (18.12.2026)",
+      "url": "https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr"
+    }
+  ],
+  "guide": {
+    "num": 49,
+    "group": "work",
+    "status": "in_force",
+    "situation": {
+      "ru": "Я ищу работу или хочу преподавать английский в Кыргызстане",
+      "en": "I am looking for a job or want to teach English in Kyrgyzstan"
+    },
+    "who": {
+      "ru": "Иностранцам без кыргызского гражданства.",
+      "en": "For foreign nationals."
+    },
+    "short": [
+      {
+        "ru": "Сначала предложение о работе, потом разрешение и виза.",
+        "en": "Get the job offer first, then the permit and visa."
+      },
+      {
+        "ru": "Гражданам стран ЕАЭС разрешение на работу не нужно.",
+        "en": "EAEU citizens need no work permit."
+      },
+      {
+        "ru": "Не платите за «гарантированное трудоустройство».",
+        "en": "Do not pay for a “guaranteed job”."
+      }
+    ]
+  },
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ]
+}
