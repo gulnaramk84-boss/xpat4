@@ -513,7 +513,7 @@ Sources:
 
 URL: https://xpat4.org/en/heating-season-bishkek-2026  
 Russian: https://xpat4.org/heating-season-bishkek-2026  
-Last checked: 2026-12-16
+Last checked: 2026-12-26
   
 Status of the rules described: in_force
 
@@ -550,7 +550,7 @@ Note: While not every building is warm yet, some residents turn to electric heat
 
 ### Electric heaters and the peak-hour limit
 
-On December 4, 2026, local media reported that the national grid company had temporarily cut the power limit. For households it is now 3 kW instead of 5 kW. For residents of apartment buildings with no heating other than electricity it is 5 kW instead of 7 kW. The hours are 07:00 to 09:00 and 18:00 to 22:00. What counts is the appliances running at the same time. If you go over, the meter cuts the power and restores it once the load drops. A 2 kW kettle plus a 1.5 kW heater is already over 3 kW. The grid company's round-the-clock number is 105. No end date has been reported. There is one exception: on 15 December the energy minister told parliament that owners of homes heated by a heat pump can apply to the Energy Ministry or the grid company for a higher limit, set case by case, and that nobody will be turned down.
+On December 4, 2026, local media reported that the national grid company had temporarily cut the power limit. For households it is now 3 kW instead of 5 kW. For residents of apartment buildings with no heating other than electricity it is 5 kW instead of 7 kW. The hours are 07:00 to 09:00 and 18:00 to 22:00. What counts is the appliances running at the same time. If you go over, the meter cuts the power and restores it once the load drops. A 2 kW kettle plus a 1.5 kW heater is already over 3 kW. Outages can be reported around the clock on 105 (free), +996 772 00 12 09, +996 556 00 12 09 or by WhatsApp on +996 702 00 12 09. No end date has been reported. There is one exception: on 15 December the energy minister told parliament that owners of homes heated by a heat pump can apply to the Energy Ministry or the grid company for a higher limit, set case by case, and that nobody will be turned down.
 
 On 13 December the authorities asked people to cut back further: no kettle during the morning peak, no washing machine in the evening, and businesses to limit use from 18:00 to 22:00. NESK calls this a recommendation. The same day the mayor's office said the Bishkek power and heating plant was running at 450 MW, with 11 boilers and seven turbines and 241,000 tonnes of coal in stock.
 
@@ -561,6 +561,7 @@ Connections are being made in batches, and the city hall has already asked resid
 If you're renting, ask your landlord whether the building is connected and which management company services it. That's useful if you need to file a complaint about missing heat. What to check when renting a flat in Bishkek (https://xpat4.org/rent-apartment-bishkek).
 
 Sources:
+- 24.kg: в Бишкеке и Оше открыли дополнительные линии по электроснабжению (25 декабря 2026): https://24.kg/article/v-bishkeke-i-oshe-otkryli-dopolnitelnye-linii-po-voprosam-elektrosnabzheniya
 - Economist.kg: отопительный сезон в Бишкеке начнётся 28 октября (26 октября 2026): https://economist.kg/enierghietika/2026/10/26/otopitelnyy-sezon-bishkek-28-10-2026/
 - Economist.kg: 80% домов подключили к отоплению к утру 29 октября: https://economist.kg/enierghietika/2026/10/29/bishkek-otoplenie-80-procentov-2026/
 - Economist.kg: в Бишкеке к теплу подключили 1870 домов: https://economist.kg/enierghietika/2026/10/30/bishkek-otoplenie-1870-domov-2026/
@@ -3306,6 +3307,12 @@ Sources:
 
 ## Latest news for foreigners in Kyrgyzstan
 
+### 2026-12-26: No power: where to call or message in Bishkek and Osh, outages on 27 and 28 December
+
+The Bishkek power distribution company has warned of possible cuts in parts of the city on 27 and 28 December, at various times between 09:00 and 17:00. The company and Kaktus.media list the streets, so check your address in advance. If your power is off, the energy companies take calls around the clock: 105 (free), +996 772 00 12 09, +996 556 00 12 09, and a WhatsApp chatbot on +996 702 00 12 09. Bishkek city hall also takes reports on 1850 or by WhatsApp on 0554 18 21 85.
+
+Link: https://xpat4.org/en/news#n-62 · Source: 24.kg https://24.kg/article/v-bishkeke-i-oshe-otkryli-dopolnitelnye-linii-po-voprosam-elektrosnabzheniya
+
 ### 2026-12-25: Winter power: peak hours are 06:00–10:00 and 17:00–23:00, homes are to be cut last
 
 On 24 December President Sadyr Japarov published a preliminary schedule for saving electricity. From 06:00 to 10:00 and 17:00 to 23:00 households get priority, while factories and shops are told to use less. Under the president's instruction, homes are to be cut only after other measures are exhausted, with advance notice where possible. Planned outages still happen: check the next day's list for your street, or call the power companies on 1209 or 105. Run heavy appliances between 10:00 and 17:00 if you can.
@@ -3449,9 +3456,3 @@ Link: https://xpat4.org/en/news#n-39 · Source: 24.kg https://24.kg/en/article/w
 From 30 November to 6 December Kyrgyzstan recorded 22,695 cases of acute respiratory infections and flu, 33.5% more than the week before. That is 1.9 times fewer than in the same week of 2025. Children under 14 make up 68.7% of cases. Flu vaccination continues across the country.
 
 Link: https://xpat4.org/en/news#n-38 · Source: 24.kg https://24.kg/en/article/over-22000-cases-of-arvi-reported-in-kyrgyzstan-in-one-week
-
-### 2026-12-07: Kyrgyzstan and Nigeria establish diplomatic relations
-
-On 5 December in Doha the foreign ministers of the two countries signed a joint communiqué establishing diplomatic relations. Both sides said they want to develop ties and cooperation in international organisations. The report says nothing about changes to visa rules for Nigerian citizens: a visa is still required, and our guide for Nigerian citizens explains how to get it.
-
-Link: https://xpat4.org/en/news#n-37 · Source: 24.kg https://24.kg/en/article/kyrgyzstan-and-nigeria-establish-diplomatic-relations

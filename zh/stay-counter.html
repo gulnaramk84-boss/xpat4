@@ -352,16 +352,16 @@
     opts.sort(function (a, b) { return a.last - b.last || a.n.localeCompare(b.n, L); });
     opts.forEach(function (o) { var op = document.createElement('option'); op.value = o.k; op.textContent = o.n; op.setAttribute('data-en', o.en); sel.appendChild(op); });
     try { var s = localStorage.getItem('xpat4-sc'); if (s) { s = JSON.parse(s); if (byKey[s.k]) { sel.value = s.k; if (s.d) entry.value = s.d; if (s.v) visa.value = s.v; } } } catch (e) {}
-    var want = new URLSearchParams(location.search).get('c');
+    var want = new URLSearchParams(location.search).get('c'); touched = !want;
     opts.forEach(function (o) { if (o.en === want) { sel.value = o.k; entry.value = today; visa.value = ''; } });
     calc();
   });
-  var last = {};
+  var last = {}, touched = true;
   function row(k, v, small) { return '<div class="sc-row"><div class="k">' + k + '</div><div class="v">' + v + (small ? '<small>' + small + '</small>' : '') + '</div></div>'; }
   function calc() {
     var g = byKey[sel.value];
     if (!g) { out.classList.remove('show'); usedWrap.style.display = ''; return; }
-    try { localStorage.setItem('xpat4-sc', JSON.stringify({ k: sel.value, d: entry.value, v: visa.value })); } catch (e) {}
+    try { if (touched) localStorage.setItem('xpat4-sc', JSON.stringify({ k: sel.value, d: entry.value, v: visa.value })); } catch (e) {}
     usedWrap.style.display = g.win ? '' : 'none';
     if (g.win) usedLabel.textContent = t.usedLabel.replace('{n}', g.win);
     var h = '';
@@ -403,7 +403,7 @@
   }
   var visa = document.getElementById('sc-visa');
   visa.addEventListener('input', calc);
-  sel.addEventListener('change', calc); entry.addEventListener('input', calc); used.addEventListener('input', calc);
+  [sel, entry, used, visa].forEach(function (x) { x.addEventListener('input', function () { touched = true; }, true); x.addEventListener('change', function () { touched = true; }, true); }); sel.addEventListener('change', calc); entry.addEventListener('input', calc); used.addEventListener('input', calc);
   out.addEventListener('click', function (e) { if (e.target.id === 'sc-ics') ics(); });
 })();
 </script>
