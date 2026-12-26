@@ -196,7 +196,7 @@ Sources:
 
 URL: https://xpat4.org/en/temporary-rules-foreigners-kyrgyzstan-2026  
 Russian: https://xpat4.org/temporary-rules-foreigners-kyrgyzstan-2026  
-Last checked: 2026-11-25
+Last checked: 2026-12-26
   
 Status of the rules described: soon
 
@@ -225,6 +225,8 @@ The government was given two months to bring its own decisions in line with the 
 
 On 23 November 2026 the president signed a second decree, No. 395. It sets the dates: a trial regime runs from 1 January to 31 December 2027, and the Labour Ministry carries out all these functions, plus control over foreign workers, through a new migration department. Until the department is fully running, the current offices keep issuing documents, and the decree says services must not stop. The ministry is to assess the regime by 1 July 2027.
 
+Cabinet resolution No. 826 of 16 December 2026: in 2027 single permits and resident cards will be handled through a service centre run by a private company, VisaPoint Global, with a separate service fee. The fee and the address have not been announced. Everything changing in January is on one page (https://xpat4.org/changes-for-foreigners-kyrgyzstan-january-2027).
+
 Note: We found no announcement of where and from what day the new department will accept documents. We also found no document extending the Foreign Ministry's temporary procedure past 31 December 2026. If you file in December or January, check with the Foreign Ministry or the Labour Ministry where to bring your papers.
 
 ### What else changed under the same decree
@@ -245,6 +247,7 @@ Sources:
 - Economist.kg: Миграция на новых условиях — указ № 395 от 23 ноября 2026 года (24.11.2026): https://economist.kg/society/2026/11/24/migratsiya-novye-pravila-2027/
 - 24.kg: В Кыргызстане создают новый департамент по вопросам миграции (25.11.2026): https://24.kg/article/v-kyrgyzstane-sozdayut-novyj-departament-po-voprosam-migracii
 - Akchabar: The Cabinet of Ministers has updated the fees for exit visas in cases of overstaying (12 мая 2026): https://www.akchabar.kg/en/news/kabmin-obnovil-stavki-sborov-za-viezdnie-vizi-pri-narushenii-srokov-prebivaniya-vqmcntutcktsvnuk
+- 24.kg: Документы для иностранцев начнут оформлять через частный сервисный центр (18.12.2026): https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr
 
 ---
 
@@ -252,7 +255,7 @@ Sources:
 
 URL: https://xpat4.org/en/work-permit-foreigners-kyrgyzstan-2026  
 Russian: https://xpat4.org/work-permit-foreigners-kyrgyzstan-2026  
-Last checked: 2026-11-25
+Last checked: 2026-12-26
   
 Status of the rules described: soon
 
@@ -276,6 +279,8 @@ A temporary regulation runs until 31 December 2026: the Ministry of Foreign Affa
 On 28 September 2026 the president signed a decree: functions on the single permit and the resident card move from the Foreign Ministry to the Ministry of Labour, Social Welfare and Migration, which is setting up a migration department. The government was given two months to bring its decisions into line. The publication did not name the date from which documents should go to the new body.
 
 Decree No. 395 came out on 23 November 2026. From 1 January to 31 December 2027 the Labour Ministry, under a trial regime, issues the single permit and resident cards and controls the hiring of foreign workers. Until the new department is fully running, the current offices keep issuing documents. The Cabinet is told to revise how foreign-worker quotas are allocated and to work out employer guarantee deposits, which would pay for expelling people who break migration rules. The reports give no deposit amounts.
+
+Cabinet resolution No. 826 of 16 December 2026: in 2027 single permits and resident cards will be handled through a service centre run by a private company, VisaPoint Global, with a separate service fee. The fee and the address have not been announced. Everything changing in January is on one page (https://xpat4.org/changes-for-foreigners-kyrgyzstan-january-2027).
 
 ### What was lifted
 
@@ -306,6 +311,7 @@ Sources:
 - Economist.kg: льготы швейникам и новые визы (26.07.2026): https://economist.kg/biznes/2026/07/26/visy-inostrancam/
 - Economist.kg: работодателям сняли ограничение в 20% (02.06.2025): https://economist.kg/ekonomika/2025/06/02/rabotodatieliam-v-kyrghyzstanie-sniali-oghranichieniie-v-20-po-chislu-inostrannykh-rabotnikov/
 - Кодекс КР о правонарушениях № 128, статьи 430 и 431 (база Минюста): https://cbd.minjust.gov.kg/112306/edition/1247867/ru
+- 24.kg: Документы для иностранцев начнут оформлять через частный сервисный центр (18.12.2026): https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr
 
 ---
 
@@ -3134,6 +3140,65 @@ Sources:
 - Kaktus.media: изменён порядок безвизового пребывания для граждан 55 стран (31.12.2025): https://kaktus.media/doc/538103_v_kyrgyzstane_izmenen_poriadok_bezvizovogo_prebyvaniia_dlia_grajdan_55_stran.html
 - Economist.kg: в Кыргызстане изменили порядок регистрации иностранных граждан (21.09.2026): https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/
 - For.kg (Sputnik.kg): регистрация иностранных граждан — сроки, документы, штрафы (23.09.2026): https://www.for.kg/news-929892-ru.html
+
+---
+
+## Kyrgyzstan from 1 January 2027: what changes for foreigners
+
+URL: https://xpat4.org/en/changes-for-foreigners-kyrgyzstan-january-2027  
+Russian: https://xpat4.org/changes-for-foreigners-kyrgyzstan-january-2027  
+Last checked: 2026-12-26
+  
+Status of the rules described: soon
+
+Registration, residence and work permits move to the Labour Ministry, and the single permit and resident cards will be handled through a VisaPoint Global service centre. Visas stay with the Foreign Ministry.
+
+Situation: I need documents in late December or January
+Who it is for: For foreigners dealing with registration, residence permits, work permits or resident cards.
+
+Short answer:
+- From 1 January 2027 the Labour Ministry runs registration, residence and work permits, on a one-year trial.
+- Single permits and resident cards go through a VisaPoint Global centre, with a separate service fee.
+- Visas stay with the Foreign Ministry.
+- The centre's address and the fee are not announced yet. 1 to 7 January are days off.
+
+### Who is in charge of what
+
+Decree No. 395 of 23 November 2026 starts a trial regime for the whole of 2027. Migration matters move to the Ministry of Labour, Social Security and Migration, which has set up a separate department.
+
+- The department at the Labour Ministry: registration of stay and residence, residence permits, single permits, resident cards, foreign-worker quotas and citizenship applications.
+- The Foreign Ministry: visas. Its agency E-Diplomat takes the applications.
+
+### Single permit and resident card through a service centre
+
+Cabinet resolution No. 826 of 16 December starts a pilot for 2027: single permits and resident cards will be filed and collected through a service centre run by a private company, VisaPoint Global, under an outsourcing contract with the Labour Ministry.
+
+You will pay twice: the usual state fees set by law, and a separate service fee to the company. The resolution does not name the fee. If the pilot is judged a success, the centre may become permanent.
+
+Note: The centre's address, opening hours and first filing day have not been announced yet. We will add them to this page when they are. Do not pay middlemen who already quote you the service fee.
+
+### If you need documents right now
+
+- Until 31 December the Foreign Ministry handles visas, single permits and resident cards under the temporary procedure.
+- In January, ask the Labour Ministry where documents are accepted before you go. The decree says services must not stop: until the department is fully running, the current offices keep working.
+- Registration still follows the procedure in force since 23 September. See the guide on registering after you rent (https://xpat4.org/register-after-renting-bishkek-2026).
+- Check when your visa ends and set reminders in My dates (https://xpat4.org/stay-counter).
+
+### Days off at the start of the year
+
+1 to 7 January are non-working days. On a five-day week, work resumes on 8 January, and 9 and 10 January are the weekend. 27 January is an extra day off for the presidential election. If a document of yours runs out in those days, deal with it before the end of December.
+
+### Other January changes
+
+The Eurasian Economic Union plans new rules for parcels from foreign online shops: a 200-euro threshold and a 5% duty on the full price of goods above it. Separately, from 7 January the EU bans transactions with Kyrgyz crypto services.
+
+Sources:
+- Economist.kg: Миграция на новых условиях, указ № 395 (24.11.2026): https://economist.kg/society/2026/11/24/migratsiya-novye-pravila-2027/
+- 24.kg: От гражданства до трудоустройства иностранцев. Кабмин меняет правила: https://24.kg/article/ot-grazhdanstva-do-trudoustrojstva-inostrancev-kabmin-menyaet-pravila
+- 24.kg: Документы для иностранцев начнут оформлять через частный сервисный центр (18.12.2026): https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr
+- Economist.kg: Резидент-карты в 2027 году будет оформлять частная компания (18.12.2026): https://economist.kg/society/2026/12/18/rezident-karty-dlia-inostrantsev-v-2027-godu-budet-oformliat-chastnaia-kompaniia/
+- Economist.kg: производственный календарь 2027: https://economist.kg/exclusive/2026/12/03/proizvodstvennyy-kalendar-kyrgyzstan-2027/
+- 24.kg: интернет-покупки по новым правилам с 1 января 2027 года: https://24.kg/article/internet-pokupki-po-novym-pravilam-chto-izmenitsya-s-1-yanvarya-2027-goda
 
 ---
 

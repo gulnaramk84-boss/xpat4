@@ -1,7 +1,7 @@
 {
   "slug": "work-permit-foreigners-kyrgyzstan-2026",
   "date": "2026-11-19",
-  "checked": "2026-11-25",
+  "checked": "2026-12-26",
   "category": "work",
   "title": {
     "ru": "Хочу работать в Кыргызстане: кто выдаёт разрешение и что известно о правилах",
@@ -84,6 +84,13 @@
         "ru": "23 ноября 2026 года вышел указ № 395. С 1 января по 31 декабря 2027 года Минтруда в режиме апробации оформляет единое разрешение и резидент-карты и контролирует привлечение иностранных работников. Пока новый департамент не заработал полностью, документы оформляют действующие органы. Кабмину поручили пересмотреть распределение квот на иностранную рабочую силу и проработать гарантийные взносы работодателей: из них будут оплачивать выдворение нарушителей. Сумм взносов в публикациях нет.",
         "en": "Decree No. 395 came out on 23 November 2026. From 1 January to 31 December 2027 the Labour Ministry, under a trial regime, issues the single permit and resident cards and controls the hiring of foreign workers. Until the new department is fully running, the current offices keep issuing documents. The Cabinet is told to revise how foreign-worker quotas are allocated and to work out employer guarantee deposits, which would pay for expelling people who break migration rules. The reports give no deposit amounts.",
         "zh": "2026年11月23日发布第395号总统令。2027年1月1日至12月31日，劳动部在试行制度下办理统一许可和居民卡，并监管外国劳动力的引进。在新的移民司全面运作之前，文件仍由现有机构办理。内阁受命修订外国劳动力配额的分配办法，并研究雇主保证金机制，用于支付对违反移民法者的驱逐费用。报道中没有保证金金额。"
+      }
+    },
+    {
+      "p": {
+        "ru": "Постановление кабмина № 826 от 16 декабря 2026 года: в 2027 году единое разрешение и резидент-карты будут оформлять через сервисный центр частной компании «ВизаПоинт Глобал», с отдельным сервисным сбором. Сумма сбора и адрес центра пока не объявлены. Всё, что меняется с января, собрано [на отдельной странице](/changes-for-foreigners-kyrgyzstan-january-2027).",
+        "en": "Cabinet resolution No. 826 of 16 December 2026: in 2027 single permits and resident cards will be handled through a service centre run by a private company, VisaPoint Global, with a separate service fee. The fee and the address have not been announced. Everything changing in January is [on one page](/changes-for-foreigners-kyrgyzstan-january-2027).",
+        "zh": "2026年12月16日内阁第826号决议：2027年统一许可和居民卡将通过私营公司“VisaPoint Global”的服务中心办理，另收服务费。费用金额和中心地址尚未公布。"
       }
     },
     {
@@ -198,9 +205,19 @@
       "title": "Кодекс КР о правонарушениях № 128, статьи 430 и 431 (база Минюста)",
       "url": "https://cbd.minjust.gov.kg/112306/edition/1247867/ru",
       "note": "официальный текст, сверено 19.11.2026"
+    },
+    {
+      "title": "24.kg: Документы для иностранцев начнут оформлять через частный сервисный центр (18.12.2026)",
+      "url": "https://24.kg/article/dokumenty-dlya-inostrancev-nachnut-oformlyat-cherez-chastnyj-servisnyj-centr"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Добавили постановление № 826: оформление через сервисный центр «ВизаПоинт Глобал» в 2027 году.",
+      "en": "Added resolution No. 826: filing through the VisaPoint Global service centre in 2027.",
+      "zh": "新增第826号决议：2027年通过VisaPoint Global服务中心办理。"
+    },
     {
       "date": "2026-11-25",
       "ru": "Добавили указ № 395: с 1 января 2027 года разрешения оформляет Минтруда в режиме апробации.",
