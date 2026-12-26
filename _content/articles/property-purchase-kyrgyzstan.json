@@ -1,0 +1,131 @@
+{
+  "slug": "property-purchase-kyrgyzstan",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "living",
+  "title": {
+    "ru": "Покупка недвижимости иностранцем в Кыргызстане: что можно и как проверить",
+    "en": "Buying property in Kyrgyzstan as a foreigner: what is allowed and what to check"
+  },
+  "summary": {
+    "ru": "Квартира и дом, земля под ними, проверка перед сделкой и налоги.",
+    "en": "Flats and houses, the land under them, checks before you pay and tax."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Что можно купить",
+        "en": "What you can buy"
+      }
+    },
+    {
+      "p": {
+        "ru": "Здания и помещения покупать можно. С землёй иначе: по статье 8 Земельного кодекса иностранцам её в собственность не предоставляют. Когда здание переходит к иностранцу от гражданина или компании КР, участок переходит ему в срочное пользование до 50 лет с продлением.",
+        "en": "You can buy buildings and premises. Land is different: under Article 8 of the Land Code it is not granted to foreigners as property. When a building passes from a Kyrgyz citizen or company to a foreigner, the plot passes into temporary use for up to 50 years, renewable."
+      }
+    },
+    {
+      "p": {
+        "ru": "Подробнее о доме с участком: [что будет с землёй](/foreigner-buying-house-land-kyrgyzstan-2027).",
+        "en": "More on houses with plots: [what happens to the land](/foreigner-buying-house-land-kyrgyzstan-2027)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Проверьте до денег",
+        "en": "Check before you pay"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Выписка из реестра прав на недвижимость: кто собственник, есть ли залог или арест.",
+          "en": "A registry extract: who owns it and whether there is a mortgage or arrest."
+        },
+        {
+          "ru": "Паспорт продавца и согласие супруга или совладельцев: что именно нужно, спросите у нотариуса.",
+          "en": "The seller’s ID and the consent of a spouse or co-owners: ask a notary what is needed."
+        },
+        {
+          "ru": "Правоустанавливающие документы на участок и его назначение.",
+          "en": "Title papers for the plot and its permitted use."
+        },
+        {
+          "ru": "Не приграничная ли территория: там участки иностранцам в пользование не дают, кроме исключений.",
+          "en": "Whether it is in a border area, where foreigners generally cannot get land use rights."
+        },
+        {
+          "ru": "Долги по коммунальным услугам и перепланировки.",
+          "en": "Utility debts and unapproved alterations."
+        }
+      ]
+    },
+    {
+      "p": {
+        "ru": "Расчёты делайте так, чтобы остался документ: сумма, валюта, дата и условия возврата задатка должны быть в письменном договоре.",
+        "en": "Pay in a way that leaves a record: the amount, currency, date and deposit refund terms belong in a written contract."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Налоги",
+        "en": "Tax"
+      }
+    },
+    {
+      "p": {
+        "ru": "Если вы владели жильём больше года с регистрации права, налога с продажи нет, кроме жилья в курортно-рекреационных зонах (ст. 191, ч. 6). Иначе облагается разница между выручкой и расходами (ст. 189). Доход физлица от сдачи в аренду облагается подоходным налогом 10% (ст. 197).",
+        "en": "If you owned the home for more than a year from registration, the sale is untaxed, except in resort and recreation zones (Art. 191(6)). Otherwise the gain is taxed (Art. 189). Rental income of an individual is taxed at 10% (Art. 197)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Наследование",
+        "en": "Inheritance"
+      }
+    },
+    {
+      "p": {
+        "ru": "Если иностранец получает участок по наследству, его нужно передать в срок: [подробнее](/foreigner-inherits-land-kyrgyzstan-2027).",
+        "en": "If a foreigner inherits a plot, it has to be transferred within a set time: [details](/foreigner-inherits-land-kyrgyzstan-2027)."
+      }
+    },
+    {
+      "note": {
+        "ru": "Это справка по открытым текстам, а не консультация по вашему случаю. Законы меняются: перед сделкой или переездом проверьте действующую редакцию.",
+        "en": "This is a summary of public texts, not advice on your case. Laws change: check the current version before you sign or move."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Земельный кодекс КР от 18.07.2025 № 149, ст. 8, 39, 41 (копия текста)",
+      "url": "https://www.cawater-info.net/bk/land_law/files/kg-c149-2025.pdf"
+    },
+    {
+      "title": "Налоговый кодекс КР № 3, ст. 24, 186, 189, 191, 197 (Минюст)",
+      "url": "https://cbd.minjust.gov.kg/3-39/edition/57656/ru"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ],
+  "short": [
+    {
+      "ru": "Дом или квартиру иностранец купить может.",
+      "en": "A foreigner can buy a house or a flat."
+    },
+    {
+      "ru": "Землю в собственность не получить: участок переходит во временное пользование до 50 лет с продлением.",
+      "en": "You do not get ownership of land: the plot passes into temporary use for up to 50 years, renewable."
+    },
+    {
+      "ru": "Не оформляйте имущество на чужое имя.",
+      "en": "Do not register property in someone else’s name."
+    }
+  ]
+}

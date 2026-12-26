@@ -1,0 +1,104 @@
+{
+  "slug": "russians-remote-work-taxes-kyrgyzstan-2027",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "residence",
+  "title": {
+    "ru": "Удалённая работа и ИП в Кыргызстане для россиян: резидентство и налоги",
+    "en": "Remote work and sole proprietorship in Kyrgyzstan for Russians: residency and tax"
+  },
+  "summary": {
+    "ru": "Когда вы становитесь налоговым резидентом КР, какие доходы облагаются и что проверить отдельно в России.",
+    "en": "When you become Kyrgyz tax resident, which income is taxed and what to check in Russia."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Резидентство в Кыргызстане",
+        "en": "Residency in Kyrgyzstan"
+      }
+    },
+    {
+      "p": {
+        "ru": "Налоговым резидентом признают того, кто находится в КР 183 дня и больше за любые 12 месяцев подряд (ст. 24 Налогового кодекса). Резидент с видом на жительство или статусом кайрылмана платит и с доходов из-за границы, без них только с доходов из источников в КР (ст. 186). Подоходный налог 10% (ст. 197).",
+        "en": "You are resident if you spend 183 days or more in Kyrgyzstan in any 12 months in a row (Art. 24). With a residence permit or kairylman status you also pay on foreign income; without them only on Kyrgyz-source income (Art. 186). Income tax is 10% (Art. 197)."
+      }
+    },
+    {
+      "p": {
+        "ru": "Является ли оплата за удалённую работу на иностранную компанию доходом из источника в КР, мы не проверили. От этого зависит сумма налога, поэтому спросите налогового консультанта.",
+        "en": "We have not checked whether pay from a foreign employer for remote work counts as Kyrgyz-source income. The amount of tax depends on it, so ask a tax adviser."
+      }
+    },
+    {
+      "h2": {
+        "ru": "ИП",
+        "en": "Sole proprietorship"
+      }
+    },
+    {
+      "p": {
+        "ru": "Как открыть и какие налоги платит ИП, разобрано в [отдельном гайде](/open-sole-proprietor-foreigner-kyrgyzstan-2026). Нужен [ПИН](/pin-inn-foreigner-kyrgyzstan-2026).",
+        "en": "See our [sole proprietorship guide](/open-sole-proprietor-foreigner-kyrgyzstan-2026). You need a [PIN](/pin-inn-foreigner-kyrgyzstan-2026)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что проверить в России",
+        "en": "What to check in Russia"
+      }
+    },
+    {
+      "p": {
+        "ru": "Переезд сам по себе не снимает обязанностей в России. Резидентство, уведомления о зарубежных счетах и налоги с российских доходов считаются по российским правилам, здесь мы их не разбираем. Уточните до отъезда у консультанта по российским налогам.",
+        "en": "Moving does not by itself end your duties in Russia. Residency, notices about foreign accounts and tax on Russian income follow Russian rules, which we do not cover. Ask a Russian tax adviser before you leave."
+      }
+    },
+    {
+      "note": {
+        "ru": "Это справка по открытым текстам, а не консультация по вашему случаю. Законы меняются: перед сделкой или переездом проверьте действующую редакцию.",
+        "en": "This is a summary of public texts, not advice on your case. Laws change: check the current version before you sign or move."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Налоговый кодекс КР № 3, ст. 24, 186, 189, 191, 197 (Минюст)",
+      "url": "https://cbd.minjust.gov.kg/3-39/edition/57656/ru"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ],
+  "guide": {
+    "num": 51,
+    "group": "work",
+    "status": "in_force",
+    "situation": {
+      "ru": "Работаю удалённо из Кыргызстана или открываю ИП",
+      "en": "I work remotely from Kyrgyzstan or open a sole proprietorship"
+    },
+    "who": {
+      "ru": "Россиянам, которые живут в КР и получают доход.",
+      "en": "Russians living in Kyrgyzstan with income."
+    },
+    "short": [
+      {
+        "ru": "Резидент КР: 183 дня и больше за любые 12 месяцев.",
+        "en": "Kyrgyz tax resident: 183 days or more in any 12 months."
+      },
+      {
+        "ru": "Без ВНЖ или статуса кайрылмана доходы из-за границы не облагаются.",
+        "en": "Without a residence permit or kairylman status, foreign income is not taxed."
+      },
+      {
+        "ru": "Налоги в России считаются по российским правилам, отдельно.",
+        "en": "Tax in Russia follows Russian rules, separately."
+      }
+    ]
+  }
+}

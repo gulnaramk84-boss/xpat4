@@ -1,0 +1,106 @@
+{
+  "slug": "foreigner-inherits-land-kyrgyzstan-2027",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "living",
+  "title": {
+    "ru": "Иностранец получил землю в Кыргызстане по наследству: что делать",
+    "en": "A foreigner inherits land in Kyrgyzstan: what to do"
+  },
+  "summary": {
+    "ru": "Срок на отчуждение участка по статье 39 Земельного кодекса и что будет, если его пропустить.",
+    "en": "The deadline to transfer an inherited plot under Article 39 of the Land Code and what happens if you miss it."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Срок",
+        "en": "The deadline"
+      }
+    },
+    {
+      "p": {
+        "ru": "Право на участок переходит по наследству по гражданскому законодательству. Если наследник иностранец, он обязан в течение года с момента возникновения права передать участок субъекту КР (ст. 39, ч. 2). Для иностранного гражданина со статусом соотечественника срок 10 лет (ч. 3).",
+        "en": "Land rights pass by inheritance under civil law. A foreign heir must transfer the plot to a Kyrgyz person or entity within one year of acquiring the right (Art. 39(2)). A foreign citizen with compatriot status has ten years (part 3)."
+      }
+    },
+    {
+      "p": {
+        "ru": "Если этого не сделать, участок отчуждают в порядке статьи 283 Гражданского кодекса (ч. 4 и 5). Для сельхозземли кодекс отсылает к тем же правилам.",
+        "en": "If you do not, the plot is disposed of under Article 283 of the Civil Code (parts 4 and 5). The same applies to farmland."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что делать",
+        "en": "What to do"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Оформите наследство у нотариуса в срок.",
+          "en": "Handle the inheritance with a notary in time."
+        },
+        {
+          "ru": "Запишите дату, когда возникло право на участок: от неё идёт год.",
+          "en": "Note the date your right arose: the year counts from it."
+        },
+        {
+          "ru": "Получите выписку из реестра и заранее ищите покупателя или кому передать.",
+          "en": "Get a registry extract and look for a buyer or recipient early."
+        },
+        {
+          "ru": "Дом на участке оцените отдельно: правила о земле не означают, что вы теряете здание.",
+          "en": "Treat the building separately: the land rule does not mean you lose the house."
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Это справка по открытым текстам, а не консультация по вашему случаю. Законы меняются: перед сделкой или переездом проверьте действующую редакцию.",
+        "en": "This is a summary of public texts, not advice on your case. Laws change: check the current version before you sign or move."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Земельный кодекс КР от 18.07.2025 № 149, ст. 8, 39, 41 (копия текста)",
+      "url": "https://www.cawater-info.net/bk/land_law/files/kg-c149-2025.pdf"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ],
+  "guide": {
+    "num": 53,
+    "group": "life",
+    "status": "in_force",
+    "situation": {
+      "ru": "Получил участок по наследству",
+      "en": "I inherited a plot"
+    },
+    "who": {
+      "ru": "Иностранным наследникам.",
+      "en": "Foreign heirs."
+    },
+    "short": [
+      {
+        "ru": "Участок нужно передать субъекту КР в течение года.",
+        "en": "The plot must be transferred to a Kyrgyz person or entity within one year."
+      },
+      {
+        "ru": "Для соотечественников с иностранным гражданством срок 10 лет.",
+        "en": "For compatriots with foreign citizenship the term is 10 years."
+      },
+      {
+        "ru": "Пропустите срок: отчуждение пойдёт по Гражданскому кодексу.",
+        "en": "Miss it and the transfer goes ahead under the Civil Code."
+      }
+    ]
+  }
+}

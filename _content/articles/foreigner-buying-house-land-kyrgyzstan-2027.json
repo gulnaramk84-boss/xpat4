@@ -1,0 +1,122 @@
+{
+  "slug": "foreigner-buying-house-land-kyrgyzstan-2027",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "living",
+  "title": {
+    "ru": "Иностранец покупает дом в Кыргызстане: что будет с землёй",
+    "en": "A foreigner buys a house in Kyrgyzstan: what happens to the land"
+  },
+  "summary": {
+    "ru": "Статья 8 Земельного кодекса: временное пользование, участки вне сёл и городов, приграничные территории, ипотека.",
+    "en": "Article 8 of the Land Code: temporary use, plots outside towns and villages, border areas and mortgages."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Главное правило",
+        "en": "The main rule"
+      }
+    },
+    {
+      "p": {
+        "ru": "Землю в собственность иностранцам не предоставляют, если кодекс не говорит иное (ст. 8, ч. 1). Иностранным лицом кодекс называет и гражданина другой страны, и компанию с иностранным участием.",
+        "en": "Land is not granted to foreigners as property unless the Code says otherwise (Art. 8(1)). Foreign persons include foreign citizens and companies with foreign participation."
+      }
+    },
+    {
+      "p": {
+        "ru": "Если дом переходит к вам от гражданина или компании КР, участок под ним переходит вам в срочное пользование до 50 лет с продлением (ч. 6). Когда вы продаёте такой дом гражданину или компании КР, они регистрируют участок в частную собственность.",
+        "en": "When a house passes to you from a Kyrgyz citizen or company, the plot under it passes into temporary use for up to 50 years, renewable (part 6). When you sell it to a Kyrgyz citizen or company, they register the plot as private property."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Отдельный участок без дома",
+        "en": "A plot without a house"
+      }
+    },
+    {
+      "p": {
+        "ru": "В черте населённого пункта участок могут дать или передать иностранцу только в срочное пользование, а в собственность лишь при взыскании по ипотеке с обязанностью продать за два года (ч. 2). Вне населённых пунктов тоже только срочное пользование, сельхозугодья для этого не дают (ч. 3).",
+        "en": "Inside a town or village a plot can be given to a foreigner only for temporary use, or as property after mortgage enforcement with a duty to sell within two years (part 2). Outside settlements only temporary use applies, and farmland is excluded (part 3)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Приграничные территории",
+        "en": "Border areas"
+      }
+    },
+    {
+      "p": {
+        "ru": "На приграничных территориях участки иностранцам в пользование не дают. Исключения названы в законе: кайрылманы и объекты возобновляемой энергии и железной дороги (ч. 4). Перед покупкой у границы проверьте статус адреса.",
+        "en": "Foreigners cannot get land use rights in border areas. The exceptions are kairylmans and renewable energy and railway projects (part 4). Check the status of any address near a border."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Чего не делать",
+        "en": "What not to do"
+      }
+    },
+    {
+      "p": {
+        "ru": "Не оформляйте дом или участок на знакомого гражданина КР «для удобства». По документам собственник он, и вернуть деньги или имущество может быть очень трудно.",
+        "en": "Do not register a house or plot in the name of a Kyrgyz acquaintance “for convenience”. On paper they own it, and getting your money or property back can be very hard."
+      }
+    },
+    {
+      "p": {
+        "ru": "Депутаты обсуждают новый порядок передачи земли при покупке иностранцами, это пока проект: [что в нём](/land-under-foreigner-property-2026).",
+        "en": "Deputies are discussing a new procedure for land when foreigners buy property; it is still a draft: [what it says](/land-under-foreigner-property-2026)."
+      }
+    },
+    {
+      "note": {
+        "ru": "Это справка по открытым текстам, а не консультация по вашему случаю. Законы меняются: перед сделкой или переездом проверьте действующую редакцию.",
+        "en": "This is a summary of public texts, not advice on your case. Laws change: check the current version before you sign or move."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Земельный кодекс КР от 18.07.2025 № 149, ст. 8, 39, 41 (копия текста)",
+      "url": "https://www.cawater-info.net/bk/land_law/files/kg-c149-2025.pdf"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ],
+  "guide": {
+    "num": 52,
+    "group": "life",
+    "status": "in_force",
+    "situation": {
+      "ru": "Покупаю дом с участком",
+      "en": "I am buying a house with land"
+    },
+    "who": {
+      "ru": "Иностранцам, включая граждан стран ЕАЭС.",
+      "en": "Foreigners, including EAEU citizens."
+    },
+    "short": [
+      {
+        "ru": "Участок под домом переходит в пользование до 50 лет с продлением.",
+        "en": "The plot under the house passes into use for up to 50 years, renewable."
+      },
+      {
+        "ru": "При обратной продаже гражданину КР участок снова регистрируют в собственность.",
+        "en": "On resale to a Kyrgyz citizen the plot is registered as private property again."
+      },
+      {
+        "ru": "Сельхозугодья и приграничные территории: отдельные запреты.",
+        "en": "Farmland and border areas have separate bans."
+      }
+    ]
+  }
+}

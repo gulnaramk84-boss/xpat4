@@ -1,0 +1,136 @@
+{
+  "slug": "moving-to-kyrgyzstan-with-family-from-russia-2027",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "living",
+  "title": {
+    "ru": "Переезд в Кыргызстан с детьми из России: школа, регистрация, медицина",
+    "en": "Moving to Kyrgyzstan with children from Russia: school, registration, healthcare"
+  },
+  "summary": {
+    "ru": "Что договор о ЕАЭС даёт семье трудящегося и что выяснить в школе и клинике до переезда.",
+    "en": "What the EAEU Treaty gives a worker’s family and what to ask schools and clinics before you move."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Кому это положено",
+        "en": "Who it covers"
+      }
+    },
+    {
+      "p": {
+        "ru": "Права ниже договор о ЕАЭС даёт тем, кто работает в Кыргызстане по трудовому или гражданско-правовому договору, и членам их семей. Если никто в семье не работает по договору, уточняйте условия отдельно.",
+        "en": "The Treaty gives the rights below to people working in Kyrgyzstan under an employment or civil contract, and to their families. If nobody in the family has a contract, check your position separately."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Регистрация",
+        "en": "Registration"
+      }
+    },
+    {
+      "p": {
+        "ru": "Первые 30 дней после въезда можно не регистрироваться, это касается и членов семьи трудящегося. Затем зарегистрируйте всех по месту проживания. Как это сделать, описано в [гайде](/register-after-renting-bishkek-2026).",
+        "en": "No registration is needed for the first 30 days after entry, family members included. Then register everyone where you live, as in [this guide](/register-after-renting-bishkek-2026)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Детский сад и школа",
+        "en": "Kindergarten and school"
+      }
+    },
+    {
+      "p": {
+        "ru": "Право на сад и школу закреплено в статье 98, пункт 8. Список документов для зачисления спросите в выбранной школе до переезда: что потребуют по прежним оценкам, нужны ли личное дело и медицинские справки, на каком языке идут занятия. Про частные варианты есть материал [о международных школах](/international-schools-bishkek).",
+        "en": "The right comes from Art. 98(8). Ask your chosen school before moving what it needs: past grades, the pupil’s file, medical certificates, and the language of instruction. For private options see [international schools](/international-schools-bishkek)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Медицина",
+        "en": "Healthcare"
+      }
+    },
+    {
+      "p": {
+        "ru": "Скорую помощь в экстренной и неотложной форме оказывают трудящимся и семьям бесплатно в государственных и муниципальных клиниках. Обязательное медицинское страхование для трудящихся работает на тех же условиях, что и для граждан КР. Плановое лечение стоит денег: смотрите [страхование](/insurance-kyrgyzstan-expats) и [клиники Бишкека](/healthcare-bishkek-expats).",
+        "en": "Emergency care is free in state and municipal clinics for workers and their families. Compulsory health insurance works for workers on the same terms as for Kyrgyz citizens. Planned treatment costs money: see [insurance](/insurance-kyrgyzstan-expats) and [clinics](/healthcare-bishkek-expats)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Что взять",
+        "en": "What to bring"
+      }
+    },
+    {
+      "ul": [
+        {
+          "ru": "Свидетельства о рождении детей и о браке.",
+          "en": "Birth and marriage certificates."
+        },
+        {
+          "ru": "Если ребёнок едет с одним родителем, согласие второго: требования проверьте у пограничной службы.",
+          "en": "If a child travels with one parent, check with the border service whether the other parent’s consent is needed."
+        },
+        {
+          "ru": "Медицинские карты и сведения о прививках.",
+          "en": "Medical records and vaccination history."
+        },
+        {
+          "ru": "Школьные документы.",
+          "en": "School records."
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Это справка по открытым текстам, а не консультация по вашему случаю. Законы меняются: перед сделкой или переездом проверьте действующую редакцию.",
+        "en": "This is a summary of public texts, not advice on your case. Laws change: check the current version before you sign or move."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Договор о Евразийском экономическом союзе, ст. 97–98 (правовой портал ЕАЭС)",
+      "url": "https://docs.eaeunion.org/documents/236/8429/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ],
+  "guide": {
+    "num": 50,
+    "group": "life",
+    "status": "in_force",
+    "situation": {
+      "ru": "Переезжаю из России с детьми",
+      "en": "I am moving from Russia with children"
+    },
+    "who": {
+      "ru": "Семьям граждан стран ЕАЭС.",
+      "en": "Families of EAEU citizens."
+    },
+    "short": [
+      {
+        "ru": "Дети трудящегося имеют право на детский сад и школу.",
+        "en": "A worker’s children have the right to kindergarten and school."
+      },
+      {
+        "ru": "Экстренная скорая помощь трудящимся и их семьям бесплатна.",
+        "en": "Emergency care is free for workers and their families."
+      },
+      {
+        "ru": "Эти права привязаны к работе по договору.",
+        "en": "These rights depend on working under a contract."
+      }
+    ]
+  }
+}

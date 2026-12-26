@@ -1,0 +1,131 @@
+{
+  "slug": "relocate-kyrgyzstan-from-russia",
+  "date": "2026-12-26",
+  "checked": "2026-12-26",
+  "category": "living",
+  "title": {
+    "ru": "Переезд в Кыргызстан из России: что проверить и что оформить",
+    "en": "Moving to Kyrgyzstan from Russia: what to check and arrange"
+  },
+  "summary": {
+    "ru": "Въезд, регистрация, работа, дипломы, дети, деньги и жильё. Только то, что есть в договоре о ЕАЭС и законах КР.",
+    "en": "Entry, registration, work, diplomas, children, money and housing, based on the EAEU Treaty and Kyrgyz law."
+  },
+  "blocks": [
+    {
+      "h2": {
+        "ru": "Въезд и регистрация",
+        "en": "Entry and registration"
+      }
+    },
+    {
+      "p": {
+        "ru": "Виза россиянам не нужна. Первые 30 дней с даты въезда регистрироваться не нужно (ст. 97 Договора о ЕАЭС, п. 6). Дальше регистрируются по правилам Кыргызстана: если снимаете жильё, смотрите [гайд о регистрации после аренды](/register-after-renting-bishkek-2026). Какие документы принимают на границе, проверьте перед поездкой в правилах пограничной службы.",
+        "en": "Russians need no visa. You do not need to register for the first 30 days after entry (Art. 97(6) of the EAEU Treaty). After that, register under Kyrgyz rules: if you rent, see [registering after you rent](/register-after-renting-bishkek-2026). Check before you travel which documents the border service accepts."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Работа",
+        "en": "Work"
+      }
+    },
+    {
+      "p": {
+        "ru": "Работодатель нанимает граждан стран ЕАЭС без разрешения на работу (ст. 97, п. 1), исключения возможны только из соображений безопасности и общественного порядка. Срок вашего пребывания привязан к сроку договора. Если договор расторгли досрочно, но после 90 дней с въезда, есть 15 дней, чтобы заключить новый без выезда.",
+        "en": "Employers hire EAEU citizens without a work permit (Art. 97(1)); exceptions apply only for security and public order. Your right to stay follows your contract. If it ends early, after 90 days from entry, you have 15 days to sign a new one without leaving."
+      }
+    },
+    {
+      "p": {
+        "ru": "Дипломы из стран ЕАЭС для работы признаются без отдельной процедуры. Исключение: педагогическая, юридическая, медицинская и фармацевтическая работа. Работодатель может попросить нотариальный перевод.",
+        "en": "EAEU diplomas are accepted for work without a recognition procedure, except for teaching, legal, medical and pharmaceutical work. An employer may ask for a notarised translation."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Семья",
+        "en": "Family"
+      }
+    },
+    {
+      "p": {
+        "ru": "Дети трудящегося, живущие с ним в Кыргызстане, имеют право ходить в детский сад и школу (ст. 98, п. 8). Подробнее в гайде [о переезде с детьми](/moving-to-kyrgyzstan-with-family-from-russia-2027).",
+        "en": "Children living with a working EAEU citizen have the right to kindergarten and school (Art. 98(8)). See [moving with children](/moving-to-kyrgyzstan-with-family-from-russia-2027)."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Деньги",
+        "en": "Money"
+      }
+    },
+    {
+      "p": {
+        "ru": "Счёт открывает банк по своему списку документов: обычно это паспорт и подтверждение законного пребывания, см. [как открыть счёт](/open-bank-account-kyrgyzstan-step-by-step). Из-за санкций часть банков и переводов ограничена, и это меняется. Не рассчитывайте на одну карту: заранее узнайте в банке, работают ли нужные вам переводы.",
+        "en": "A bank sets its own document list, usually your passport and proof of legal stay: see [opening an account](/open-bank-account-kyrgyzstan-step-by-step). Sanctions limit some banks and transfers, and this keeps changing. Do not rely on one card: ask the bank whether the transfers you need work."
+      }
+    },
+    {
+      "p": {
+        "ru": "Если работаете удалённо или открываете ИП, прочтите [про налоги](/russians-remote-work-taxes-kyrgyzstan-2027). Налоговые обязанности в России этот материал не разбирает.",
+        "en": "If you work remotely or open a sole proprietorship, read about [taxes](/russians-remote-work-taxes-kyrgyzstan-2027). Your tax duties in Russia are outside this page."
+      }
+    },
+    {
+      "h2": {
+        "ru": "Жильё и гражданство",
+        "en": "Housing and status"
+      }
+    },
+    {
+      "p": {
+        "ru": "Про съём читайте [здесь](/rent-apartment-bishkek), про покупку и землю [здесь](/property-purchase-kyrgyzstan). Особого пути к виду на жительство для граждан ЕАЭС договор не даёт: действует [общий порядок](/residence-permit-kyrgyzstan).",
+        "en": "Read about [renting](/rent-apartment-bishkek) and [buying property and land](/property-purchase-kyrgyzstan). The Treaty gives EAEU citizens no special route to a residence permit: the [general rules](/residence-permit-kyrgyzstan) apply."
+      }
+    },
+    {
+      "p": {
+        "ru": "Правила ввоза и переоформления автомобиля мы не проверяли: уточните их в таможенной службе Кыргызстана до поездки.",
+        "en": "We have not checked the rules for bringing or re-registering a car: ask the Kyrgyz customs service before you drive over."
+      }
+    },
+    {
+      "note": {
+        "ru": "Это справка по открытым текстам, а не консультация по вашему случаю. Законы меняются: перед сделкой или переездом проверьте действующую редакцию.",
+        "en": "This is a summary of public texts, not advice on your case. Laws change: check the current version before you sign or move."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Договор о Евразийском экономическом союзе, ст. 97–98 (правовой портал ЕАЭС)",
+      "url": "https://docs.eaeunion.org/documents/236/8429/"
+    },
+    {
+      "title": "xpat4: права граждан ЕАЭС в Кыргызстане",
+      "url": "https://xpat4.org/eaeu-citizens-kyrgyzstan"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "ru": "Первая публикация.",
+      "en": "First published."
+    }
+  ],
+  "short": [
+    {
+      "ru": "Визы не нужно. Первые 30 дней после въезда можно не регистрироваться.",
+      "en": "No visa. No registration for the first 30 days after entry."
+    },
+    {
+      "ru": "По трудовому или гражданско-правовому договору разрешение на работу не нужно.",
+      "en": "With an employment or civil contract you need no work permit."
+    },
+    {
+      "ru": "Права из договора о ЕАЭС в основном привязаны к работе.",
+      "en": "Most EAEU rights are tied to work."
+    }
+  ]
+}

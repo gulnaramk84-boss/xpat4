@@ -58,6 +58,13 @@ if (promoCfg && (art.category === 'visa' || (promoCfg.extraSlugs || []).includes
     blocks.splice(at, 0, sp ? { promo: 'sponsor', sponsor: sp } : { project: proj });
   }
 }
+// Блок о курсе кыргызского (_content/promo.json, поле kyrgyz): вместо общей карточки проекта.
+if (promoCfg && (promoCfg.kyrgyz || []).includes(slug)) {
+  blocks = blocks.filter((b) => !b.project);
+  const h2s = blocks.map((b, i) => (b.h2 ? i : -1)).filter((i) => i > 2);
+  const at = h2s.length ? h2s.reduce((best, i) => (Math.abs(i - blocks.length / 2) < Math.abs(best - blocks.length / 2) ? i : best), h2s[0]) : blocks.length;
+  blocks.splice(at, 0, { ky: true });
+}
 let hN = 0;
 const heads = [];
 const body = blocks.map((b) => {
@@ -67,6 +74,7 @@ const body = blocks.map((b) => {
   // {project: "magnit"} — карточка «Полезный сервис» из XPAT4.PROJECTS в xpat4.js
   if (b.promo === 'contact') return '    <aside class="xp-proj xp-ad"><a class="xp-card" href="/contact"><span class="xp-tag" data-ru="Реклама на xpat4.org" data-en="Advertising on xpat4.org" data-zh="在 xpat4.org 投放广告">Реклама на xpat4.org</span><span class="xp-title" data-ru="Здесь может быть ваше объявление" data-en="Your ad can be here" data-zh="您的广告可以放在这里">Здесь может быть ваше объявление</span><span class="xp-desc" data-ru="Читатели гайда — иностранцы, которые переезжают в Кыргызстан или уже живут здесь. Напишите нам, и мы расскажем об условиях." data-en="Readers of this guide are foreigners moving to Kyrgyzstan or already living here. Write to us and we will tell you the terms." data-zh="本指南的读者是正在迁往或已居住在吉尔吉斯斯坦的外国人。请联系我们了解合作条件。">Читатели гайда — иностранцы, которые переезжают в Кыргызстан или уже живут здесь. Напишите нам, и мы расскажем об условиях.</span><span class="xp-go" data-ru="Написать →" data-en="Contact us →" data-zh="联系我们 →">Написать →</span></a></aside>';
   if (b.promo === 'sponsor') { const x = b.sponsor; return '    <aside class="xp-proj xp-ad"><a class="xp-card" href="' + escAttr(x.url) + '" target="_blank" rel="sponsored noopener"><span class="xp-tag" data-ru="Реклама" data-en="Advertisement" data-zh="广告">Реклама</span><span class="xp-title" ' + attrs(x.title) + '>' + toHtml(x.title.ru) + '</span><span class="xp-desc" ' + attrs(x.desc) + '>' + toHtml(x.desc.ru) + '</span><span class="xp-go" data-ru="Открыть →" data-en="Open →" data-zh="打开 →">Открыть →</span></a></aside>'; }
+  if (b.ky) return '    <aside class="xp-proj" data-ky><a class="xp-card" href="https://learn.xpat4.org/try/ky-1?lang=ru&amp;utm_source=xpat4" target="_blank" rel="noopener"><span class="xp-tag" data-ru="Полезный сервис" data-en="Useful service" data-zh="实用服务">Полезный сервис</span><span class="xp-title" data-ru="Кыргызский язык: Magnit Academy" data-en="Kyrgyz language: Magnit Academy">Кыргызский язык: Magnit Academy</span><span class="xp-desc" data-ru="Несколько фраз на кыргызском для такси, базара и кафе. Первый урок бесплатный, без регистрации." data-en="Learn a few Kyrgyz phrases before you go to the bazaar or take a taxi. The first lesson is free, no account needed.">Несколько фраз на кыргызском для такси, базара и кафе. Первый урок бесплатный, без регистрации.</span><span class="xp-go" data-ru="Открыть урок →" data-en="Open the lesson →" data-zh="打开 →">Открыть урок →</span></a></aside>';
   if (b.project) return '    <aside class="xp-proj" data-xp-project="' + escAttr(b.project) + '"></aside>';
   // {img: {src, alt, w, h}, cap: {ru,en}} — иллюстрация с подписью
   if (b.img) return '    <figure style="margin:28px 0"><img src="' + escAttr(b.img.src) + '" alt="' + escAttr(b.img.alt) + '" width="' + b.img.w + '" height="' + b.img.h + '" loading="lazy" style="display:block;max-width:100%;height:auto;border:1px solid rgba(16,39,61,.12)">' + (b.cap ? el('figcaption', b.cap).replace('<figcaption ', '<figcaption style="font-size:13px;color:rgba(16,39,61,.6);margin-top:8px" ') : '') + '</figure>';

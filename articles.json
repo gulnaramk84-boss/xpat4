@@ -78,15 +78,6 @@
     "summary_en": "The registry office, timing, documents from home, the medical certificate and residence rights."
   },
   {
-    "slug": "rent-apartment-bishkek",
-    "date": "2026-12-26",
-    "category": "living",
-    "title_ru": "Аренда квартиры в Бишкеке: цены, договор и регистрация",
-    "title_en": "Renting a flat in Bishkek: prices, contract and registration",
-    "summary_ru": "Какие цены называют сейчас, что проверить у хозяина и как не остаться без регистрации.",
-    "summary_en": "Current price estimates, what to check with the landlord and how not to lose your registration."
-  },
-  {
     "slug": "is-kyrgyzstan-safe-for-foreigners-2026",
     "date": "2026-12-26",
     "category": "living",
@@ -125,6 +116,129 @@
     "sources": 1
   },
   {
+    "slug": "russians-remote-work-taxes-kyrgyzstan-2027",
+    "date": "2026-12-26",
+    "category": "residence",
+    "title_ru": "Удалённая работа и ИП в Кыргызстане для россиян: резидентство и налоги",
+    "title_en": "Remote work and sole proprietorship in Kyrgyzstan for Russians: residency and tax",
+    "summary_ru": "Когда вы становитесь налоговым резидентом КР, какие доходы облагаются и что проверить отдельно в России.",
+    "summary_en": "When you become Kyrgyz tax resident, which income is taxed and what to check in Russia.",
+    "guide": {
+      "num": 51,
+      "group": "work",
+      "status": "in_force",
+      "situation": {
+        "ru": "Работаю удалённо из Кыргызстана или открываю ИП",
+        "en": "I work remotely from Kyrgyzstan or open a sole proprietorship"
+      },
+      "who": {
+        "ru": "Россиянам, которые живут в КР и получают доход.",
+        "en": "Russians living in Kyrgyzstan with income."
+      },
+      "short": [
+        {
+          "ru": "Резидент КР: 183 дня и больше за любые 12 месяцев.",
+          "en": "Kyrgyz tax resident: 183 days or more in any 12 months."
+        },
+        {
+          "ru": "Без ВНЖ или статуса кайрылмана доходы из-за границы не облагаются.",
+          "en": "Without a residence permit or kairylman status, foreign income is not taxed."
+        },
+        {
+          "ru": "Налоги в России считаются по российским правилам, отдельно.",
+          "en": "Tax in Russia follows Russian rules, separately."
+        }
+      ]
+    },
+    "checked": "2026-12-26",
+    "sources": 1
+  },
+  {
+    "slug": "foreigner-buying-house-land-kyrgyzstan-2027",
+    "date": "2026-12-26",
+    "category": "living",
+    "title_ru": "Иностранец покупает дом в Кыргызстане: что будет с землёй",
+    "title_en": "A foreigner buys a house in Kyrgyzstan: what happens to the land",
+    "summary_ru": "Статья 8 Земельного кодекса: временное пользование, участки вне сёл и городов, приграничные территории, ипотека.",
+    "summary_en": "Article 8 of the Land Code: temporary use, plots outside towns and villages, border areas and mortgages.",
+    "guide": {
+      "num": 52,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "Покупаю дом с участком",
+        "en": "I am buying a house with land"
+      },
+      "who": {
+        "ru": "Иностранцам, включая граждан стран ЕАЭС.",
+        "en": "Foreigners, including EAEU citizens."
+      },
+      "short": [
+        {
+          "ru": "Участок под домом переходит в пользование до 50 лет с продлением.",
+          "en": "The plot under the house passes into use for up to 50 years, renewable."
+        },
+        {
+          "ru": "При обратной продаже гражданину КР участок снова регистрируют в собственность.",
+          "en": "On resale to a Kyrgyz citizen the plot is registered as private property again."
+        },
+        {
+          "ru": "Сельхозугодья и приграничные территории: отдельные запреты.",
+          "en": "Farmland and border areas have separate bans."
+        }
+      ]
+    },
+    "checked": "2026-12-26",
+    "sources": 1
+  },
+  {
+    "slug": "foreigner-inherits-land-kyrgyzstan-2027",
+    "date": "2026-12-26",
+    "category": "living",
+    "title_ru": "Иностранец получил землю в Кыргызстане по наследству: что делать",
+    "title_en": "A foreigner inherits land in Kyrgyzstan: what to do",
+    "summary_ru": "Срок на отчуждение участка по статье 39 Земельного кодекса и что будет, если его пропустить.",
+    "summary_en": "The deadline to transfer an inherited plot under Article 39 of the Land Code and what happens if you miss it.",
+    "guide": {
+      "num": 53,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "Получил участок по наследству",
+        "en": "I inherited a plot"
+      },
+      "who": {
+        "ru": "Иностранным наследникам.",
+        "en": "Foreign heirs."
+      },
+      "short": [
+        {
+          "ru": "Участок нужно передать субъекту КР в течение года.",
+          "en": "The plot must be transferred to a Kyrgyz person or entity within one year."
+        },
+        {
+          "ru": "Для соотечественников с иностранным гражданством срок 10 лет.",
+          "en": "For compatriots with foreign citizenship the term is 10 years."
+        },
+        {
+          "ru": "Пропустите срок: отчуждение пойдёт по Гражданскому кодексу.",
+          "en": "Miss it and the transfer goes ahead under the Civil Code."
+        }
+      ]
+    },
+    "checked": "2026-12-26",
+    "sources": 1
+  },
+  {
+    "slug": "property-purchase-kyrgyzstan",
+    "date": "2026-12-26",
+    "category": "living",
+    "title_ru": "Покупка недвижимости иностранцем в Кыргызстане: что можно и как проверить",
+    "title_en": "Buying property in Kyrgyzstan as a foreigner: what is allowed and what to check",
+    "summary_ru": "Квартира и дом, земля под ними, проверка перед сделкой и налоги.",
+    "summary_en": "Flats and houses, the land under them, checks before you pay and tax."
+  },
+  {
     "slug": "jobs-teaching-kyrgyzstan-foreigners-2026",
     "date": "2026-12-26",
     "category": "work",
@@ -161,6 +275,62 @@
     },
     "checked": "2026-12-26",
     "sources": 3
+  },
+  {
+    "slug": "relocate-kyrgyzstan-from-russia",
+    "date": "2026-12-26",
+    "category": "living",
+    "title_ru": "Переезд в Кыргызстан из России: что проверить и что оформить",
+    "title_en": "Moving to Kyrgyzstan from Russia: what to check and arrange",
+    "summary_ru": "Въезд, регистрация, работа, дипломы, дети, деньги и жильё. Только то, что есть в договоре о ЕАЭС и законах КР.",
+    "summary_en": "Entry, registration, work, diplomas, children, money and housing, based on the EAEU Treaty and Kyrgyz law."
+  },
+  {
+    "slug": "moving-to-kyrgyzstan-with-family-from-russia-2027",
+    "date": "2026-12-26",
+    "category": "living",
+    "title_ru": "Переезд в Кыргызстан с детьми из России: школа, регистрация, медицина",
+    "title_en": "Moving to Kyrgyzstan with children from Russia: school, registration, healthcare",
+    "summary_ru": "Что договор о ЕАЭС даёт семье трудящегося и что выяснить в школе и клинике до переезда.",
+    "summary_en": "What the EAEU Treaty gives a worker’s family and what to ask schools and clinics before you move.",
+    "guide": {
+      "num": 50,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "Переезжаю из России с детьми",
+        "en": "I am moving from Russia with children"
+      },
+      "who": {
+        "ru": "Семьям граждан стран ЕАЭС.",
+        "en": "Families of EAEU citizens."
+      },
+      "short": [
+        {
+          "ru": "Дети трудящегося имеют право на детский сад и школу.",
+          "en": "A worker’s children have the right to kindergarten and school."
+        },
+        {
+          "ru": "Экстренная скорая помощь трудящимся и их семьям бесплатна.",
+          "en": "Emergency care is free for workers and their families."
+        },
+        {
+          "ru": "Эти права привязаны к работе по договору.",
+          "en": "These rights depend on working under a contract."
+        }
+      ]
+    },
+    "checked": "2026-12-26",
+    "sources": 1
+  },
+  {
+    "slug": "rent-apartment-bishkek",
+    "date": "2026-12-26",
+    "category": "living",
+    "title_ru": "Аренда квартиры в Бишкеке: цены, договор и регистрация",
+    "title_en": "Renting a flat in Bishkek: prices, contract and registration",
+    "summary_ru": "Какие цены называют сейчас, что проверить у хозяина и как не остаться без регистрации.",
+    "summary_en": "Current price estimates, what to check with the landlord and how not to lose your registration."
   },
   {
     "slug": "drive-in-kyrgyzstan-foreign-licence-2026",
@@ -834,48 +1004,6 @@
     },
     "checked": "2026-12-06",
     "sources": 4
-  },
-  {
-    "slug": "study-in-kyrgyzstan-student-visa-registration-2026",
-    "date": "2026-12-06",
-    "category": "work",
-    "title_ru": "Учёба в Кыргызстане: студенческая виза S и регистрация студента",
-    "title_en": "Studying in Kyrgyzstan: the S student visa and student registration",
-    "summary_ru": "Как иностранцу получить студенческую визу S: приглашение от вуза или Центра приёма иностранных студентов, заявка на портале МИД, регистрация после приезда. Что изменилось осенью 2026 и чего мы не нашли.",
-    "summary_en": "How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign Ministry portal, registration after arrival. What changed in autumn 2026 and what we could not find.",
-    "guide": {
-      "num": 20,
-      "group": "stay",
-      "status": "in_force",
-      "situation": {
-        "ru": "Я поступаю в вуз в Кыргызстане и мне нужна студенческая виза",
-        "en": "I am enrolling at a university in Kyrgyzstan and need a student visa"
-      },
-      "who": {
-        "ru": "Абитуриентам и студентам-иностранцам, которым нужна виза, и их родителям.",
-        "en": "Applicants and foreign students who need a visa, and their parents."
-      },
-      "short": [
-        {
-          "ru": "Учебная виза называется S. Подают на портале evisa.e-gov.kg, но сначала нужно приглашение: от вуза, а с осени 2026 его выдаёт и Центр приёма иностранных студентов.",
-          "en": "The study visa is type S. You apply on evisa.e-gov.kg, but first you need an invitation: from the university, and since autumn 2026 also from the Center for Admission of Foreign Students."
-        },
-        {
-          "ru": "После приезда студента нужно зарегистрировать. Обычно это делает международный отдел вуза. Выезд на 30 дней и больше аннулирует регистрацию.",
-          "en": "After arrival the student must be registered. The university's international office usually does it. Leaving for 30 days or more cancels the registration."
-        },
-        {
-          "ru": "Работать по студенческой визе нельзя, пишет вуз, чью страницу мы читали. Сменить тип визы внутри страны тоже нельзя.",
-          "en": "The university page we read says you may not work on a student visa. You also cannot change the visa type inside the country."
-        },
-        {
-          "ru": "Прежде чем платить, проверьте, что у вуза есть лицензия и госаккредитация. Студентам неаккредитованных медвузов дали 30 дней на перевод.",
-          "en": "Before you pay, check that the university is licensed and accredited. Students of non-accredited medical schools were given 30 days to transfer."
-        }
-      ]
-    },
-    "checked": "2026-12-06",
-    "sources": 6
   },
   {
     "slug": "pin-inn-foreigner-kyrgyzstan-2026",
@@ -1666,6 +1794,48 @@
     },
     "checked": "2026-12-06",
     "sources": 2
+  },
+  {
+    "slug": "study-in-kyrgyzstan-student-visa-registration-2026",
+    "date": "2026-12-06",
+    "category": "work",
+    "title_ru": "Учёба в Кыргызстане: студенческая виза S и регистрация студента",
+    "title_en": "Studying in Kyrgyzstan: the S student visa and student registration",
+    "summary_ru": "Как иностранцу получить студенческую визу S: приглашение от вуза или Центра приёма иностранных студентов, заявка на портале МИД, регистрация после приезда. Что изменилось осенью 2026 и чего мы не нашли.",
+    "summary_en": "How a foreigner gets the S student visa: an invitation from the university or the Center for Admission of Foreign Students, an application on the Foreign Ministry portal, registration after arrival. What changed in autumn 2026 and what we could not find.",
+    "guide": {
+      "num": 20,
+      "group": "stay",
+      "status": "in_force",
+      "situation": {
+        "ru": "Я поступаю в вуз в Кыргызстане и мне нужна студенческая виза",
+        "en": "I am enrolling at a university in Kyrgyzstan and need a student visa"
+      },
+      "who": {
+        "ru": "Абитуриентам и студентам-иностранцам, которым нужна виза, и их родителям.",
+        "en": "Applicants and foreign students who need a visa, and their parents."
+      },
+      "short": [
+        {
+          "ru": "Учебная виза называется S. Подают на портале evisa.e-gov.kg, но сначала нужно приглашение: от вуза, а с осени 2026 его выдаёт и Центр приёма иностранных студентов.",
+          "en": "The study visa is type S. You apply on evisa.e-gov.kg, but first you need an invitation: from the university, and since autumn 2026 also from the Center for Admission of Foreign Students."
+        },
+        {
+          "ru": "После приезда студента нужно зарегистрировать. Обычно это делает международный отдел вуза. Выезд на 30 дней и больше аннулирует регистрацию.",
+          "en": "After arrival the student must be registered. The university's international office usually does it. Leaving for 30 days or more cancels the registration."
+        },
+        {
+          "ru": "Работать по студенческой визе нельзя, пишет вуз, чью страницу мы читали. Сменить тип визы внутри страны тоже нельзя.",
+          "en": "The university page we read says you may not work on a student visa. You also cannot change the visa type inside the country."
+        },
+        {
+          "ru": "Прежде чем платить, проверьте, что у вуза есть лицензия и госаккредитация. Студентам неаккредитованных медвузов дали 30 дней на перевод.",
+          "en": "Before you pay, check that the university is licensed and accredited. Students of non-accredited medical schools were given 30 days to transfer."
+        }
+      ]
+    },
+    "checked": "2026-12-06",
+    "sources": 6
   },
   {
     "slug": "learn-russian-kyrgyz-online-magnit-academy",

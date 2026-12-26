@@ -362,6 +362,7 @@ function build(slug, lang) {
   const map = { zh: [...LANGS.zh], noen: slugs.filter((s) => !LANGS.en.has(s)) };
   html = html.replace(/(<link rel="canonical"[^>]*>)/, (c) => c + '\n  <!-- i18n -->\n  ' + alts.join('\n  ') + "\n  <meta name=\"xpat4-langs\" content='" + JSON.stringify(map) + "'>\n  <!-- /i18n -->");
   html = rewriteLinks(html, lang);
+  if (lang !== 'ru') html = html.split('try/ky-1?lang=ru&amp;').join('try/ky-1?');
   html = fixJsonLd(html, lang, slug, title, desc);
   html = langSwitch(html, lang, slug);
   return { html, missing };
