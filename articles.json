@@ -1,5 +1,47 @@
 [
   {
+    "slug": "power-cuts-bishkek-winter-2026",
+    "date": "2026-12-28",
+    "category": "living",
+    "title_ru": "Свет отключили: как пережить зиму 2026/27 в бишкекской квартире",
+    "title_en": "The power's out: getting through winter 2026/27 in a Bishkek flat",
+    "summary_ru": "Почему гаснет свет, как отличить свой перегруз от аварии, где смотреть отключения на завтра и куда звонить ночью.",
+    "summary_en": "Why the lights go off, how to tell your own overload from a real outage, where to see tomorrow's cuts and whom to call at night.",
+    "guide": {
+      "num": 54,
+      "group": "life",
+      "status": "in_force",
+      "situation": {
+        "ru": "У меня вечером гаснет свет, а я здесь недавно и не понимаю почему",
+        "en": "My lights keep going out in the evening and I'm new here"
+      },
+      "who": {
+        "ru": "Тем, кто зимует в квартире в Бишкеке или Оше.",
+        "en": "For anyone spending the winter in a flat in Bishkek or Osh."
+      },
+      "short": [
+        {
+          "ru": "Темно только у вас: скорее всего, превышен лимит 3 или 5 кВт, уберите мощный прибор.",
+          "en": "Only your flat is dark: you have probably gone over the 3 or 5 kW limit, so unplug something big."
+        },
+        {
+          "ru": "Темно у всех: звоните 105 или пишите боту в WhatsApp +996 702 00 12 09.",
+          "en": "Everyone is dark: call 105 or message the WhatsApp bot on +996 702 00 12 09."
+        },
+        {
+          "ru": "Плановые отключения на завтра 24.kg публикует накануне вечером.",
+          "en": "24.kg lists tomorrow's planned cuts the evening before."
+        },
+        {
+          "ru": "Стирку и духовку переносите на 10:00–17:00.",
+          "en": "Move laundry and the oven to 10:00–17:00."
+        }
+      ]
+    },
+    "checked": "2026-12-28",
+    "sources": 8
+  },
+  {
     "slug": "changes-for-foreigners-kyrgyzstan-january-2027",
     "date": "2026-12-26",
     "category": "residence",

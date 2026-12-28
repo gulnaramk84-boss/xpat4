@@ -362,14 +362,14 @@
   </url>
   <url>
     <loc>https://xpat4.org/guides</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/guides"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/guides"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/guides"/>
   </url>
   <url>
     <loc>https://xpat4.org/en/guides</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/guides"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/guides"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/guides"/>
@@ -418,7 +418,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/"/>
@@ -426,7 +426,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/en/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/"/>
@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://xpat4.org/zh/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://xpat4.org/zh/"/>
@@ -1022,14 +1022,14 @@
   </url>
   <url>
     <loc>https://xpat4.org/news</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/news"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/news"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/news"/>
   </url>
   <url>
     <loc>https://xpat4.org/en/news</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/news"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/news"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/news"/>
@@ -1155,6 +1155,20 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/pin-inn-foreigner-kyrgyzstan-2026"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/pin-inn-foreigner-kyrgyzstan-2026"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/pin-inn-foreigner-kyrgyzstan-2026"/>
+  </url>
+  <url>
+    <loc>https://xpat4.org/power-cuts-bishkek-winter-2026</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/power-cuts-bishkek-winter-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/power-cuts-bishkek-winter-2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/power-cuts-bishkek-winter-2026"/>
+  </url>
+  <url>
+    <loc>https://xpat4.org/en/power-cuts-bishkek-winter-2026</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://xpat4.org/power-cuts-bishkek-winter-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xpat4.org/en/power-cuts-bishkek-winter-2026"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xpat4.org/en/power-cuts-bishkek-winter-2026"/>
   </url>
   <url>
     <loc>https://xpat4.org/privacy</loc>

@@ -3470,6 +3470,65 @@ Sources:
 
 ---
 
+## The power's out: getting through winter 2026/27 in a Bishkek flat
+
+URL: https://xpat4.org/en/power-cuts-bishkek-winter-2026  
+Russian: https://xpat4.org/power-cuts-bishkek-winter-2026  
+Last checked: 2026-12-28
+  
+Status of the rules described: in_force
+
+Why the lights go off, how to tell your own overload from a real outage, where to see tomorrow's cuts and whom to call at night.
+
+Situation: My lights keep going out in the evening and I'm new here
+Who it is for: For anyone spending the winter in a flat in Bishkek or Osh.
+
+Short answer:
+- Only your flat is dark: you have probably gone over the 3 or 5 kW limit, so unplug something big.
+- Everyone is dark: call 105 or message the WhatsApp bot on +996 702 00 12 09.
+- 24.kg lists tomorrow's planned cuts the evening before.
+- Move laundry and the oven to 10:00–17:00.
+
+When the lights go out, look out of the window first. If the neighbours are dark too, it is an outage: call 105. If everyone else is lit, you have most likely gone over your power limit and the meter has switched you off by itself.
+
+### When the kettle is to blame
+
+Since 4 December there has been a temporary peak-hour limit: 3 kW for households, 5 kW for flats in apartment buildings with no heating other than electricity. Everything running at once counts. A 2 kW kettle plus a 1.5 kW heater is already too much. The meter cuts the power and restores it once the load drops. So unplug something big and wait before you head for the fuse box with a torch.
+
+On paper the limit applies from 07:00 to 09:00 and from 18:00 to 22:00. On 23 December Kaktus.media readers complained that their 3 kW cap stays on around the clock, and that three-phase connections were cut from 10 to 5 kW without warning. That is their account, not an official confirmation, but don't be surprised if you have an electric car or underfloor heating. Owners of homes with a heat pump can ask the Energy Ministry or the grid company for their own limit, the energy minister said.
+
+### When it is neither you nor the kettle
+
+There are planned cuts for repairs, usually during working hours. 24.kg publishes the next day's street list the evening before (in Russian: search «где отключат свет» and your street name). Check around seven in the evening, while you can still charge your phone and decide where to work tomorrow.
+
+Then there are the cuts that are on no list. On 27 December the country used almost 78 million kWh, 8.6 million more than a year earlier. The Energy Ministry's report published on 28 December said equipment was at its limit in places and the load was being reduced from 16:30 to 23:30. Plan your evening as if the power might go.
+
+On 24 December the President said households get priority from 06:00 to 10:00 and from 17:00 to 23:00, while businesses and shops are the ones to cut back. Hope for it, and keep the torch where you can find it anyway. Laundry, the water heater and the oven can wait for the 10:00 to 17:00 window.
+
+### Whom to call
+
+105, free and around the clock. Because of the flood of calls, extra numbers were opened for Bishkek and Osh: +996 772 00 12 09 and +996 556 00 12 09, and +996 702 00 12 09 is a WhatsApp chat bot. The bot helps when the phone queue never moves. Ask for the cause and when power will be back. Save the numbers now; hunting for them in the dark on a dying phone is no fun.
+
+### What to keep at home
+
+A charged power bank and a torch, ideally a head torch, so you can cook with it. A thermos filled before the evening peak replaces the kettle at the worst possible hour. If you work remotely, pick a coworking space (https://xpat4.org/bishkek-coworking-spaces) in advance and ask whether it has backup power. A petrol generator or a charcoal grill never goes inside a flat or an enclosed balcony, not even for half an hour: carbon monoxide has no smell.
+
+A word for electric car drivers: charging stations lose power too. On 26 December a video went round showing drivers waiting in the frost, some of whom had arrived with 2 or 3 per cent left. Don't let your battery get that low.
+
+Flat hunting in the middle of winter? Ask the owner what heats it. A flat that runs only on electric heaters, with a 5 kW cap and outages, is harder to live in than one on district heating (https://xpat4.org/heating-season-bishkek-2026). Our other questions to ask before signing are here (https://xpat4.org/rent-apartment-bishkek).
+
+Sources:
+- 24.kg: лимит мощности в часы пик до 3 кВт (декабрь 2026): https://24.kg/article/v-kyrgyzstane-ogranichat-potreblenie-elektrichestva-v-chasy-pik-do-3-kilovatt
+- Kaktus.media: часть Бишкека без света, лимиты мощности вновь понизили (23 декабря 2026): https://kaktus.media/doc/558991_sovsem_ne_na_dva_chasa:_chast_bishkeka_bez_sveta_s_vechera_limity_moshnosti_vnov_ponizili.html
+- 24.kg: где 28 декабря отключат свет (27 декабря 2026): https://24.kg/article/28-dekabrya-gde-v-bishkeke-i-regionah-otklyuchat-svet
+- 24.kg: аварийные отключения, потребление за 27 декабря: https://24.kg/article/v-otdelnyh-rajonah-proishodyat-avarijnye-otklyucheniya-preduprezhdaet-minenergo
+- 24.kg: энергосистема местами работает на пределе (28 декабря 2026): https://24.kg/article/svodka-minenergo-energosistema-kyrgyzstana-mestami-rabotaet-na-predele
+- Kaktus.media: президент опубликовал график экономии электричества (24 декабря 2026): https://kaktus.media/doc/559124_komy_i_kogda_pridetsia_ekonomit_elektrichestvo_sadyr_japarov_opyblikoval_grafik.html
+- 24.kg: дополнительные линии по электроснабжению в Бишкеке и Оше (25 декабря 2026): https://24.kg/article/v-bishkeke-i-oshe-otkryli-dopolnitelnye-linii-po-voprosam-elektrosnabzheniya
+- Kaktus.media: водители электромобилей жалуются на отключение света на зарядке (26 декабря 2026): https://kaktus.media/doc/559196_kak_nam_domoy_doehat_voditeli_elektromobiley_jalyutsia_na_otkluchenie_sveta_na_zariadke.html
+
+---
+
 ## Marrying in Kyrgyzstan as a foreigner: how to register and what it gives you
 
 URL: https://xpat4.org/en/marriage-kyrgyzstan-foreigner  
@@ -3893,6 +3952,18 @@ Sources:
 
 ## Latest news for foreigners in Kyrgyzstan
 
+### 2026-12-28: Six of 11 IVF clinics are suspended: check yours
+
+If you are going through IVF or a surrogacy programme in Bishkek, check that your clinic is still operating. According to the Health Ministry, after checks by the State Committee for National Security (GKNB) in November, six of the 11 private providers licensed for IVF have been suspended: Delta Clinic, Tulpan, Tang, Novaya Nadezhda, the Kyrgyz-American International Reproduction Centre and the DAR Reproductive Health Centre. This is a suspension; the report mentions no court ruling on these clinics. Nothing was said about programmes already under way or stored biological material, so ask your clinic in writing.
+
+Link: https://xpat4.org/en/news#n-65 · Source: 24.kg https://24.kg/article/v-kyrgyzstane-priostanovlena-deyatelnost-shesti-eko-klinik
+
+### 2026-12-28: Kyrgyz tax services are temporarily blocked from abroad: how to get access [in force]
+
+If you run a sole proprietorship or an LLC in Kyrgyzstan and you are abroad right now, the tax service's online systems may not open. Salyk Service, the tax authority's IT body, has temporarily blocked access from IP addresses outside the country, citing information security. Access can be opened on request: email techservice@salyk.kg with your full name and the details of your business, your foreign IP address, a WhatsApp number and the name of the system you need. No processing time and no end date for the restriction have been announced. If a filing deadline is coming, write now.
+
+Link: https://xpat4.org/en/news#n-64 · Source: 24.kg https://24.kg/article/gns-vremenno-ogranichila-dostup-k-svoim-onlajn-servisam-s-zarubezhnyh-ip-adresov
+
 ### 2026-12-27: Surrogacy in Kyrgyzstan: after a case involving 22 infants, the Health Ministry explains what is allowed
 
 If you have, or are planning, a surrogacy programme in Kyrgyzstan, have a lawyer check the contract and how the child's documents will be issued. On the evening of 24 December, 22 infants, presumably born to surrogate mothers, were found in a private house in Bishkek and moved to a children's rehabilitation centre. The Interior Ministry reports unlawful placement of newborns and unlawful registration of their documents. A criminal case has been opened under Article 262 of the Criminal Code (criminal community), and the acting director of the Kyrgyz-American Reproductive Centre has been detained. This is a detention, not a court verdict. The Health Ministry says surrogacy is not banned, but a clinic's medical licence is not a separate permission for it, and the ministry does not oversee contracts between the parties. A working group is drafting changes to the law; none have been adopted. MPs earlier proposed banning it for foreigners (https://xpat4.org/en/news#n-22), which is also only a draft.
@@ -4030,15 +4101,3 @@ Link: https://xpat4.org/en/news#n-42 · Source: K-News https://knews.kg/2026/07/
 On 7 December the Cabinet renewed for six months its ban on bringing in e-cigarettes and nicotine liquids for them. Separately, selling and using vapes has been illegal by law since 1 July 2025. Under Article 83-1 of the Code of Offences, a person caught using an e-cigarette faces a fine of 100 calculation units, which is 10,000 soms. Selling one costs 200 units, 20,000 soms. If you are travelling to Kyrgyzstan, leave the vape at home. Reports on the new resolution do not say anything specific about personal luggage.
 
 Link: https://xpat4.org/en/news#n-41 · Source: 24.kg https://24.kg/article/kyrgyzstan-eshe-na-polgoda-zapretil-vvoz-elektronnyh-sigaret-i-zhidkostej-dlya-nih
-
-### 2026-12-07: ResumeLink adds 8 styles for your resume page
-
-Useful service: ResumeLink turns a PDF or DOCX resume into a web page with a link and QR code, now in 8 styles. The style changes only the web page, not the PDF. Free, no signup. Anyone with the link can see the page. Illustrated examples are in the article “Your resume as a page people remember” under Articles.
-
-Link: https://xpat4.org/en/news#n-40 · Source: resumelink.cc https://resumelink.cc/?utm_source=xpat4&utm_medium=site&utm_campaign=styles
-
-### 2026-12-07: Weather and avalanche risk now in the MeteoKG app
-
-The hydrometeorological service of the Ministry of Emergency Situations has released the MeteoKG mobile app. It shows regional forecasts, temperature, wind, air quality and avalanche risk, and sends emergency alerts. The app is on Google Play and the App Store. Check it before winter trips to the mountains.
-
-Link: https://xpat4.org/en/news#n-39 · Source: 24.kg https://24.kg/en/article/weather-forecasts-now-available-through-mobile-app-in-kyrgyzstan

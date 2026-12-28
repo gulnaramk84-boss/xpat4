@@ -1,5 +1,34 @@
 [
   {
+    "id": 65,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-28",
+    "category": "life",
+    "until": "2027-01-13",
+    "title_ru": "Шесть из 11 клиник ЭКО приостановлены: проверьте свою",
+    "title_en": "Six of 11 IVF clinics are suspended: check yours",
+    "body_ru": "Если вы проходите ЭКО или программу суррогатного материнства в Бишкеке, проверьте, работает ли ваша клиника. По данным Минздрава, после проверок ГКНБ в ноябре приостановлена деятельность шести из 11 частных организаций с лицензией на ЭКО: «Дельта Клиник», «Тюльпан», «Танг», «Новая Надежда», Кыргызско-Американский международный центр репродукции и Центр репродуктивного здоровья «ДАР». Это приостановка, суда по этим клиникам в публикации нет. Что будет с начатыми программами и хранящимся биоматериалом, не сообщили: спросите об этом клинику письменно.",
+    "body_en": "If you are going through IVF or a surrogacy programme in Bishkek, check that your clinic is still operating. According to the Health Ministry, after checks by the State Committee for National Security (GKNB) in November, six of the 11 private providers licensed for IVF have been suspended: Delta Clinic, Tulpan, Tang, Novaya Nadezhda, the Kyrgyz-American International Reproduction Centre and the DAR Reproductive Health Centre. This is a suspension; the report mentions no court ruling on these clinics. Nothing was said about programmes already under way or stored biological material, so ask your clinic in writing.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/article/v-kyrgyzstane-priostanovlena-deyatelnost-shesti-eko-klinik"
+  },
+  {
+    "id": 64,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-28",
+    "category": "life",
+    "status": "in_force",
+    "until": "2027-01-13",
+    "title_ru": "Налоговые сервисы из-за границы временно закрыты: как получить доступ",
+    "title_en": "Kyrgyz tax services are temporarily blocked from abroad: how to get access",
+    "body_ru": "Если у вас ИП или ОсОО в Кыргызстане и вы сейчас за границей, отчётность и счета-фактуры через сервисы налоговой могут не открыться. ГУ «Салык Сервис» временно ограничило доступ с IP-адресов за пределами страны из соображений безопасности. Доступ открывают по запросу: напишите на techservice@salyk.kg и укажите ФИО и реквизиты ИП или юрлица, свой зарубежный IP-адрес, номер WhatsApp и название нужного сервиса. Сроков, за которые открывают доступ, и даты снятия ограничения не назвали. Если впереди срок отчёта, отправьте запрос заранее.",
+    "body_en": "If you run a sole proprietorship or an LLC in Kyrgyzstan and you are abroad right now, the tax service's online systems may not open. Salyk Service, the tax authority's IT body, has temporarily blocked access from IP addresses outside the country, citing information security. Access can be opened on request: email techservice@salyk.kg with your full name and the details of your business, your foreign IP address, a WhatsApp number and the name of the system you need. No processing time and no end date for the restriction have been announced. If a filing deadline is coming, write now.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/article/gns-vremenno-ogranichila-dostup-k-svoim-onlajn-servisam-s-zarubezhnyh-ip-adresov"
+  },
+  {
     "id": 63,
     "title_zh": "",
     "body_zh": "",
