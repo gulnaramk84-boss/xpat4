@@ -1,7 +1,7 @@
 {
   "slug": "power-cuts-bishkek-winter-2026",
   "date": "2026-12-28",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "category": "living",
   "title": {
     "ru": "Свет отключили: как пережить зиму 2026/27 в бишкекской квартире",
@@ -38,8 +38,8 @@
     },
     {
       "p": {
-        "ru": "Есть плановые отключения на ремонт, обычно в рабочие часы. Списки улиц на завтра 24.kg выкладывает накануне вечером, ищите заголовок «где отключат свет» и свою улицу. Это стоит делать около семи вечера, пока ещё можно зарядить телефон и решить, где завтра работать.",
-        "en": "There are planned cuts for repairs, usually during working hours. 24.kg publishes the next day's street list the evening before (in Russian: search «где отключат свет» and your street name). Check around seven in the evening, while you can still charge your phone and decide where to work tomorrow."
+        "ru": "Есть плановые отключения на ремонт, обычно в рабочие часы. Списки улиц на завтра 24.kg выкладывает накануне вечером, ищите заголовок «где отключат свет» и свою улицу. Это стоит делать около семи вечера, пока ещё можно зарядить телефон и решить, где завтра работать. С 28 декабря то же самое можно проверить по своему адресу на [Svet24.kg](https://svet24.kg/): плановые работы, авария или отключение за долг. Сайт пока в тестовом режиме, главная страница на кыргызском.",
+        "en": "There are planned cuts for repairs, usually during working hours. 24.kg publishes the next day's street list the evening before (in Russian: search «где отключат свет» and your street name). Check around seven in the evening, while you can still charge your phone and decide where to work tomorrow. Since 28 December you can also check your own address on [Svet24.kg](https://svet24.kg/): planned work, an emergency or a disconnection for unpaid bills. The site is still in test mode and its front page is in Kyrgyz."
       }
     },
     {
@@ -86,6 +86,7 @@
     }
   ],
   "sources": [
+    { "title": "24.kg: об отключениях света можно узнать онлайн (28 декабря 2026)", "url": "https://24.kg/article/kyrgyzstancy-smogut-uznat-ob-otklyuchenii-sveta-onlajn" },
     { "title": "24.kg: лимит мощности в часы пик до 3 кВт (декабрь 2026)", "url": "https://24.kg/article/v-kyrgyzstane-ogranichat-potreblenie-elektrichestva-v-chasy-pik-do-3-kilovatt" },
     { "title": "Kaktus.media: часть Бишкека без света, лимиты мощности вновь понизили (23 декабря 2026)", "url": "https://kaktus.media/doc/558991_sovsem_ne_na_dva_chasa:_chast_bishkeka_bez_sveta_s_vechera_limity_moshnosti_vnov_ponizili.html" },
     { "title": "24.kg: где 28 декабря отключат свет (27 декабря 2026)", "url": "https://24.kg/article/28-dekabrya-gde-v-bishkeke-i-regionah-otklyuchat-svet" },
@@ -96,6 +97,7 @@
     { "title": "Kaktus.media: водители электромобилей жалуются на отключение света на зарядке (26 декабря 2026)", "url": "https://kaktus.media/doc/559196_kak_nam_domoy_doehat_voditeli_elektromobiley_jalyutsia_na_otkluchenie_sveta_na_zariadke.html" }
   ],
   "changes": [
+    { "date": "2026-12-29", "ru": "Добавили проверку отключений по адресу на Svet24.kg.", "en": "Added the Svet24.kg address check for outages." },
     { "date": "2026-12-28", "ru": "Первая публикация.", "en": "First published." }
   ],
   "guide": {
