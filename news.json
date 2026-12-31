@@ -1,5 +1,48 @@
 [
   {
+    "id": 73,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-31",
+    "category": "work",
+    "status": "in_force",
+    "title_ru": "Компании могут менять налоговый режим онлайн, без визита в налоговую",
+    "title_en": "Companies can now change tax regime online, without visiting the tax office",
+    "body_ru": "Налоговая служба открыла для юридических лиц онлайн-сервис в кабинете налогоплательщика. Через него можно сменить налоговый режим, встать на учёт в другом районе или сняться с учёта. Раньше для этого ходили в налоговую каждого района. Документы прикладывать не нужно, а при смене основного режима учётные данные обновятся сами. Пригодится, если у вас в Кыргызстане своя компания: [как открыть ОсОО иностранцу](/open-osoo-foreigner-kyrgyzstan-2026).",
+    "body_en": "The State Tax Service has added an online service for legal entities in the taxpayer account. You can use it to change tax regime, register in another district or deregister there. Before, this meant visiting the tax office in each district. No documents need to be attached, and when you change your main regime the registration records update on their own. Useful if you own a company in Kyrgyzstan: see [how a foreigner opens an OsOO](/en/open-osoo-foreigner-kyrgyzstan-2026).",
+    "source_name": "Kaktus.media",
+    "source_url": "https://kaktus.media/doc/559436_gns_zapystila_onlayn_servis_dlia_smeny_nalogovogo_rejima_i_ychetnoy_registracii_urlic.html"
+  },
+  {
+    "id": 72,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-31",
+    "category": "life",
+    "status": "soon",
+    "until": "2027-01-08",
+    "title_ru": "Если заболели 1–8 января: скорая круглосуточно, дежурный семейный врач с 08:00 до 17:00",
+    "title_en": "Ill between 1 and 8 January: ambulances run 24/7, a duty family doctor from 08:00 to 17:00",
+    "body_ru": "Минздрав сообщил, как будет работать медицина в новогодние каникулы. Скорая помощь в Бишкеке, Оше и регионах работает круглосуточно и без выходных, неотложную помощь в больницах оказывают в любое время. В центрах семейной медицины, центрах общеврачебной практики и группах семейных врачей с 1 по 8 января дежурят семейный врач, медсестра и регистратура с 08:00 до 17:00. Процедурные кабинеты открыты до 16:00. Если принимаете лекарство по рецепту или ходите на уколы, рассчитайте это заранее.",
+    "body_en": "The Health Ministry has said how healthcare will work over the New Year break. Ambulances in Bishkek, Osh and the regions run around the clock with no days off, and hospitals provide emergency care at any hour. Family medicine centres, general practice centres and family doctor groups have a duty doctor, nurse and reception from 08:00 to 17:00 on 1–8 January. Treatment rooms stay open until 16:00. If you rely on a prescription or a course of injections, plan for this now.",
+    "source_name": "K-News",
+    "source_url": "https://knews.kg/2026/12/30/minzdrav-kyrgyzstana-rasskazalo-o-poryadke-raboty-organizatsij-zdravoohraneniya-v-prazdnichnye-i-vyhodnye-dni/"
+  },
+  {
+    "id": 71,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2026-12-31",
+    "category": "life",
+    "status": "draft",
+    "title_ru": "Суррогатное материнство: парламент принял запрет для иностранцев в трёх чтениях",
+    "title_en": "Surrogacy: parliament passes the ban for foreigners in all three readings",
+    "body_ru": "30 декабря Жогорку Кенеш одобрил законопроект о суррогатном материнстве уже во втором и третьем чтениях. Он закрывает эти услуги для иностранцев. Законом он станет только после подписи президента. Минздрав говорит, что прорабатывает переходный порядок для беременностей, где эмбрион перенесли до новых ограничений, чтобы их можно было довести до родов и оформить документы на детей. Этот порядок ещё не написан. Если вы иностранец и ваша программа уже идёт, соберите договор и медицинские документы и обратитесь к юристу. Новую программу сейчас начинать не стоит.",
+    "body_en": "On 30 December the Jogorku Kenesh approved the surrogacy bill in its second and third readings. It closes these services to foreigners. It becomes law only after the president signs it. The Health Ministry says it is working on transitional rules for pregnancies where the embryo was transferred before the new limits, so they can be carried to term and the children can get documents. Those rules have not been written yet. If you are a foreigner with a programme already under way, gather your contract and medical records and talk to a lawyer. This is not the time to start a new one.",
+    "source_name": "K-News",
+    "source_url": "https://knews.kg/2026/12/30/minzdrav-kr-prorabatyvaet-perehodnyj-mehanizm-dlya-ranee-nachatyh-programm-surrogatnogo-materinstva/"
+  },
+  {
     "id": 70,
     "title_zh": "",
     "body_zh": "",
