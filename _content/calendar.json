@@ -1,6 +1,6 @@
 {
   "_readme": "Календарь важных дат (/calendar). Правила в _content/STYLE.md, раздел «Календарь». После правки: node _tools/build-calendar.js",
-  "checked": "2026-12-20",
+  "checked": "2027-01-01",
   "dated": [
     {
       "date": "2026-09-23",
@@ -189,6 +189,27 @@
       "source": {
         "name": "Economist.kg",
         "url": "https://economist.kg/society/2026/12/21/novogodnie-kanikuly-prodlili-kto-v-kyrgyzstane-budet-otdykhat-do-10-ianvaria/"
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "kind": "on",
+      "status": "soon",
+      "cat": "work",
+      "title": {
+        "ru": "Единое разрешение: подача через e-migration.gov.kg",
+        "en": "Single permit: filing through e-migration.gov.kg",
+        "zh": "统一许可：通过e-migration.gov.kg提交"
+      },
+      "body": {
+        "ru": "Заявления на разрешение и на продление срока пребывания иностранных работников принимает новый департамент Минтруда.",
+        "en": "The Labour Ministry’s new department takes applications for the permit and for extending the stay of foreign workers.",
+        "zh": "劳动部新设的移民司受理许可申请以及外籍劳动者延长停留的申请。"
+      },
+      "link": "/work-permit-foreigners-kyrgyzstan-2026",
+      "source": {
+        "name": "Economist.kg",
+        "url": "https://economist.kg/society/2026/12/31/edinoe-razreshenie-dlia-inostrantsev-v-kyrgyzstane-s-11-ianvaria-budet-oformliat-novyi-departament/"
       }
     },
     {

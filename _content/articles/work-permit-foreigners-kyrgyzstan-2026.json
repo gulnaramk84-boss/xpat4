@@ -1,7 +1,7 @@
 {
   "slug": "work-permit-foreigners-kyrgyzstan-2026",
   "date": "2026-11-19",
-  "checked": "2026-12-26",
+  "checked": "2027-01-01",
   "category": "work",
   "title": {
     "ru": "Хочу работать в Кыргызстане: кто выдаёт разрешение и что известно о правилах",
@@ -9,14 +9,14 @@
     "zh": "我想在吉尔吉斯斯坦工作：谁发放许可，目前已知什么"
   },
   "summary": {
-    "ru": "Разрешения на работу сейчас оформляет МИД по временному порядку до конца 2026 года, потом дело переходит к Минтруда. Что подтверждено, а чего в открытых источниках нет.",
-    "en": "Work permits are currently issued by the Foreign Ministry under a temporary procedure until the end of 2026, then move to the Labour Ministry. What is confirmed and what the open sources do not say.",
-    "zh": "目前工作许可由外交部按临时程序发放，有效到2026年底，之后移交劳动部。哪些已经确认，哪些公开来源没有说明。"
+    "ru": "С 2027 года разрешения переходят Минтруда, с 11 января заявления подают через портал e-migration.gov.kg. Что подтверждено, а чего в открытых источниках нет.",
+    "en": "From 2027 permits move to the Labour Ministry, and from 11 January applications go through the e-migration.gov.kg portal. What is confirmed and what the open sources do not say.",
+    "zh": "自2027年起许可业务移交劳动部，1月11日起通过e-migration.gov.kg门户提交申请。哪些已经确认，哪些公开来源没有说明。"
   },
   "guide": {
     "num": 5,
     "group": "work",
-    "status": "soon",
+    "status": "in_force",
     "situation": {
       "ru": "Я хочу работать в Кыргызстане",
       "en": "I want to work in Kyrgyzstan",
@@ -29,9 +29,9 @@
     },
     "short": [
       {
-        "ru": "До 31 декабря 2026 года документы для работы иностранцев оформляет МИД по временному порядку.",
-        "en": "Until 31 December 2026 the Foreign Ministry issues work documents under a temporary procedure.",
-        "zh": "2026年12月31日前，工作相关文件由外交部按临时程序办理。"
+        "ru": "С 11 января 2027 года заявления на единое разрешение подают через e-migration.gov.kg.",
+        "en": "From 11 January 2027, single permit applications go through e-migration.gov.kg.",
+        "zh": "自2027年1月11日起，统一许可申请通过e-migration.gov.kg提交。"
       },
       {
         "ru": "Указ № 395: с 1 января 2027 года разрешения переходят Минтруда в режиме апробации на год.",
@@ -53,23 +53,23 @@
   "blocks": [
     {
       "h2": {
-        "ru": "Кто выдаёт разрешение сейчас",
-        "en": "Who issues the permit now",
-        "zh": "现在由谁发放许可"
+        "ru": "Кто выдаёт разрешение",
+        "en": "Who issues the permit",
+        "zh": "由谁发放许可"
       }
     },
     {
       "p": {
-        "ru": "До 31 декабря 2026 года действует временное положение: оформлением виз, единого разрешения на пребывание и работу и резидент-карт занимается Министерство иностранных дел. Об этом писал 24.kg в мае 2026 года. Подробнее про временный порядок — в [отдельном гайде](/temporary-rules-foreigners-kyrgyzstan-2026).",
-        "en": "A temporary regulation runs until 31 December 2026: the Ministry of Foreign Affairs handles visas, the single permit for stay and work, and resident cards. 24.kg reported this in May 2026. More on the temporary procedure in a [separate guide](/temporary-rules-foreigners-kyrgyzstan-2026).",
-        "zh": "临时规定有效至2026年12月31日：由外交部办理签证、居留和工作统一许可以及居民卡。24.kg于2026年5月报道了这一点。临时程序详见[单独的指南](/temporary-rules-foreigners-kyrgyzstan-2026)。"
+        "ru": "С 11 января 2027 года, по сообщению Минтруда, единое разрешение оформляет департамент по вопросам миграции при министерстве. Заявления на разрешение и на продление срока пребывания иностранных работников подают через портал e-migration.gov.kg. Регистрацию, виды на жительство и гражданство департамент будет принимать позже, поэтапно. До этого действует прежний порядок обращения.",
+        "en": "From 11 January 2027, the Labour Ministry says, the single permit is issued by the migration department under the ministry. Applications for the permit, and for extending the stay of foreign workers, go through the e-migration.gov.kg portal. Registration, residence permits and citizenship will move to the department later, in stages. Until then the existing procedure applies.",
+        "zh": "劳动部表示，自2027年1月11日起，统一许可由该部下属的移民司办理。许可申请以及外籍劳动者延长停留期限的申请，通过e-migration.gov.kg门户提交。登记、居留许可和国籍业务将在以后分阶段移交，在此之前沿用现行办理程序。"
       }
     },
     {
       "h2": {
-        "ru": "Что будет после Нового года",
-        "en": "What happens after New Year",
-        "zh": "新年之后会怎样"
+        "ru": "Как шёл переход",
+        "en": "How the handover was set up",
+        "zh": "移交过程"
       }
     },
     {
@@ -159,19 +159,23 @@
     {
       "ol": [
         {
-          "ru": "Узнайте в МИД или в консульском департаменте, куда подавать документы сейчас, и сохраните подтверждение подачи.",
-          "en": "Ask the Foreign Ministry or its consular department where to file now, and keep proof of filing.",
-          "zh": "向外交部或其领事司询问现在应在哪里提交文件，并保留提交凭证。"
+          "ru": "Спросите работодателя, кто подаёт заявление через e-migration.gov.kg, и сохраните подтверждение подачи.",
+          "en": "Ask your employer who files through e-migration.gov.kg, and keep proof of filing.",
+          "zh": "向雇主确认由谁通过e-migration.gov.kg提交申请，并保留提交凭证。"
         },
         {
-          "ru": "Если подаёте или продлеваете в декабре, начните раньше: ведомства меняются, возможны паузы.",
-          "en": "If you file or renew in December, start early: the bodies are changing and pauses are possible.",
-          "zh": "如果在12月提交或续签，请尽早开始：主管机构正在变更，可能出现暂停。"
+          "ru": "Если разрешение заканчивается в январе, начните сейчас: приём на портале открывается с 11 января, а порядок для более ранних дат уточните в Минтруда.",
+          "en": "If your permit runs out in January, act now: the portal takes applications from 11 January, so ask the Labour Ministry what to do about earlier dates.",
+          "zh": "如果许可在1月到期，请现在就着手：门户自1月11日起受理，更早到期的情况请向劳动部咨询。"
         }
       ]
     }
   ],
   "sources": [
+    {
+      "title": "Economist.kg: Единое разрешение с 11 января будет оформлять новый департамент (31.12.2026)",
+      "url": "https://economist.kg/society/2026/12/31/edinoe-razreshenie-dlia-inostrantsev-v-kyrgyzstane-s-11-ianvaria-budet-oformliat-novyi-departament/"
+    },
     {
       "title": "24.kg: Кыргызстан меняет правила для иностранцев и трудовых мигрантов (12.05.2026)",
       "url": "https://www.24.kg/obschestvo/373450_kyirgyizstan_menyaet_pravila_dlya_inostrantsev_itrudovyih_migrantov/"
@@ -211,6 +215,12 @@
     }
   ],
   "changes": [
+    {
+      "date": "2027-01-01",
+      "ru": "Добавили подачу через e-migration.gov.kg с 11 января.",
+      "en": "Added filing through e-migration.gov.kg from 11 January.",
+      "zh": "新增自1月11日起通过e-migration.gov.kg提交申请。"
+    },
     {
       "date": "2026-12-26",
       "ru": "Добавили, кому разрешение не нужно.",
