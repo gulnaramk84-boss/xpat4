@@ -1,5 +1,35 @@
 [
   {
+    "id": 77,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2027-01-02",
+    "category": "life",
+    "title_ru": "Каникулы в школах и вузах до 22 января, госучреждения работают с 10:00 до 15:00",
+    "title_en": "School and university holidays run to 22 January; state offices work 10:00–15:00",
+    "body_ru": "Кабмин продлил зимние каникулы в школах и вузах до 22 января. Причины названы такие: вирусные инфекции и экономия электроэнергии. Школьные уроки перенесут на более поздние сроки, зимнюю сессию в вузах проведут после каникул. Государственные учреждения и органы местного самоуправления продолжают работать по сокращённому дню, с 10:00 до 15:00. Больницы и непрерывные службы работают в особом режиме. Если идёте в госорган, планируйте визит на эти часы. Родителям стоит спросить у своей школы или садика, как они будут работать: про частные школы и детские сады в сообщении не сказано.",
+    "body_en": "The government has extended the winter break at schools and universities to 22 January, citing viral infections and the need to save electricity. School lessons will be moved to later dates and universities will hold their winter exams after the break. State bodies and local government offices keep the shorter day, 10:00 to 15:00. Hospitals and services that cannot stop work on a special schedule. If you need a government office, plan your visit within those hours. Parents should ask their school or kindergarten what it is doing, as the report does not mention private schools or kindergartens.",
+    "source_name": "Kaktus.media",
+    "source_url": "https://kaktus.media/doc/559459_v_kyrgyzstane_kanikyly_v_shkolah_i_vyzah_prodlili_do_22_ianvaria.html",
+    "status": "in_force",
+    "until": "2027-01-22"
+  },
+  {
+    "id": 76,
+    "title_zh": "",
+    "body_zh": "",
+    "date": "2027-01-02",
+    "category": "life",
+    "title_ru": "Летите через Дубай? Рейс Flydubai Дубай — Бишкек 2 января отменили",
+    "title_en": "Flying via Dubai? The 2 January Flydubai flight Dubai–Bishkek was cancelled",
+    "body_ru": "2 января отменили рейс Flydubai Дубай — Бишкек — Дубай, сообщило ОАО «Аэропорты Кыргызстана». Причина в том, что из-за обострения на Ближнем Востоке закрыта часть воздушного пространства ОАЭ. Emirates временно приостановила регистрацию на вылеты из Дубая. МИД Кыргызстана советует своим гражданам пока не ездить в страны Ближнего Востока и предупреждает, что транзитные рейсы могут задерживаться, менять маршрут или отменяться. Если у вас пересадка в этом регионе, проверьте рейс у авиакомпании до выезда в аэропорт. Про рейсы 3 января и позже в сообщении ничего нет.",
+    "body_en": "Flydubai's Dubai–Bishkek–Dubai flight was cancelled on 2 January, according to Airports of Kyrgyzstan. Part of UAE airspace is closed because of the escalation in the Middle East. Emirates has temporarily suspended check-in for departures from Dubai. Kyrgyzstan's Foreign Ministry advises its citizens to put off travel to Middle East countries and warns that transit flights may be delayed, rerouted or cancelled. If you change planes in the region, check your flight with the airline before you leave for the airport. The report says nothing about flights on 3 January or later.",
+    "source_name": "24.kg",
+    "source_url": "https://24.kg/article/iz-za-obostreniya-na-blizhnem-vostoke-otmenen-rejs-dubaj-bishkek-dubaj",
+    "status": "in_force",
+    "until": "2027-01-18"
+  },
+  {
     "id": 75,
     "title_zh": "",
     "body_zh": "",
